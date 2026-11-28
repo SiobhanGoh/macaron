@@ -1,20 +1,20 @@
-2026-11-28 15:50:57 UTC
+2026-11-28 15:53:59 UTC
 stage: drawing
-pictures made: 0
-minutes running: 12
+pictures made: 3
+minutes running: 15
 
-Disabling torchao because diffusers requires `torchao>=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao>=0.15.0'`.
-/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:206: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
-  warnings.warn(
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 74%|████████████████████████████▊          | 132M/179M [00:02<00:01, 46.3MB/s]
+ 77%|█████████████████████████████▉         | 137M/179M [00:02<00:00, 47.6MB/s]
+ 80%|███████████████████████████████▏       | 143M/179M [00:02<00:00, 49.9MB/s]
+ 83%|████████████████████████████████▎      | 148M/179M [00:02<00:00, 51.3MB/s]
+ 86%|█████████████████████████████████▍     | 153M/179M [00:03<00:00, 51.1MB/s]
+ 89%|██████████████████████████████████▋    | 159M/179M [00:03<00:00, 52.3MB/s]
+ 92%|███████████████████████████████████▊   | 164M/179M [00:03<00:00, 53.1MB/s]
+ 95%|█████████████████████████████████████  | 170M/179M [00:03<00:00, 52.6MB/s]
+ 98%|██████████████████████████████████████▏| 175M/179M [00:03<00:00, 53.0MB/s]
+  0%|                                               | 0.00/179M [00:00<?, ?B/s]
+100%|████████████████████████████████████████| 179M/179M [00:00<00:00, 761GB/s]
 
 
-[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
 
-
-/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
-  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
-
-
-There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
 
