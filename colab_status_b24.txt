@@ -1,20 +1,17 @@
-2026-11-29 16:10:48 UTC
-stage: starting
+2026-11-29 16:13:45 UTC
+stage: drawing
 pictures made: 7
-minutes running: 0
+minutes running: 3
 
-Traceback (most recent call last):
-  File "/content/out/worker.py", line 55, in <module>
-    o = remove(im, session=CUT).convert("RGBA"); bb = o.getbbox()
-        ~~~~~~^^^^^^^^^^^^^^^^^
-  File "/usr/local/lib/python3.13/dist-packages/rembg/bg.py", line 329, in remove
-    masks = session.predict(img, *args, **kwargs)
-  File "/usr/local/lib/python3.13/dist-packages/rembg/sessions/dis_general_use.py", line 25, in predict
-    ort_outs = self.inner_session.run(
-        None,
-        self.normalize(img, (0.5, 0.5, 0.5), (1.0, 1.0, 1.0), (1024, 1024)),
-    )
-  File "/usr/local/lib/python3.13/dist-packages/onnxruntime/capi/onnxruntime_inference_collection.py", line 406, in run
-    return self._sess.run(output_names, input_feed, run_options)
-           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-KeyboardInterrupt
+Disabling torchao because diffusers requires `torchao>=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao>=0.15.0'`.
+/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:206: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+
+
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+
