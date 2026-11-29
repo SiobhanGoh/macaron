@@ -1,11 +1,7 @@
-2026-11-29 16:23:03 UTC
+2026-11-29 16:26:06 UTC
 stage: drawing
-pictures made: 18
-minutes running: 12
-
-gpu0: tried full precision painting: loaded in 136 s, test picture 34 s, OK
-gpu0: using full precision painting; memory in use 7.0 GB, peak 7.7 GB
-
+pictures made: 22
+minutes running: 15
 
 
 
@@ -16,5 +12,9 @@ gpu0: using full precision painting; memory in use 7.0 GB, peak 7.7 GB
 
 
 gpu0: 10/51 done, 46.2 s each
+
+
+
+
 
 
