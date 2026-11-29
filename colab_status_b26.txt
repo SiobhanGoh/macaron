@@ -1,20 +1,5 @@
-2026-11-29 16:10:56 UTC
-stage: drawing
-pictures made: 3
-minutes running: 18
+2026-11-29 16:35:13 UTC
+stage: starting
+pictures made: 0
+minutes running: 0
 
-        ^^^^^
-    ...<3 lines>...
-        **cross_attention_kwargs,
-        ^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/transformers/transformer_z_image.py", line 123, in __call__
-    query = apply_rotary_emb(query, freqs_cis)
-  File "/usr/local/lib/python3.13/dist-packages/diffusers/models/transformers/transformer_z_image.py", line 116, in apply_rotary_emb
-    with torch.amp.autocast("cuda", enabled=False):
-         ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/local/lib/python3.13/dist-packages/torch/amp/autocast_mode.py", line 343, in __exit__
-    def __exit__(self, exc_type: Any, exc_val: Any, exc_tb: Any):  # type: ignore[override]
-    
-KeyboardInterrupt
