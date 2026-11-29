@@ -1,20 +1,20 @@
-2026-11-29 16:07:34 UTC
+2026-11-29 16:10:41 UTC
 stage: drawing
-pictures made: 5
-minutes running: 15
+pictures made: 7
+minutes running: 18
 
- 75%|█████████████████████████████▎         | 134M/179M [00:01<00:00, 70.8MB/s]
- 79%|██████████████████████████████▊        | 141M/179M [00:01<00:00, 68.7MB/s]
- 83%|████████████████████████████████▎      | 148M/179M [00:02<00:00, 65.6MB/s]
- 87%|█████████████████████████████████▊     | 155M/179M [00:02<00:00, 66.9MB/s]
- 91%|███████████████████████████████████▎   | 162M/179M [00:02<00:00, 67.5MB/s]
- 95%|████████████████████████████████████▊  | 169M/179M [00:02<00:00, 68.0MB/s]
- 99%|██████████████████████████████████████▍| 176M/179M [00:02<00:00, 69.7MB/s]
-  0%|                                               | 0.00/179M [00:00<?, ?B/s]
-100%|███████████████████████████████████████| 179M/179M [00:00<00:00, 1.12TB/s]
-
-
-
-
-
-
+Traceback (most recent call last):
+  File "/content/out/worker.py", line 55, in <module>
+    o = remove(im, session=CUT).convert("RGBA"); bb = o.getbbox()
+        ~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/rembg/bg.py", line 329, in remove
+    masks = session.predict(img, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/rembg/sessions/dis_general_use.py", line 25, in predict
+    ort_outs = self.inner_session.run(
+        None,
+        self.normalize(img, (0.5, 0.5, 0.5), (1.0, 1.0, 1.0), (1024, 1024)),
+    )
+  File "/usr/local/lib/python3.13/dist-packages/onnxruntime/capi/onnxruntime_inference_collection.py", line 406, in run
+    return self._sess.run(output_names, input_feed, run_options)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
