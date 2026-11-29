@@ -1,11 +1,7 @@
-2026-11-29 16:17:00 UTC
+2026-11-29 16:19:52 UTC
 stage: drawing
-pictures made: 10
-minutes running: 6
-
-
-
-[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+pictures made: 14
+minutes running: 9
 
 /usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
   deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
@@ -14,6 +10,10 @@ There are modules in AutoencoderKL that should be kept in float32: []. Casting d
 
 gpu0: tried full precision painting: loaded in 136 s, test picture 34 s, OK
 gpu0: using full precision painting; memory in use 7.0 GB, peak 7.7 GB
+
+
+
+
 
 
 
