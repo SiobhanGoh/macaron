@@ -255,13 +255,43 @@ input[type=range]{accent-color:var(--pandan);padding:0;border:0;background:trans
 .drop{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .15s var(--eio),border-color .2s}.drop:active{transform:scale(.985);border-color:color-mix(in srgb,var(--pk) 60%,var(--line))}.dropCam{display:grid;justify-items:center;gap:6px}.dropCam b{color:var(--ink);font-size:17px}.dropCam small{color:var(--mute);font-size:14px;margin-top:-4px}.camBub{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--pk) 22%,var(--card));color:color-mix(in srgb,var(--pk) 65%,var(--ink));box-shadow:0 8px 22px -10px color-mix(in srgb,var(--pk) 70%,transparent),inset 0 1px 0 rgb(255 255 255/.6);margin-bottom:4px}.camBub svg{width:38px;height:38px}.dropCam[hidden]{display:none}
 .drop img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .pickrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
-.galRow{display:flex;justify-content:center;margin:6px 0 4px}
+.galRow{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:6px 18px;margin:12px 0 4px}
+.scanGo{min-height:46px;padding:8px 18px 8px 10px;border-radius:999px;font-size:15px;display:inline-flex;align-items:center;gap:8px}
+.scanGo .miniMac{width:28px;height:24px}
 .galLink{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--mute);font-weight:600;font-size:15px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .galLink svg{width:18px;height:18px}
 .guessing{display:inline-flex;align-items:center;gap:10px;font-weight:600;color:var(--ink)}
 .guessing .miniMac{width:34px;height:29px;flex:none;animation:sniff .9s ease-in-out infinite}
 @keyframes sniff{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg) translateY(-4px)}}
 @media (prefers-reduced-motion:reduce){.guessing .miniMac{animation:none}}
+.top3{scroll-margin-top:84px}.top3 h2{text-align:center;margin:0}.top3 .sub{text-align:center;margin:4px 0 8px}
+.tpPod{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:6px;align-items:start;margin-top:6px}
+.tpC{display:flex;flex-direction:column;align-items:center;border:0;background:none;box-shadow:none;padding:4px 0;color:var(--ink);cursor:pointer;min-width:0;min-height:0}
+.tpC.tp2,.tpC.tp3{margin-top:30px}
+.tpPic{width:66px;height:66px;border-radius:50%;background:#fff;display:grid;place-items:center;overflow:hidden;box-shadow:0 0 0 3px var(--ring),0 6px 14px rgb(150 70 90/.18)}
+.tpPic img{width:88%;height:88%;object-fit:contain}.tpPic svg{width:30px;height:30px;color:#e89aae}
+.tp1 .tpPic{width:92px;height:92px}
+.tpCrown{height:22px;margin-bottom:-4px;color:#e9ad3c}
+.tpC b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13.5px;line-height:1.2;text-align:center;margin:8px 2px 2px;min-height:2.4em}
+.tp1 b{font:700 15.5px/1.2 var(--disp)}
+.tpC small{font-size:12px;color:var(--mute);margin-bottom:5px}
+.tpPct{font-size:12px;font-weight:800;color:#fff;background:var(--ring);border-radius:999px;padding:2px 9px}
+.tp1{--ring:#f2c15a}.tp1 .tpPct{background:linear-gradient(90deg,#f2b84a,#e39a2f)}.tp2{--ring:#c9b1bc}.tp3{--ring:#e2a983}
+.tpNot{margin-top:14px;padding:14px;border-radius:20px;background:linear-gradient(180deg,#fff4ea,#fff9f3);box-shadow:inset 0 0 0 1.5px #f3dcc0}
+.tpNot h3{margin:0 0 2px;font:700 16px var(--disp);color:var(--ink)}
+.tpNot p{margin:0 0 10px;font-size:13.5px;color:var(--mute)}
+.tpKinds{display:flex;flex-wrap:wrap;gap:8px}
+.tpKinds button{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:999px;padding:5px 12px 5px 5px;font-size:14px;color:var(--ink);box-shadow:none;min-height:40px;text-align:left}
+.tpKinds img{width:30px;height:30px;border-radius:50%;background:#fff;object-fit:contain}
+.tpKinds small{color:var(--mute);font-size:12px}
+.tpKinds button:nth-child(4n+1){background:#ffe3ea}.tpKinds button:nth-child(4n+2){background:#fff0d6}.tpKinds button:nth-child(4n+3){background:#e9f3df}.tpKinds button:nth-child(4n+4){background:#ede6fa}
+.tpMore{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.tpMore>*{position:relative;display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 10px;border-radius:14px;border:0;font-size:14px;font-weight:700;white-space:nowrap;cursor:pointer}
+.tpMore svg{width:18px;height:18px;flex:none}
+.tpShop{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}.tpShop svg{color:var(--sambal)}
+.tpShop select{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;font-size:16px}
+.tpSearch{background:var(--sambal);color:#fff;box-shadow:0 4px 12px rgb(217 86 111/.25)}
+.tpMore>:only-child{grid-column:1/-1}
 .rowb{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .noteRow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:start}
 .mic{margin-top:6px;width:48px;padding:0;display:grid;place-items:center}
@@ -1187,7 +1217,7 @@ body.exFull .psub{position:sticky;top:0;z-index:5;padding:8px 0;align-items:cent
   <div id="photoBox">
     <label class="drop" for="cam" id="dropZone"><img id="preview" alt="Your photo" hidden><span id="dropTxt" class="dropCam"><span class="camBub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5A2.5 2.5 0 0 1 6.5 6h1.7l1.4-2h4.8l1.4 2h1.7A2.5 2.5 0 0 1 20 8.5v8a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5z"/><circle cx="12" cy="12.4" r="3.6"/></svg></span><b>Tap to take a photo</b><small>One dish per photo, from above</small></span></label>
     <input type="file" id="cam" accept="image/*" capture="environment" class="sr">
-    <div class="galRow"><label class="galLink" for="gal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>or choose from your gallery<input type="file" id="gal" accept="image/*" class="sr"></label></div>
+    <div class="galRow"><label class="galLink" for="gal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>Choose from gallery<input type="file" id="gal" accept="image/*" class="sr"></label><button class="primary scanGo" id="scanBtn" data-act="scan"><svg class="miniMac" viewBox="0 0 40 34" aria-hidden="true"><ellipse cx="20" cy="10" rx="17" ry="9" fill="#f7b6c8"/><rect x="4" y="15" width="32" height="5" rx="2.5" fill="#fff3e6"/><ellipse cx="20" cy="25" rx="17" ry="7" fill="#f7b6c8"/><circle cx="14" cy="9" r="1.8" fill="#5a2a3a"/><circle cx="26" cy="9" r="1.8" fill="#5a2a3a"/><path d="M17 12q3 2.5 6 0" stroke="#5a2a3a" stroke-width="1.4" fill="none"/></svg><span>Start now</span></button></div>
   </div>
   <form id="labelBox" hidden>
     <div class="lblScan"><div class="lblArt" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div><div><b>Scan the nutrition label</b><small>Snap the table on the packet and the numbers fill in by themselves. Check them before adding.</small></div></div>    <div class="pickrow"><label class="btn primary" for="lblCam"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>Scan label<input type="file" id="lblCam" accept="image/*" capture="environment" class="sr"></label><label class="btn" for="lblGal">Choose photo<input type="file" id="lblGal" accept="image/*" class="sr"></label></div>    <p class="status" id="lblStatus" aria-live="polite"></p>
@@ -1208,7 +1238,6 @@ body.exFull .psub{position:sticky;top:0;z-index:5;padding:8px 0;align-items:cent
   </form>
   <div id="placeBox" hidden><select id="place" class="sr" tabindex="-1" aria-hidden="true"></select></div>
   <div id="slotBox" hidden><select id="scanSlot" class="sr" tabindex="-1" aria-hidden="true"></select></div>
-  <div class="rowb"><button class="primary" id="scanBtn" data-act="scan">Let Macaron guess!</button></div>
   <p class="status" id="scanStatus" role="status"></p>
   <div id="scanOut"></div>
   <p class="note" id="scanNote"></p>
@@ -4628,7 +4657,15 @@ function renderScan(){const o=$("#scanOut");if(scanMode==="label"){o.innerHTML="
   <div class="field"><label for="mult">How much did you eat? <span id="multOut"></span></label><input type="range" id="mult" min="0.25" max="3" step="0.25" value="${r.mult}"></div>
   <p class="total">Total <b id="sumK"></b> kcal<br><span class="sub" id="sumR"></span></p><div class="chips" id="sumChips"></div>
   <div class="slotTop"><span>Add to</span><div class="slotChips scanSlotChips" role="group" aria-label="Which meal"></div></div><div class="rowb"><button class="primary" data-act="addScan" id="addScanBtn">Add</button><button class="ghost" data-act="clearScan">Back</button></div></div>`;updateScanTotal();scanChips();return}
-  if(scanCand&&scanCand.length){o.innerHTML=`<div class="card result"><h2>This looks like</h2>${(scanCand[0].p<.7||scanCand[0].p-(scanCand[1]?.p||0)<.3)?'<p class="sub">Not very sure about this one. Pick the closest, or search.</p>':""}<div class="opts" style="margin-top:12px">${scanCand.map((x,i)=>`<button class="opt" data-act="pickCand" data-i="${i}"><b>${esc(dn(x.f.name))}</b><small>${Math.round(x.p*100)}% match. ${fmt(x.f.kcal)} kcal for ${esc(x.f.detail.toLowerCase())}</small></button>`).join("")}</div>${(()=>{const k=kindsFor(scanCand[0].f);return k.length?`<p class="lbl kindsH">Or a different kind of ${esc(scanCand[0].f.name.split(/[ ,]+/).slice(0,2).join(" ").toLowerCase())}</p><div class="kinds">${k.map(f=>`<button data-act="pickKind" data-n="${esc(f.name)}"><b>${esc(f.name.replace(new RegExp("^"+scanCand[0].f.name.split(/[ ,]+/).slice(0,2).join(" ")+",? ?","i"),"").replace(/^./,c=>c.toUpperCase()))}</b><small>${fmt(f.kcal)} kcal</small></button>`).join("")}</div>`:""})()}${(()=>{const sh=shopsFor(scanCand.map(x=>x.f.name));return sh.length?`<div class="field" style="margin-top:14px"><label for="shopPick">Bought it at a shop? Pick it for their calories</label><select id="shopPick"><option value="">${sh.length} shop versions</option>${sh.map(f=>`<option value="${esc(f.name)}">${f.name.toLowerCase().startsWith(f.place.replace(/^[^A-Za-z0-9]+/,"").split(" ")[0].toLowerCase())?"":esc(f.place)+": "}${esc(f.name)}, ${fmt(f.kcal)} kcal</option>`).join("")}</select></div>`:""})()}<div class="rowb"><button data-act="openDish" data-t="local">None of these, let me search</button></div></div>`;return}
+  if(scanCand&&scanCand.length){const C=scanCand,top=C[0],pf=n=>(dishPic(n).match(/data-pf="([^"]+)"/)||[])[1],
+    pic=(n,big)=>{const f=pf(n);return`<span class="tpPic">${f?`<img src="${PICSRC(f)}" alt="" decoding="async">`:ic(I.bowl)}</span>`},
+    col=(x,i)=>x?`<button class="tpC tp${i+1}" data-act="pickCand" data-i="${i}">${i===0?'<svg class="tpCrown" viewBox="0 0 32 22" aria-hidden="true"><path d="M3 20h26L27 6l-6 6-5-10-5 10-6-6z" fill="currentColor"/></svg>':""}${pic(x.f.name)}<b>${esc(x.f.name)}</b><small>${fmt(x.f.kcal)} kcal</small><span class="tpPct">${Math.round(x.p*100)}% match</span></button>`:"<span></span>",
+    k=kindsFor(top.f),sh=shopsFor(C.map(x=>x.f.name));
+  o.innerHTML=`<div class="card result top3"><h2>Macaron's top 3</h2><p class="sub">${(top.p<.7||top.p-(C[1]?.p||0)<.3)?"Not very sure this time. Tap the one that matches.":"Tap the one that matches."}</p>
+  <div class="tpPod">${col(C[1],1)}${col(C[0],0)}${col(C[2],2)}</div>
+  <div class="tpNot"><h3>Not any of these?</h3>${k.length?`<p>Maybe it's a different kind:</p><div class="tpKinds">${k.map(f=>{const g=pf(f.name);return`<button data-act="pickKind" data-n="${esc(f.name)}">${g?`<img src="${PICSRC(g)}" alt="" decoding="async">`:""}<span>${esc(f.name)}</span><small>${fmt(f.kcal)}</small></button>`}).join("")}</div>`:""}
+  <div class="tpMore">${sh.length?`<label class="tpShop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9M4 9h16v10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM9 20v-6h6v6"/></svg><span>Shops (${sh.length})</span><select id="shopPick" aria-label="Shop versions"><option value="">${sh.length} shop versions</option>${sh.map(f=>`<option value="${esc(f.name)}">${f.name.toLowerCase().startsWith(f.place.replace(/^[^A-Za-z0-9]+/,"").split(" ")[0].toLowerCase())?"":esc(f.place)+": "}${esc(f.name)}, ${fmt(f.kcal)} kcal</option>`).join("")}</select></label>`:""}<button class="tpSearch" data-act="openDish" data-t="local"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg><span>Search instead</span></button></div></div></div>`;
+  requestAnimationFrame(()=>{const c=o.querySelector(".top3");if(c)c.scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})});return}
   o.innerHTML=""}
 function scanSum(){const r=scanRes,on=r.items.filter(x=>x.on),o=r.oil,t={};for(const f of[...NF,"low","high"]){let v=on.reduce((a,x)=>a+num(x[f]),0);if(["kcal","low","high"].includes(f))v*=o;if(f==="f"||f==="sat")v*=1+(o-1)*3;t[f]=v}return{s:t,on}}
 function updateScanTotal(){const r=scanRes;if(!r||!$("#sumK"))return;const{s:t,on}=scanSum(),m=r.mult;
