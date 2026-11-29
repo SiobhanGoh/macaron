@@ -1,14 +1,20 @@
-2026-11-29 14:50:21 UTC
+2026-11-29 14:53:23 UTC
 stage: drawing
-pictures made: 0
-minutes running: 9
+pictures made: 2
+minutes running: 12
 
-Disabling torchao because diffusers requires `torchao>=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao>=0.15.0'`.
-/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:206: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
-  warnings.warn(
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 63%|████████████████████████▋              | 113M/179M [00:02<00:01, 45.1MB/s]
+ 66%|█████████████████████████▋             | 118M/179M [00:02<00:01, 44.0MB/s]
+ 68%|██████████████████████████▋            | 122M/179M [00:02<00:01, 43.9MB/s]
+ 72%|████████████████████████████▎          | 129M/179M [00:02<00:00, 51.8MB/s]
+ 76%|█████████████████████████████▌         | 136M/179M [00:02<00:00, 54.9MB/s]
+ 80%|███████████████████████████████▎       | 143M/179M [00:02<00:00, 61.3MB/s]
+ 85%|████████████████████████████████▉      | 151M/179M [00:02<00:00, 65.7MB/s]
+ 89%|██████████████████████████████████▋    | 159M/179M [00:03<00:00, 69.0MB/s]
+ 93%|████████████████████████████████████▏  | 166M/179M [00:03<00:00, 70.3MB/s]
+ 97%|█████████████████████████████████████▊ | 173M/179M [00:03<00:00, 70.2MB/s]
+  0%|                                               | 0.00/179M [00:00<?, ?B/s]
+100%|████████████████████████████████████████| 179M/179M [00:00<00:00, 858GB/s]
 
-
-[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
 
 
