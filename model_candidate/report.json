@@ -1,53 +1,91 @@
 {
- "version": 10,
- "final_photos": 9077,
- "right_first_time": 0.7932,
- "in_top_3": 0.8936,
+ "version": 11,
+ "final_photos": 15308,
+ "right_first_time": 0.6276,
+ "in_top_3": 0.7542,
  "best_check": {
-  "top1": 0.7847306132316589,
-  "top3": 0.8948991894721985
+  "top1": 0.6190413236618042,
+  "since": 0,
+  "top3": 0.7547867298126221
  },
- "dishes": 864,
- "started_from_v9": true,
- "dishes_known_before": 785,
+ "dishes": 1278,
+ "started_from_v10": true,
+ "dishes_known_by_v10": 861,
+ "dishes_from_v9": 148,
+ "app_dishes_wanted": 1297,
  "weakest": [
   [
-   "7-Eleven nasi lemak",
+   "Americano, iced",
    {
     "photos": 4,
     "right": 0.0
    }
   ],
   [
-   "Andaman grilled seafood platter, per person",
+   "Auntea Jenny Hong Kong lemon tea",
    {
-    "photos": 4,
+    "photos": 8,
+    "right": 0.0
+   }
+  ],
+  [
+   "Ayam Goreng McD",
+   {
+    "photos": 3,
     "right": 0.0
    }
   ],
   [
    "Baked cheese pasta",
    {
-    "photos": 4,
+    "photos": 12,
     "right": 0.0
    }
   ],
   [
-   "Braised chicken feet with mushrooms",
+   "Baked cheese tart",
    {
     "photos": 4,
     "right": 0.0
    }
   ],
   [
-   "Buldak hot chicken ramen",
+   "Banana leaf rice, vegetarian",
    {
-    "photos": 4,
+    "photos": 3,
     "right": 0.0
    }
   ],
   [
-   "Chicken burrito",
+   "Beef bacon, fried",
+   {
+    "photos": 9,
+    "right": 0.0
+   }
+  ],
+  [
+   "Build-your-own salad bowl",
+   {
+    "photos": 8,
+    "right": 0.0
+   }
+  ],
+  [
+   "Buldak carbonara ramen",
+   {
+    "photos": 3,
+    "right": 0.0
+   }
+  ],
+  [
+   "Bungeoppang (fish-shaped red bean pastry)",
+   {
+    "photos": 7,
+    "right": 0.0
+   }
+  ],
+  [
+   "Caramel macchiato, iced",
    {
     "photos": 4,
     "right": 0.0
@@ -56,379 +94,344 @@
   [
    "Chicken chop (Steven's Corner)",
    {
+    "photos": 12,
+    "right": 0.0
+   }
+  ],
+  [
+   "Chicken sandwich, grilled",
+   {
+    "photos": 8,
+    "right": 0.0
+   }
+  ],
+  [
+   "Chicken teriyaki don",
+   {
     "photos": 4,
     "right": 0.0
    }
   ],
   [
-   "Chocolate muffin",
+   "Chilli pan mee",
+   {
+    "photos": 4,
+    "right": 0.0
+   }
+  ],
+  [
+   "Chocolate milk, packet",
+   {
+    "photos": 7,
+    "right": 0.0
+   }
+  ],
+  [
+   "Christine's bun",
+   {
+    "photos": 3,
+    "right": 0.0
+   }
+  ],
+  [
+   "Cold potato salad (Japanese/Korean style)",
+   {
+    "photos": 8,
+    "right": 0.0
+   }
+  ],
+  [
+   "Cong Caphe Vietnamese iced coffee with condensed milk",
+   {
+    "photos": 3,
+    "right": 0.0
+   }
+  ],
+  [
+   "Corn snack pack",
+   {
+    "photos": 3,
+    "right": 0.0
+   }
+  ],
+  [
+   "Corned beef (canned)",
    {
     "photos": 6,
+    "right": 0.0
+   }
+  ],
+  [
+   "Cream of corn soup",
+   {
+    "photos": 8,
+    "right": 0.0
+   }
+  ],
+  [
+   "Daily Greens grain bowl with chicken",
+   {
+    "photos": 3,
     "right": 0.0
    }
   ],
   [
    "Dak-kkochi (chicken skewer)",
    {
-    "photos": 4,
+    "photos": 12,
     "right": 0.0
    }
   ],
   [
-   "FamilyMart oden, tofu puff",
+   "Delirium Belgian mussels with fries",
+   {
+    "photos": 3,
+    "right": 0.0
+   }
+  ],
+  [
+   "Doritos Nacho Cheese",
    {
     "photos": 4,
     "right": 0.0
    }
   ],
   [
-   "Hot & Roll chicken roll",
+   "Dragon roll",
    {
     "photos": 4,
     "right": 0.0
    }
   ],
   [
-   "Kari kepala ikan",
+   "Dragon-i braised pork belly with rice",
    {
-    "photos": 4,
+    "photos": 3,
     "right": 0.0
    }
   ],
   [
-   "Knife-cut noodles with beef",
+   "Esquire Kitchen sweet and sour fish with rice",
    {
-    "photos": 4,
+    "photos": 5,
     "right": 0.0
    }
   ],
   [
-   "Nasi goreng ikan masin",
-   {
-    "photos": 4,
-    "right": 0.0
-   }
-  ],
-  [
-   "Nasi kandar",
-   {
-    "photos": 4,
-    "right": 0.0
-   }
-  ],
-  [
-   "Pan-fried beef pancake",
-   {
-    "photos": 4,
-    "right": 0.0
-   }
-  ],
-  [
-   "Paper thosai",
-   {
-    "photos": 4,
-    "right": 0.0
-   }
-  ],
-  [
-   "Popiah, 1 roll",
-   {
-    "photos": 4,
-    "right": 0.0
-   }
-  ],
-  [
-   "Roti bom",
-   {
-    "photos": 4,
-    "right": 0.0
-   }
-  ],
-  [
-   "Yong tau foo, soup",
-   {
-    "photos": 4,
-    "right": 0.0
-   }
-  ],
-  [
-   "myNEWS Maru bento, chicken",
-   {
-    "photos": 4,
-    "right": 0.0
-   }
-  ],
-  [
-   "Mexican rice",
-   {
-    "photos": 8,
-    "right": 0.125
-   }
-  ],
-  [
-   "Fried fish cake",
+   "FamilyMart nasi lemak",
    {
     "photos": 7,
-    "right": 0.143
-   }
-  ],
-  [
-   "Chicken fajitas",
-   {
-    "photos": 13,
-    "right": 0.154
-   }
-  ],
-  [
-   "Chicken paella",
-   {
-    "photos": 6,
-    "right": 0.167
-   }
-  ],
-  [
-   "Green apple",
-   {
-    "photos": 6,
-    "right": 0.167
-   }
-  ],
-  [
-   "Prawn mee",
-   {
-    "photos": 6,
-    "right": 0.167
-   }
-  ],
-  [
-   "Coq au vin",
-   {
-    "photos": 9,
-    "right": 0.222
-   }
-  ],
-  [
-   "Plum",
-   {
-    "photos": 9,
-    "right": 0.222
-   }
-  ],
-  [
-   "6-inch Veggie Delite with egg",
-   {
-    "photos": 4,
-    "right": 0.25
-   }
-  ],
-  [
-   "Apple",
-   {
-    "photos": 4,
-    "right": 0.25
-   }
-  ],
-  [
-   "Ayam masak kicap with rice and sayur",
-   {
-    "photos": 4,
-    "right": 0.25
-   }
-  ],
-  [
-   "Beef enchiladas",
-   {
-    "photos": 4,
-    "right": 0.25
-   }
-  ],
-  [
-   "Big bao (dai bao)",
-   {
-    "photos": 4,
-    "right": 0.25
-   }
-  ],
-  [
-   "Blueberries",
-   {
-    "photos": 4,
-    "right": 0.25
-   }
-  ],
-  [
-   "Chee cheong fun (SS2 morning market)",
-   {
-    "photos": 4,
-    "right": 0.25
-   }
-  ],
-  [
-   "Chicken shawarma wrap",
-   {
-    "photos": 4,
-    "right": 0.25
-   }
-  ],
-  [
-   "Chocolate banana milkshake",
-   {
-    "photos": 4,
-    "right": 0.25
-   }
-  ],
-  [
-   "Curry squid",
-   {
-    "photos": 4,
-    "right": 0.25
-   }
-  ],
-  [
-   "Duck confit with potatoes",
-   {
-    "photos": 4,
-    "right": 0.25
-   }
-  ],
-  [
-   "Economy rice: steamed fish, tofu, greens",
-   {
-    "photos": 4,
-    "right": 0.25
+    "right": 0.0
    }
   ],
   [
    "FamilyMart oden, egg",
    {
-    "photos": 4,
-    "right": 0.25
+    "photos": 8,
+    "right": 0.0
    }
   ],
   [
-   "Fried fish fillet",
+   "FamilyMart oden, radish",
    {
-    "photos": 4,
-    "right": 0.25
+    "photos": 3,
+    "right": 0.0
    }
   ],
   [
-   "Guava",
+   "FamilyMart onigiri, chicken teriyaki",
    {
-    "photos": 4,
-    "right": 0.25
+    "photos": 8,
+    "right": 0.0
    }
   ],
   [
-   "Half-boiled eggs",
+   "FamilyMart roll cake",
    {
-    "photos": 4,
-    "right": 0.25
+    "photos": 6,
+    "right": 0.0
    }
   ],
   [
-   "Hot plate tofu",
+   "Frankfurters, beef",
    {
-    "photos": 4,
-    "right": 0.25
+    "photos": 10,
+    "right": 0.0
    }
   ],
   [
-   "Hui Lau Shan mango pomelo sago",
+   "Frankfurters, chicken cheese",
    {
-    "photos": 4,
-    "right": 0.25
+    "photos": 10,
+    "right": 0.0
    }
   ],
   [
-   "Kopi ais",
+   "Fresh orange juice, no sugar",
    {
-    "photos": 4,
-    "right": 0.25
+    "photos": 8,
+    "right": 0.0
    }
   ],
   [
-   "Kung pao chicken",
+   "Grilled chicken breast",
    {
-    "photos": 4,
-    "right": 0.25
+    "photos": 6,
+    "right": 0.0
    }
   ],
   [
-   "Limau ais kurang manis",
+   "Gulai ayam",
    {
-    "photos": 4,
-    "right": 0.25
+    "photos": 8,
+    "right": 0.0
    }
   ],
   [
-   "Lotus root soup, vegetarian",
+   "Gulai ikan",
    {
-    "photos": 4,
-    "right": 0.25
+    "photos": 5,
+    "right": 0.0
    }
   ],
   [
-   "Mango sago pomelo",
+   "Hainan chicken rice (Hometown Hainan Coffee)",
    {
-    "photos": 4,
-    "right": 0.25
+    "photos": 5,
+    "right": 0.0
    }
   ],
   [
-   "Massaman curry with rice",
+   "Halla Holla Korean corn dog",
    {
-    "photos": 4,
-    "right": 0.25
+    "photos": 8,
+    "right": 0.0
    }
   ],
   [
-   "McChicken",
+   "Ham and cheese sandwich",
    {
-    "photos": 4,
-    "right": 0.25
+    "photos": 3,
+    "right": 0.0
    }
   ],
   [
-   "Mee siam",
+   "Hash brown",
    {
-    "photos": 4,
-    "right": 0.25
+    "photos": 6,
+    "right": 0.0
    }
   ],
   [
-   "Mutton curry with rice",
+   "Herbal Farmer herbal jelly",
    {
     "photos": 4,
-    "right": 0.25
+    "right": 0.0
    }
   ],
   [
-   "Nasi goreng belacan",
+   "I Love Yoo! soy milk",
    {
-    "photos": 4,
-    "right": 0.25
+    "photos": 8,
+    "right": 0.0
    }
   ],
   [
-   "Nasi lemak rendang ayam",
+   "Kani salad",
    {
-    "photos": 4,
-    "right": 0.25
+    "photos": 3,
+    "right": 0.0
    }
   ],
   [
-   "Pecan pie",
+   "Ki Ki dry noodles with scallion oil",
    {
-    "photos": 4,
-    "right": 0.25
+    "photos": 3,
+    "right": 0.0
    }
   ],
   [
-   "Pizza, thin crust",
+   "Kim Gary yin yong (coffee and tea)",
+   {
+    "photos": 3,
+    "right": 0.0
+   }
+  ],
+  [
+   "Kimchi pancake (kimchijeon)",
+   {
+    "photos": 8,
+    "right": 0.0
+   }
+  ],
+  [
+   "Koala's March Chocolate",
+   {
+    "photos": 3,
+    "right": 0.0
+   }
+  ],
+  [
+   "Lamb dumplings, boiled",
+   {
+    "photos": 7,
+    "right": 0.0
+   }
+  ],
+  [
+   "Lap cheong (Chinese sausage)",
+   {
+    "photos": 10,
+    "right": 0.0
+   }
+  ],
+  [
+   "Larb gai",
    {
     "photos": 4,
-    "right": 0.25
+    "right": 0.0
+   }
+  ],
+  [
+   "Latte, iced",
+   {
+    "photos": 7,
+    "right": 0.0
+   }
+  ],
+  [
+   "Lay's Classic",
+   {
+    "photos": 5,
+    "right": 0.0
+   }
+  ],
+  [
+   "Lindt hot chocolate",
+   {
+    "photos": 3,
+    "right": 0.0
+   }
+  ],
+  [
+   "LingLing LongLong fusion rice bowl",
+   {
+    "photos": 3,
+    "right": 0.0
+   }
+  ],
+  [
+   "Little Nyonya ayam buah keluak with rice",
+   {
+    "photos": 3,
+    "right": 0.0
+   }
+  ],
+  [
+   "Long Jing Dongpo pork with rice",
+   {
+    "photos": 3,
+    "right": 0.0
    }
   ]
  ],
@@ -436,46 +439,211 @@
   {
    "dish": "Char kway teow / Kway teow goreng",
    "taken_for": "Mee goreng mamak",
+   "times": 10
+  },
+  {
+   "dish": "Chocolate eclair",
+   "taken_for": "Chocolate éclair",
    "times": 8
   },
   {
-   "dish": "Briyani rice",
-   "taken_for": "Nasi briyani ayam",
+   "dish": "Halla Holla Korean corn dog",
+   "taken_for": "Pisang goreng",
+   "times": 7
+  },
+  {
+   "dish": "Nando's half chicken",
+   "taken_for": "Grilled chicken chop with salad",
+   "times": 7
+  },
+  {
+   "dish": "Matcha Eight matcha cake",
+   "taken_for": "Matcha latte, iced",
+   "times": 7
+  },
+  {
+   "dish": "Grilled lean beef with asparagus and mash",
+   "taken_for": "Steak with vegetables",
    "times": 6
   },
   {
-   "dish": "Popiah, fresh",
-   "taken_for": "Spring rolls, fried",
+   "dish": "Gyudon, mini with salad",
+   "taken_for": "Gyudon",
    "times": 6
   },
   {
-   "dish": "Asam laksa",
-   "taken_for": "Curry laksa",
-   "times": 5
+   "dish": "Moules frites (mussels and fries)",
+   "taken_for": "Butter prawns",
+   "times": 6
+  },
+  {
+   "dish": "Nasi lemak rice",
+   "taken_for": "Nasi lemak biasa",
+   "times": 6
+  },
+  {
+   "dish": "Sate padang",
+   "taken_for": "Satay ayam",
+   "times": 6
+  },
+  {
+   "dish": "Sweet and sour pork",
+   "taken_for": "Sweet and sour pork with rice",
+   "times": 6
+  },
+  {
+   "dish": "Teh tarik",
+   "taken_for": "Masala tea",
+   "times": 6
+  },
+  {
+   "dish": "Nando's spicy rice",
+   "taken_for": "Stir-fried greens",
+   "times": 6
+  },
+  {
+   "dish": "Yong tau foo (PJ Old Town)",
+   "taken_for": "Yong tau foo, soup",
+   "times": 6
+  },
+  {
+   "dish": "Stir-fried broccoli",
+   "taken_for": "Sup ayam with rice",
+   "times": 6
   },
   {
    "dish": "7-Eleven nasi lemak",
    "taken_for": "Nasi lemak biasa",
-   "times": 4
-  },
-  {
-   "dish": "Brownie",
-   "taken_for": "Chocolate cake",
-   "times": 4
+   "times": 5
   },
   {
    "dish": "Curry laksa",
    "taken_for": "Asam laksa",
-   "times": 4
+   "times": 5
   },
   {
-   "dish": "Curry mee",
+   "dish": "Dak-kkochi (chicken skewer)",
+   "taken_for": "Yakitori",
+   "times": 5
+  },
+  {
+   "dish": "Egg and tomato stir-fry with rice",
+   "taken_for": "Tomato egg stir-fry",
+   "times": 5
+  },
+  {
+   "dish": "Lotus root soup, vegetarian",
+   "taken_for": "Lotus root and peanut soup with pork ribs",
+   "times": 5
+  },
+  {
+   "dish": "Mee goreng mamak",
+   "taken_for": "Char kway teow / Kway teow goreng",
+   "times": 5
+  },
+  {
+   "dish": "Okonomiyaki",
+   "taken_for": "Takoyaki",
+   "times": 5
+  },
+  {
+   "dish": "Peony roast meat rice",
+   "taken_for": "Char siu rice",
+   "times": 5
+  },
+  {
+   "dish": "Popiah, 1 roll",
+   "taken_for": "Popiah, fresh",
+   "times": 5
+  },
+  {
+   "dish": "Portuguese egg tart",
+   "taken_for": "Egg tart",
+   "times": 5
+  },
+  {
+   "dish": "Dandy grilled chicken plate",
+   "taken_for": "Hainanese chicken chop",
+   "times": 5
+  },
+  {
+   "dish": "Korean BBQ, typical meal",
+   "taken_for": "Samgyeopsal set with rice",
+   "times": 5
+  },
+  {
+   "dish": "Milk tea, 0% sugar, no pearls",
+   "taken_for": "Teh tarik",
+   "times": 5
+  },
+  {
+   "dish": "Pizza, pepperoni",
+   "taken_for": "Pizza",
+   "times": 5
+  },
+  {
+   "dish": "Pizza, thin crust",
+   "taken_for": "Pizza",
+   "times": 5
+  },
+  {
+   "dish": "Beef burger with fries",
+   "taken_for": "Cheeseburger",
+   "times": 5
+  },
+  {
+   "dish": "Asam laksa",
    "taken_for": "Curry laksa",
    "times": 4
   },
   {
-   "dish": "Garden salad",
-   "taken_for": "Chicken caesar salad",
+   "dish": "Asam pedas fish, 1 piece",
+   "taken_for": "Steamed fish with rice and greens",
+   "times": 4
+  },
+  {
+   "dish": "Bean sprouts stir-fry",
+   "taken_for": "Pad thai",
+   "times": 4
+  },
+  {
+   "dish": "Briyani rice",
+   "taken_for": "Nasi briyani ayam",
+   "times": 4
+  },
+  {
+   "dish": "Cempedak",
+   "taken_for": "Jackfruit (nangka)",
+   "times": 4
+  },
+  {
+   "dish": "Dim sum breakfast",
+   "taken_for": "Har gow",
+   "times": 4
+  },
+  {
+   "dish": "Fried wantan",
+   "taken_for": "Wantan mee, dry",
+   "times": 4
+  },
+  {
+   "dish": "Har gow",
+   "taken_for": "Gyoza",
+   "times": 4
+  },
+  {
+   "dish": "Ice cream",
+   "taken_for": "Frozen yogurt",
+   "times": 4
+  },
+  {
+   "dish": "Korean army stew (budae jjigae) at home",
+   "taken_for": "Army stew (budae jjigae)",
+   "times": 4
+  },
+  {
+   "dish": "Lamb chop with fries",
+   "taken_for": "Steak with vegetables",
    "times": 4
   },
   {
@@ -484,18 +652,48 @@
    "times": 4
   },
   {
-   "dish": "Salmon sashimi and rice",
-   "taken_for": "Sushi plates",
+   "dish": "Mee rebus",
+   "taken_for": "Mee jawa",
    "times": 4
   },
   {
-   "dish": "Soft serve cone",
-   "taken_for": "Mixue ice cream cone",
+   "dish": "Nasi lemak rendang ayam",
+   "taken_for": "Nasi lemak biasa",
    "times": 4
   },
   {
-   "dish": "Tacos",
-   "taken_for": "Fish tacos",
+   "dish": "Nasi lemak telur mata",
+   "taken_for": "Nasi lemak biasa",
+   "times": 4
+  },
+  {
+   "dish": "Plain naan",
+   "taken_for": "Chapati with dhal",
+   "times": 4
+  },
+  {
+   "dish": "Roti telur",
+   "taken_for": "French toast",
+   "times": 4
+  },
+  {
+   "dish": "Shish tawook, 1 skewer",
+   "taken_for": "Lamb skewers (BBQ)",
+   "times": 4
+  },
+  {
+   "dish": "Spaghetti meatballs",
+   "taken_for": "Spaghetti bolognese",
+   "times": 4
+  },
+  {
+   "dish": "Tofu and vegetable stir-fry, no rice",
+   "taken_for": "Tofu and vegetable stir-fry with rice",
+   "times": 4
+  },
+  {
+   "dish": "Tofu, braised",
+   "taken_for": "Braised tofu (economy rice)",
    "times": 4
   },
   {
@@ -504,411 +702,104 @@
    "times": 4
   },
   {
-   "dish": "Andaman grilled seafood platter, per person",
-   "taken_for": "Fish and chips",
-   "times": 3
+   "dish": "Auntea Jenny Hong Kong lemon tea",
+   "taken_for": "Tau fu fah",
+   "times": 4
   },
   {
-   "dish": "Beef bourguignon",
-   "taken_for": "Coq au vin",
-   "times": 3
+   "dish": "Chilli pan mee",
+   "taken_for": "Pan mee, soup",
+   "times": 4
   },
   {
-   "dish": "Big bao (dai bao)",
-   "taken_for": "Xiao long bao",
-   "times": 3
+   "dish": "Dakgangjeong (sweet crispy chicken)",
+   "taken_for": "Korean fried chicken, yangnyeom",
+   "times": 4
   },
   {
-   "dish": "Buldak hot chicken ramen",
-   "taken_for": "Tteokbokki",
-   "times": 3
-  },
-  {
-   "dish": "Butter chicken with naan",
-   "taken_for": "Chicken curry with rice",
-   "times": 3
-  },
-  {
-   "dish": "Butter croissant",
-   "taken_for": "Pain au chocolat",
-   "times": 3
-  },
-  {
-   "dish": "Cream puff",
-   "taken_for": "Beard Papa original cream puff",
-   "times": 3
-  },
-  {
-   "dish": "Dak-kkochi (chicken skewer)",
-   "taken_for": "Lamb skewers (BBQ)",
-   "times": 3
-  },
-  {
-   "dish": "FamilyMart oden, egg",
-   "taken_for": "FamilyMart oden, fish cake",
-   "times": 3
-  },
-  {
-   "dish": "Fish and chips",
-   "taken_for": "Fried calamari",
-   "times": 3
-  },
-  {
-   "dish": "Fish tacos",
-   "taken_for": "Tacos",
-   "times": 3
-  },
-  {
-   "dish": "Fried wantan",
-   "taken_for": "Wantan mee, dry",
-   "times": 3
-  },
-  {
-   "dish": "Frozen yogurt",
-   "taken_for": "Ice cream",
-   "times": 3
-  },
-  {
-   "dish": "Ice cream",
-   "taken_for": "Frozen yogurt",
-   "times": 3
-  },
-  {
-   "dish": "Lamb skewers (BBQ)",
-   "taken_for": "Satay ayam",
-   "times": 3
-  },
-  {
-   "dish": "Mee goreng mamak",
-   "taken_for": "Char kway teow / Kway teow goreng",
-   "times": 3
-  },
-  {
-   "dish": "Nasi lemak rendang ayam",
-   "taken_for": "Nasi lemak biasa",
-   "times": 3
-  },
-  {
-   "dish": "Popiah, 1 roll",
-   "taken_for": "Popiah, fresh",
-   "times": 3
-  },
-  {
-   "dish": "Popiah, fresh",
-   "taken_for": "Chapati with dhal",
-   "times": 3
-  },
-  {
-   "dish": "Portuguese egg tart",
-   "taken_for": "Egg tart",
-   "times": 3
-  },
-  {
-   "dish": "Roti bom",
-   "taken_for": "Roti canai kosong",
-   "times": 3
-  },
-  {
-   "dish": "Roti telur",
-   "taken_for": "French toast",
-   "times": 3
-  },
-  {
-   "dish": "Shish tawook, 1 skewer",
-   "taken_for": "Lamb skewers (BBQ)",
-   "times": 3
-  },
-  {
-   "dish": "Spring rolls, fried",
-   "taken_for": "Samosa",
-   "times": 3
-  },
-  {
-   "dish": "Steak frites",
-   "taken_for": "Steak with vegetables",
-   "times": 3
-  },
-  {
-   "dish": "Steak with vegetables",
-   "taken_for": "Steak frites",
-   "times": 3
-  },
-  {
-   "dish": "Sweet and sour pork",
+   "dish": "Esquire Kitchen sweet and sour fish with rice",
    "taken_for": "Sweet and sour pork with rice",
-   "times": 3
+   "times": 4
   },
   {
-   "dish": "ABC soup with chicken and rice",
-   "taken_for": "Sup ayam with rice",
-   "times": 2
+   "dish": "Fish & Co seafood platter for one",
+   "taken_for": "Fish and chips",
+   "times": 4
   },
   {
-   "dish": "Apple pie",
-   "taken_for": "Chicken pie",
-   "times": 2
+   "dish": "Latte, iced",
+   "taken_for": "Latte",
+   "times": 4
   },
   {
-   "dish": "Bagel with cream cheese",
-   "taken_for": "Bagel, plain",
-   "times": 2
-  },
-  {
-   "dish": "Beard Papa original cream puff",
-   "taken_for": "Chocolate éclair",
-   "times": 2
-  },
-  {
-   "dish": "Beef ball noodle soup",
-   "taken_for": "Beef noodle soup",
-   "times": 2
-  },
-  {
-   "dish": "Beef noodle soup",
-   "taken_for": "Boat noodles",
-   "times": 2
-  },
-  {
-   "dish": "Boat noodles",
-   "taken_for": "Minced pork soup",
-   "times": 2
-  },
-  {
-   "dish": "Brownie",
-   "taken_for": "Chocolate muffin",
-   "times": 2
-  },
-  {
-   "dish": "Burrito bowl, chicken",
-   "taken_for": "Tonkatsu set",
-   "times": 2
-  },
-  {
-   "dish": "Butter cake",
-   "taken_for": "White bread",
-   "times": 2
-  },
-  {
-   "dish": "Carrot cake with cream cheese",
-   "taken_for": "Lo bak go, pan-fried radish cake",
-   "times": 2
-  },
-  {
-   "dish": "Chee cheong fun (SS2 morning market)",
-   "taken_for": "Chee cheong fun, plain",
-   "times": 2
-  },
-  {
-   "dish": "Cheeseburger",
-   "taken_for": "Club sandwich",
-   "times": 2
-  },
-  {
-   "dish": "Cheeseburger",
-   "taken_for": "Hot dog",
-   "times": 2
-  },
-  {
-   "dish": "Cheesecake",
-   "taken_for": "Chocolate cake",
-   "times": 2
-  },
-  {
-   "dish": "Chicken curry with rice",
-   "taken_for": "Ramen, shoyu",
-   "times": 2
-  },
-  {
-   "dish": "Chicken fajitas",
-   "taken_for": "Chicken curry with rice",
-   "times": 2
-  },
-  {
-   "dish": "Chicken pie",
-   "taken_for": "Apple pie",
-   "times": 2
-  },
-  {
-   "dish": "Chickpea and cucumber salad",
-   "taken_for": "Greek salad",
-   "times": 2
+   "dish": "Nando's chicken butterfly",
+   "taken_for": "Grilled chicken chop with salad",
+   "times": 4
   }
  ],
  "confidence": [
   {
    "confidence": "0% to 20%",
-   "photos": 781,
-   "right": 0.245
+   "photos": 2575,
+   "right": 0.167
   },
   {
    "confidence": "20% to 40%",
-   "photos": 1203,
-   "right": 0.485
+   "photos": 3045,
+   "right": 0.4
   },
   {
    "confidence": "40% to 60%",
-   "photos": 1280,
-   "right": 0.705
+   "photos": 2522,
+   "right": 0.621
   },
   {
    "confidence": "60% to 80%",
-   "photos": 1837,
-   "right": 0.898
+   "photos": 2751,
+   "right": 0.819
   },
   {
    "confidence": "80% to 90%",
-   "photos": 1505,
-   "right": 0.957
+   "photos": 1865,
+   "right": 0.909
   },
   {
    "confidence": "90% to 100%",
-   "photos": 2471,
-   "right": 0.984
+   "photos": 2550,
+   "right": 0.959
   }
  ],
  "left_out_for_too_few_photos": [
-  "Air katira",
-  "Air mata kucing",
-  "Ajitama (ramen egg)",
-  "Ayam goreng berempah, air fryer",
-  "Banana leaf rice (Sri Nirwana Maju)",
-  "Banana leaf rice, vegetarian",
-  "Beancurd skin roll, steamed",
-  "Bee hoon soup with fish balls and greens",
-  "Brown rice (economy rice)",
-  "Cauliflower rice",
-  "Cempedak",
-  "Cendol cake",
-  "Chai boey (mustard greens stew)",
-  "Cham ais",
-  "Chicken and vegetable soup with bread",
-  "Chicken burger, crispy",
-  "Chicken sandwich, grilled",
-  "Chocolate eclair",
-  "Coleslaw",
-  "Creamy mushroom chicken pasta",
-  "Curry vegetables (sayur lodeh)",
-  "Delirium Belgian mussels with fries",
-  "Dragon-i dan dan noodles",
-  "Egg fried rice with vegetables",
-  "Egg mayo sandwich",
-  "Egg sandwich",
-  "FamilyMart oden, crab stick",
-  "FamilyMart oden, fish ball stick",
-  "FamilyMart oden, radish",
-  "FamilyMart onigiri, chicken teriyaki",
-  "FamilyMart onigiri, spicy tuna",
-  "Fish curry with rice",
-  "Fish head mee hoon, clear soup",
-  "Fish porridge",
-  "Fresh orange juice, no sugar",
-  "Fruit tea, less sugar",
-  "Greek yogurt bowl with berries and granola",
-  "Grilled chicken breast",
-  "Grilled chicken salad",
-  "Grilled chicken wings (BBQ)",
-  "Gummy bears",
-  "Gyudon, mini with salad",
-  "Hacks",
-  "Hainan chicken rice (Hometown Hainan Coffee)",
-  "Half-boiled eggs with wholemeal toast",
-  "Hansang japchae",
-  "Haw flakes",
-  "Honey butter biscuit",
-  "Horlicks ais",
-  "Instant noodles, curry (Maggi)",
-  "Jackfruit (nangka)",
-  "Jagung cheese",
-  "Kacang putih mix",
-  "Kangkung belacan with tofu and rice",
-  "Kek lapis legit",
-  "Kimbap",
-  "Kimchi fried rice with egg, home-style",
-  "Kimchi ramyeon",
-  "Kita vegetarian rice bowl",
-  "Korean army stew (budae jjigae) at home",
-  "Lindt hot chocolate",
-  "Long Jing green tea chicken",
-  "Mee goreng, home-style",
-  "Mee tarik goreng with beef",
-  "Milo ais",
-  "Nasi briyani, rice only",
-  "Nasi campur: ayam bakar, sayur, ulam",
-  "Nasi goreng seafood",
-  "Nasi lemak kerang",
-  "Nasi lemak sambal sotong",
-  "Nasi lemak telur rebus, kurang nasi",
-  "Nasi mandi ayam",
-  "Nasi mandi ayam, half rice",
-  "Nathan's Famous hot dog",
-  "Oden",
-  "Oil rice (chicken rice)",
-  "Old cucumber soup with pork ribs",
-  "Orange",
-  "Original Recipe chicken, 2 pieces",
-  "Original chicken, 2 pieces",
-  "Overnight oats with Greek yogurt and berries, light",
-  "Paradise Dynasty dan dan noodles",
-  "Peanut butter toast",
-  "Pear",
-  "Pho Vietz Vietnamese drip coffee",
-  "Pizza, cheese stuffed crust",
-  "Plain fried rice",
-  "Poached eggs",
-  "Pork noodle soup, lean pork only",
-  "Pork porridge",
-  "Pretzel, cinnamon sugar",
-  "Putien Bian Rou soup (meat dumplings)",
-  "Quarter chicken with 3 sides",
-  "Ramyeon with egg",
-  "Rekindle Chocolate Tuxedo cake",
-  "Roasted chicken rice (Choon Yien)",
-  "Roti cheese",
-  "Roti john",
-  "Roti telur bawang",
-  "Sausage McMuffin with egg",
-  "Seafood ramyeon (jjamppong style)",
-  "Seaweed snack",
-  "Shin Ramyun with egg and cheese",
-  "Soup Restaurant Samsui ginger chicken",
-  "Spaghetti aglio olio with chicken",
-  "Spaghetti aglio olio with prawns",
-  "Steamed Hainan bread with kaya",
-  "Steamed minced pork patty with rice",
-  "Steamed minced pork with salted egg",
-  "Steamed siakap with ginger and soy, rice and greens",
-  "Sticky rice",
-  "Sweet and sour chicken with rice",
-  "TGI Fridays Jack Daniel's glazed chicken",
-  "Tanghulu, grapes",
-  "Tanghulu, hawthorn (classic)",
-  "Tanghulu, mandarin",
-  "Tanghulu, mini strawberries",
-  "Tanghulu, mixed fruit",
-  "Tanghulu, strawberry",
-  "Texas Chicken, 2 pieces",
-  "Tofu and minced chicken with long beans",
-  "Tofu and vegetable stir-fry, no rice",
-  "Tomato egg noodle soup",
-  "Tomato egg stir-fry",
-  "Tuna salad",
-  "Tuna sandwich",
-  "Twix",
-  "Ulam with sambal on the side",
-  "Vitagen",
-  "Whipped potato with gravy",
-  "Yakult green tea",
-  "Yan Yan Strawberry",
-  "Yoursnackies snack pack",
-  "llaollao, medium tub with 3 toppings",
-  "myNEWS Maru onigiri, tuna mayo",
-  "myNEWS Maru sandwich, egg mayo"
+  "Ayam pongteh with rice",
+  "Beryl's hot chocolate",
+  "Cucur udang",
+  "Founders Bakery bun",
+  "Hot and sour soup",
+  "Laem Charoen deep-fried seabass with fish sauce",
+  "Le Bourne hot chocolate",
+  "Mamee Monster, big pack",
+  "Monster Curry omu curry rice",
+  "Nyonya chap chye with rice",
+  "Nyonya curry kapitan chicken with rice",
+  "Pai tee",
+  "Peranakan Place babi pongteh with rice",
+  "Red Bull",
+  "Sushi Zanmai Salmon Mentai Roll",
+  "Tanyu grilled fish, per person",
+  "Want Want Shelly Senbei",
+  "Wong Kok satay beef noodles",
+  "Yan Yan Chocolate"
  ],
- "same_photos_v9_vs_v10": {
-  "photos": 8547,
-  "v9_first": 0.8064,
-  "v9_top3": 0.9003,
-  "v10_first": 0.8144,
-  "v10_top3": 0.9064
+ "same_photos_v10_vs_v11": {
+  "photos": 12702,
+  "v10_first": 0.6862,
+  "v10_top3": 0.7893,
+  "v11_first": 0.6778,
+  "v11_top3": 0.7936
+ },
+ "dishes_new_to_v11": {
+  "photos": 2606,
+  "first": 0.383,
+  "top3": 0.5625
  }
 }
