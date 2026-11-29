@@ -273,19 +273,29 @@ input[type=range]{accent-color:var(--pandan);padding:0;border:0;background:trans
 .tp1 .tpPic{width:92px;height:92px}
 .tpCrown{height:22px;margin-bottom:-4px;color:#e9ad3c}
 .tpC b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13.5px;line-height:1.2;text-align:center;margin:8px 2px 2px;min-height:2.4em}
-.tp1 b{font:700 15.5px/1.2 var(--disp)}
+.tp1 b{font-size:16.5px;font-weight:900}
 .tpC small{font-size:12px;color:var(--mute);margin-bottom:5px}
 .tpPct{font-size:12px;font-weight:800;color:#fff;background:var(--ring);border-radius:999px;padding:2px 9px}
 .tp1{--ring:#f2c15a}.tp1 .tpPct{background:linear-gradient(90deg,#f2b84a,#e39a2f)}.tp2{--ring:#c9b1bc}.tp3{--ring:#e2a983}
 .tpNot{margin-top:14px;padding:14px;border-radius:20px;background:linear-gradient(180deg,#fff4ea,#fff9f3);box-shadow:inset 0 0 0 1.5px #f3dcc0}
-.tpNot h3{margin:0 0 2px;font:700 16px var(--disp);color:var(--ink)}
+.tpNot{padding:0;overflow:hidden}
+.tpNotH{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:12px 14px;border:0;background:none;box-shadow:none;text-align:left;color:var(--ink);cursor:pointer;min-height:56px}
+.tpNotH b{display:block;font:700 16px var(--disp)}.tpNotH small{display:block;font-size:13px;color:var(--mute)}
+.tpChev{width:30px;height:30px;flex:none;padding:5px;border-radius:50%;background:#fff;color:var(--sambal);box-shadow:0 2px 6px rgb(217 86 111/.15);transition:transform .3s var(--eo)}
+.tpNotH[aria-expanded="true"] .tpChev{transform:rotate(180deg)}
+.tpBody{padding:0 14px 4px}
+.tpBody p{margin:0 0 8px;font-size:13.5px;color:var(--mute)}
+.tpNotH[aria-expanded="true"] small{display:none}
+.tpBody.pop .tpKinds>*,.tpBody.pop .tpMore>*{animation:chipPop .38s var(--eo) both;animation-delay:calc(var(--d,0)*45ms)}
+@keyframes chipPop{from{opacity:0;transform:translateY(-6px) scale(.85)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.tpBody.pop .tpKinds>*,.tpBody.pop .tpMore>*{animation:none}}
 .tpNot p{margin:0 0 10px;font-size:13.5px;color:var(--mute)}
 .tpKinds{display:flex;flex-wrap:wrap;gap:8px}
 .tpKinds button{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:999px;padding:5px 12px 5px 5px;font-size:14px;color:var(--ink);box-shadow:none;min-height:40px;text-align:left}
 .tpKinds img{width:30px;height:30px;border-radius:50%;background:#fff;object-fit:contain}
 .tpKinds small{color:var(--mute);font-size:12px}
 .tpKinds button:nth-child(4n+1){background:#ffe3ea}.tpKinds button:nth-child(4n+2){background:#fff0d6}.tpKinds button:nth-child(4n+3){background:#e9f3df}.tpKinds button:nth-child(4n+4){background:#ede6fa}
-.tpMore{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.tpMore{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0;padding:4px 14px 14px}
 .tpMore>*{position:relative;display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 10px;border-radius:14px;border:0;font-size:14px;font-weight:700;white-space:nowrap;cursor:pointer}
 .tpMore svg{width:18px;height:18px;flex:none}
 .tpShop{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}.tpShop svg{color:var(--sambal)}
@@ -4663,8 +4673,8 @@ function renderScan(){const o=$("#scanOut");if(scanMode==="label"){o.innerHTML="
     k=kindsFor(top.f),sh=shopsFor(C.map(x=>x.f.name));
   o.innerHTML=`<div class="card result top3"><h2>Macaron's top 3</h2><p class="sub">${(top.p<.7||top.p-(C[1]?.p||0)<.3)?"Not very sure this time. Tap the one that matches.":"Tap the one that matches."}</p>
   <div class="tpPod">${col(C[1],1)}${col(C[0],0)}${col(C[2],2)}</div>
-  <div class="tpNot"><h3>Not any of these?</h3>${k.length?`<p>Maybe it's a different kind:</p><div class="tpKinds">${k.map(f=>{const g=pf(f.name);return`<button data-act="pickKind" data-n="${esc(f.name)}">${g?`<img src="${PICSRC(g)}" alt="" decoding="async">`:""}<span>${esc(f.name)}</span><small>${fmt(f.kcal)}</small></button>`}).join("")}</div>`:""}
-  <div class="tpMore">${sh.length?`<label class="tpShop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9M4 9h16v10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM9 20v-6h6v6"/></svg><span>Shops (${sh.length})</span><select id="shopPick" aria-label="Shop versions"><option value="">${sh.length} shop versions</option>${sh.map(f=>`<option value="${esc(f.name)}">${f.name.toLowerCase().startsWith(f.place.replace(/^[^A-Za-z0-9]+/,"").split(" ")[0].toLowerCase())?"":esc(f.place)+": "}${esc(f.name)}, ${fmt(f.kcal)} kcal</option>`).join("")}</select></label>`:""}<button class="tpSearch" data-act="openDish" data-t="local"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg><span>Search instead</span></button></div></div></div>`;
+  <div class="tpNot"><button class="tpNotH" data-act="tpMore" aria-expanded="false"><span><b>Not any of these?</b><small>Tap for more choices</small></span><svg class="tpChev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="tpBody" hidden>${k.length?`<p>Maybe it's a different kind:</p><div class="tpKinds">${k.map(f=>{const g=pf(f.name);return`<button data-act="pickKind" data-n="${esc(f.name)}">${g?`<img src="${PICSRC(g)}" alt="" decoding="async">`:""}<span>${esc(f.name)}</span><small>${fmt(f.kcal)}</small></button>`}).join("")}</div>`:""}
+  </div><div class="tpMore">${sh.length?`<label class="tpShop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9M4 9h16v10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM9 20v-6h6v6"/></svg><span>Shops (${sh.length})</span><select id="shopPick" aria-label="Shop versions"><option value="">${sh.length} shop versions</option>${sh.map(f=>`<option value="${esc(f.name)}">${f.name.toLowerCase().startsWith(f.place.replace(/^[^A-Za-z0-9]+/,"").split(" ")[0].toLowerCase())?"":esc(f.place)+": "}${esc(f.name)}, ${fmt(f.kcal)} kcal</option>`).join("")}</select></label>`:""}<button class="tpSearch" data-act="openDish" data-t="local"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg><span>Search food</span></button></div></div></div>`;
   requestAnimationFrame(()=>{const c=o.querySelector(".top3");if(c)c.scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})});return}
   o.innerHTML=""}
 function scanSum(){const r=scanRes,on=r.items.filter(x=>x.on),o=r.oil,t={};for(const f of[...NF,"low","high"]){let v=on.reduce((a,x)=>a+num(x[f]),0);if(["kcal","low","high"].includes(f))v*=o;if(f==="f"||f==="sat")v*=1+(o-1)*3;t[f]=v}return{s:t,on}}
@@ -7605,6 +7615,7 @@ document.addEventListener("click",ev=>{const b=ev.target.closest("[data-act]");i
   else if(a==="logFood")logFood(i,b.dataset.s);
   else if(a==="pickCand")pickCand(i);
   else if(a==="pickKind")pickShop(b.dataset.n);
+  else if(a==="tpMore"){const bd=b.closest(".top3").querySelector(".tpBody"),open=b.getAttribute("aria-expanded")!=="true";b.setAttribute("aria-expanded",open);bd.hidden=!open;if(open){bd.querySelectorAll(".tpKinds>*").forEach((x,n)=>x.style.setProperty("--d",n));bd.classList.remove("pop");void bd.offsetWidth;bd.classList.add("pop");setTimeout(()=>b.closest(".tpNot").scrollIntoView({block:"nearest",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"}),60)}}
   else if(a==="clearScan"){scanRes=null;renderScan()}
     else if(a==="planStop")planCtl?.abort();
   else if(a==="pday"){S.planDay=k;renderPlan()}
