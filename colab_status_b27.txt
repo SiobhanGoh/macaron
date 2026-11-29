@@ -1,13 +1,7 @@
-2026-11-29 17:41:29 UTC
+2026-11-29 17:44:38 UTC
 stage: drawing
-pictures made: 16
-minutes running: 31
-
-
-
-
-
-
+pictures made: 21
+minutes running: 34
 
 
 gpu0: 10/62 done, 43.9 s each
@@ -16,5 +10,11 @@ gpu0: 10/62 done, 43.9 s each
 
 
 
+
+
+
+
+
+gpu0: 20/62 done, 43.4 s each
 
 
