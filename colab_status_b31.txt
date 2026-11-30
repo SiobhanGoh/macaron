@@ -1,5 +1,5 @@
-2026-11-30 04:58:10 UTC
-stage: drawing
+2026-11-30 04:58:18 UTC
+stage: sending failed
 pictures made: 85
-minutes running: 80
+minutes running: 81
 
