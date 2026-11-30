@@ -64,6 +64,10 @@
   "food": "ABC soup with pork ribs"
  },
  {
+  "label": "ante_pork_ribeye_with_truffle_butter_sauce",
+  "food": "ANTE pork ribeye with truffle butter sauce"
+ },
+ {
   "label": "agedashi_tofu",
   "food": "Agedashi tofu"
  },
@@ -160,6 +164,10 @@
   "food": "Auntea Jenny Hong Kong lemon tea"
  },
  {
+  "label": "auntea_jenny_strawberry_daifuku",
+  "food": "Auntea Jenny strawberry daifuku"
+ },
+ {
   "label": "avocado",
   "food": "Avocado"
  },
@@ -194,6 +202,10 @@
  {
   "label": "ayam_percik_with_rice",
   "food": "Ayam percik with rice"
+ },
+ {
+  "label": "ayam_pongteh_with_rice",
+  "food": "Ayam pongteh with rice"
  },
  {
   "label": "bbq_chicken_wings",
@@ -382,6 +394,10 @@
  {
   "label": "beef_noodles_soong_kee",
   "food": "Beef noodles (Soong Kee)"
+ },
+ {
+  "label": "beryl_s_hot_chocolate",
+  "food": "Beryl's hot chocolate"
  },
  {
   "label": "bibimbap",
@@ -1064,10 +1080,6 @@
   "food": "Chocolate sundae"
  },
  {
-  "label": "chocolate_clair",
-  "food": "Chocolate \u00e9clair"
- },
- {
   "label": "christine_s_bun",
   "food": "Christine's bun"
  },
@@ -1206,6 +1218,10 @@
  {
   "label": "cr_pe_with_banana_and_chocolate",
   "food": "Cr\u00eape with banana and chocolate"
+ },
+ {
+  "label": "cucur_udang",
+  "food": "Cucur udang"
  },
  {
   "label": "cumin_lamb_stir_fry",
@@ -1664,6 +1680,10 @@
   "food": "Fong Lye three cup chicken rice"
  },
  {
+  "label": "founders_bakery_bun",
+  "food": "Founders Bakery bun"
+ },
+ {
   "label": "frankfurters_beef",
   "food": "Frankfurters, beef"
  },
@@ -2120,6 +2140,10 @@
   "food": "Hot & Roll chicken roll"
  },
  {
+  "label": "hot_and_sour_soup",
+  "food": "Hot and sour soup"
+ },
+ {
   "label": "hot_dog",
   "food": "Hot dog"
  },
@@ -2548,6 +2572,10 @@
   "food": "Lady's fingers with sambal"
  },
  {
+  "label": "laem_charoen_deep_fried_seabass_with_fish_sauce",
+  "food": "Laem Charoen deep-fried seabass with fish sauce"
+ },
+ {
   "label": "laem_charoen_steamed_seabass_with_lime_and_chili",
   "food": "Laem Charoen steamed seabass with lime and chili"
  },
@@ -2618,6 +2646,10 @@
  {
   "label": "lay_s_sour_cream_onion",
   "food": "Lay's Sour Cream & Onion"
+ },
+ {
+  "label": "le_bourne_hot_chocolate",
+  "food": "Le Bourne hot chocolate"
  },
  {
   "label": "lemang",
@@ -2810,6 +2842,10 @@
  {
   "label": "mamee_monster_hot_spicy",
   "food": "Mamee Monster Hot & Spicy"
+ },
+ {
+  "label": "mamee_monster_big_pack",
+  "food": "Mamee Monster, big pack"
  },
  {
   "label": "mamee_snek_ku",
@@ -3068,6 +3104,10 @@
   "food": "Molten lava cake with ice cream"
  },
  {
+  "label": "monster_curry_omu_curry_rice",
+  "food": "Monster Curry omu curry rice"
+ },
+ {
   "label": "mont_blanc",
   "food": "Mont Blanc"
  },
@@ -3284,6 +3324,14 @@
   "food": "Neslo ais"
  },
  {
+  "label": "nyonya_chap_chye_with_rice",
+  "food": "Nyonya chap chye with rice"
+ },
+ {
+  "label": "nyonya_curry_kapitan_chicken_with_rice",
+  "food": "Nyonya curry kapitan chicken with rice"
+ },
+ {
   "label": "oat_porridge_savoury",
   "food": "Oat porridge, savoury"
  },
@@ -3494,6 +3542,10 @@
  {
   "label": "peony_roast_meat_rice",
   "food": "Peony roast meat rice"
+ },
+ {
+  "label": "peranakan_place_babi_pongteh_with_rice",
+  "food": "Peranakan Place babi pongteh with rice"
  },
  {
   "label": "persimmon",
@@ -3818,6 +3870,10 @@
  {
   "label": "ravioli_in_tomato_sauce",
   "food": "Ravioli in tomato sauce"
+ },
+ {
+  "label": "red_bull",
+  "food": "Red Bull"
  },
  {
   "label": "red_bean_bun",
@@ -4532,6 +4588,10 @@
   "food": "Sushi Zanmai Niku Ramen (beef)"
  },
  {
+  "label": "sushi_zanmai_salmon_mentai_roll",
+  "food": "Sushi Zanmai Salmon Mentai Roll"
+ },
+ {
   "label": "sushi_zanmai_sansai_udon_wild_vegetables",
   "food": "Sushi Zanmai Sansai Udon (wild vegetables)"
  },
@@ -4646,6 +4706,10 @@
  {
   "label": "tanghulu_strawberry",
   "food": "Tanghulu, strawberry"
+ },
+ {
+  "label": "tanyu_grilled_fish_per_person",
+  "food": "Tanyu grilled fish, per person"
  },
  {
   "label": "taro_milk_tea_with_pearls",
@@ -4944,6 +5008,10 @@
   "food": "Want Want Senbei"
  },
  {
+  "label": "want_want_shelly_senbei",
+  "food": "Want Want Shelly Senbei"
+ },
+ {
   "label": "wantan_mee_pj_old_town",
   "food": "Wantan mee (PJ Old Town)"
  },
@@ -5004,6 +5072,10 @@
   "food": "Winter melon soup with dried scallops"
  },
  {
+  "label": "wong_kok_satay_beef_noodles",
+  "food": "Wong Kok satay beef noodles"
+ },
+ {
   "label": "xiao_long_bao",
   "food": "Xiao long bao"
  },
@@ -5038,6 +5110,10 @@
  {
   "label": "yam_puff_wu_kok",
   "food": "Yam puff (wu kok)"
+ },
+ {
+  "label": "yan_yan_chocolate",
+  "food": "Yan Yan Chocolate"
  },
  {
   "label": "yan_yan_strawberry",
