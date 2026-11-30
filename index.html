@@ -1331,6 +1331,16 @@ button.meMac{background:none;border:0;padding:0;box-shadow:none;border-radius:40
 #tipDot{display:none!important}
 #goalBody{padding:6px 8px 10px;overflow-x:hidden}#goalBody input{width:100%;max-width:100%;min-width:0;box-sizing:border-box;-webkit-appearance:none;appearance:none}#goalBody .grid2{grid-template-columns:minmax(0,1fr)}#goalBody .field{min-width:0}
 .nchips .ci image{transform-box:fill-box;transform-origin:50% 85%;animation:icWig 3.6s ease-in-out infinite}.nchips .kv:nth-child(2) .ci image{animation-delay:-.7s}.nchips .kv:nth-child(3) .ci image{animation-delay:-1.4s}.nchips .kv:nth-child(4) .ci image{animation-delay:-2.1s}.nchips .kv:nth-child(5) .ci image{animation-delay:-2.8s}@keyframes icWig{0%,100%{transform:rotate(-4deg) scale(1)}25%{transform:rotate(0) scale(1.05,.96)}50%{transform:rotate(4deg) scale(1)}75%{transform:rotate(0) scale(.97,1.04)}}@media (prefers-reduced-motion:reduce){.nchips .ci image{animation:none}}
+.rkD{border-top:1px solid var(--line)}.rkD:first-of-type{border-top:0}
+.rkD>summary{list-style:none;cursor:pointer;border-top:0;grid-template-columns:auto auto minmax(0,1fr) auto auto}.rkD>summary::-webkit-details-marker{display:none}
+.rkD>summary .rkC{width:22px;height:22px;color:var(--mute);transition:transform .25s var(--eo)}.rkD[open]>summary .rkC{transform:rotate(180deg)}
+.rkD>summary:not(:has(.rkS)){grid-template-columns:auto minmax(0,1fr) auto auto}
+.rkL{list-style:none;margin:0 0 12px;padding:4px 12px;border-radius:18px;background:rgb(var(--wr)/.55);border:1px solid var(--line)}
+.rkI{display:flex;align-items:center;gap:12px;padding:10px 2px;border-top:1px dashed var(--line)}.rkI:first-child{border-top:0}
+.rkP{flex:none;width:44px;height:44px;display:grid;place-items:center}.rkP img{width:44px;height:44px;object-fit:contain}.rkS{width:40px;height:40px}.rkS img{width:40px;height:40px}
+.rkT{flex:1;min-width:0}.rkT b{display:block;font-size:14px;line-height:1.3}.rkT small{display:block;color:var(--mute);font-size:12.5px;margin-top:1px}
+.rkI em{font-style:normal;font-weight:700;color:var(--ink)}.rkW{padding:9px 4px}
+.meDoor{padding:16px 18px 17px}
 </style>
 <script>try{const p=JSON.parse(localStorage.getItem("tingkat:prefs"))||{},t=p.theme||"light",d=t==="dark"||(t==="auto"&&matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.dataset.mood=p.mood||"pink";document.documentElement.dataset.theme=d?"dark":"light"}catch(e){}</script>
 </head>
@@ -5642,11 +5652,18 @@ function goalSave(){const D=S._g,p=S.profile;if(!D)return;const old=S.prefs.goal
   else if(D.style==="bit"){const d=num(p.goal)-num(p.weight);p.pace=String(Math.abs(d)<.05?0:d<0?-.25:.25);S.prefs.goal={style:"bit",start:today(),won:old.won||{}}}
   else S.prefs.goal={style:"track",start:today()};
   store.set("profile",p);store.set("prefs",S.prefs);closeSheets();try{renderGlass();renderToday();fixPlan();renderPlan()}catch(x){}toast("Goal set");setTimeout(checkBadges,500)}
-function rankData(){const pl={},fd={},cu={},tr={},by={};for(const k of Object.keys(S.days))for(const e of S.days[k].entries){const base=String(e.name||"").split(", with ")[0],f=FOODBY.get(base),place=e.place||f?.place||"",c=e.cuisine||(f?cuisineOf(f):"");if(!base)continue;fd[base]=(fd[base]||0)+1;
-    if(place&&!HOMEY.has(place)){pl[place]=(pl[place]||0)+1;(by[place]=by[place]||{})[base]=(by[place][base]||0)+1}if(c)cu[c]=(cu[c]||0)+1;if(e.src==="sweet"||(f&&(has(f,"sweet")||has(f,"drink"))))tr[base]=(tr[base]||0)+1}
-  const top=o=>Object.entries(o).sort((a,b)=>b[1]-a[1]).slice(0,5);return{places:top(pl).map(([n,c])=>[n,c,"Usually: "+top(by[n]).slice(0,2).map(x=>x[0]).join(", ")]),foods:top(fd),cuisines:top(cu),treats:top(tr)}}
-function renderRanks(){const tabs=[["places","Places"],["foods","Foods"],["cuisines","Cuisines"],["treats","Treats"]],list=rankData()[S.rankTab]||[],mx=list[0]?.[1]||1;
-  $("#ranks").innerHTML=`<h2>Your rankings</h2><div class="card"><div class="seg" id="rankSeg" role="group" aria-label="Ranking" style="margin:0 0 6px"><i></i>${tabs.map(([k,n])=>`<button data-act="rankTab" data-t="${k}" aria-pressed="${S.rankTab===k}">${n}</button>`).join("")}</div>${list.length?list.map(([n,c,sub],i)=>`<div class="rk"><span class="rn n${i}">${i+1}</span><span class="en"><b>${esc(n)}</b>${sub?`<small>${esc(sub)}</small>`:""}<span class="track"><i style="width:${c/mx*100}%"></i></span></span><b>${c}×</b></div>`).join(""):'<p class="empty" style="padding:14px 0 4px">Log a few meals and your top places, foods and treats rank themselves here.</p>'}</div>`;
+function rankData(){const pl={},fd={},cu={},tr={},by={},cby={},occ={};const dl=k=>{try{return new Date(k+"T00:00").toLocaleDateString(LOC(),{day:"numeric",month:"short"})}catch(x){return k}};
+  for(const k of Object.keys(S.days).sort())for(const e of S.days[k].entries){const base=String(e.name||"").split(", with ")[0],f=FOODBY.get(base),place=e.place||f?.place||"",c=e.cuisine||(f?cuisineOf(f):"");if(!base)continue;fd[base]=(fd[base]||0)+1;
+    (occ[base]=occ[base]||[]).push([k,e.slot,place&&!HOMEY.has(place)?place:""]);
+    if(place&&!HOMEY.has(place)){pl[place]=(pl[place]||0)+1;(by[place]=by[place]||{})[base]=(by[place][base]||0)+1}if(c){cu[c]=(cu[c]||0)+1;(cby[c]=cby[c]||{})[base]=(cby[c][base]||0)+1}if(e.src==="sweet"||(f&&(has(f,"sweet")||has(f,"drink"))))tr[base]=(tr[base]||0)+1}
+  const top=o=>Object.entries(o).sort((a,b)=>b[1]-a[1]).slice(0,5),all=o=>Object.entries(o||{}).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
+  const dishes=(n,o)=>{const L=all(o);return[n[0],n[1],L.length===1?"1 dish":L.length+" different dishes",L.map(([d,c])=>({d,c,s:(occ[d]||[]).length?"Last had "+dl(occ[d][occ[d].length-1][0]):""}))]};
+  const times=([n,c])=>{const L=(occ[n]||[]).slice().reverse();return[n,c,L.length?"Last had "+dl(L[0][0]):"",L.slice(0,10).map(([k,sl,pl])=>({t:dl(k)+(sl&&SLOTNAME[sl]?", "+SLOTNAME[sl].toLowerCase():""),s:pl}))]};
+  return{places:top(pl).map(x=>dishes(x,by[x[0]])),foods:top(fd).map(times),cuisines:top(cu).map(x=>dishes(x,cby[x[0]])),treats:top(tr).map(times)}}
+function renderRanks(){const tabs=[["places","Places"],["foods","Foods"],["cuisines","Cuisines"],["treats","Treats"]],list=rankData()[S.rankTab]||[],mx=list[0]?.[1]||1,dishTab=S.rankTab==="foods"||S.rankTab==="treats";
+  const CH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+  const item=it=>it.d?`<li class="rkI"><span class="rkP">${dishPic(it.d)||""}</span><span class="rkT"><b>${esc(it.d)}</b>${it.s?`<small>${esc(it.s)}</small>`:""}</span><em>${it.c}×</em></li>`:`<li class="rkI rkW"><span class="rkT"><b>${esc(it.t)}</b>${it.s?`<small>${esc(it.s)}</small>`:""}</span></li>`;
+  $("#ranks").innerHTML=`<h2>Your rankings</h2><div class="card"><div class="seg" id="rankSeg" role="group" aria-label="Ranking" style="margin:0 0 6px"><i></i>${tabs.map(([k,n])=>`<button data-act="rankTab" data-t="${k}" aria-pressed="${S.rankTab===k}">${n}</button>`).join("")}</div>${list.length?list.map(([n,c,sub,items],i)=>`<details class="rkD"><summary class="rk"><span class="rn n${i}">${i+1}</span>${dishTab?`<span class="rkP rkS">${dishPic(n)||""}</span>`:""}<span class="en"><b>${esc(n)}</b>${sub?`<small>${esc(sub)}</small>`:""}<span class="track"><i style="width:${c/mx*100}%"></i></span></span><b>${c}×</b><span class="rkC">${CH}</span></summary><ul class="rkL">${(items||[]).map(item).join("")}</ul></details>`).join(""):'<p class="empty" style="padding:14px 0 4px">Log a few meals and your top places, foods and treats rank themselves here.</p>'}</div>`;
   setSeg($("#rankSeg"),tabs.findIndex(x=>x[0]===S.rankTab),4)}
 
 /* rewards: XP for showing up and logging, levels, badges, daily check-in. Nothing rewards eating less. */
