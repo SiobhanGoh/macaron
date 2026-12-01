@@ -24,20 +24,8 @@
   "food": "7-Eleven chicken pau"
  },
  {
-  "label": "7_eleven_chicken_slice_sandwich",
-  "food": "7-Eleven chicken slice sandwich"
- },
- {
-  "label": "7_eleven_egg_mayo_sandwich",
-  "food": "7-Eleven egg mayo sandwich"
- },
- {
   "label": "7_eleven_fried_rice",
   "food": "7-Eleven fried rice"
- },
- {
-  "label": "7_eleven_mashed_potato_with_gravy",
-  "food": "7-Eleven mashed potato with gravy"
  },
  {
   "label": "7_eleven_nasi_lemak",
@@ -50,10 +38,6 @@
  {
   "label": "7_eleven_onigiri_tuna_mayo",
   "food": "7-Eleven onigiri, tuna mayo"
- },
- {
-  "label": "7_eleven_tuna_sandwich",
-  "food": "7-Eleven tuna sandwich"
  },
  {
   "label": "abc_soup_with_chicken_and_rice",
@@ -166,6 +150,102 @@
  {
   "label": "auntea_jenny_strawberry_daifuku",
   "food": "Auntea Jenny strawberry daifuku"
+ },
+ {
+  "label": "auntie_anne_s_cheese_nuggets",
+  "food": "Auntie Anne's Cheese Nuggets"
+ },
+ {
+  "label": "auntie_anne_s_choco_eclairs_stix",
+  "food": "Auntie Anne's Choco Eclairs Stix"
+ },
+ {
+  "label": "auntie_anne_s_cinnamon_sugar_stix",
+  "food": "Auntie Anne's Cinnamon Sugar Stix"
+ },
+ {
+  "label": "auntie_anne_s_cream_cheese_almond_stix",
+  "food": "Auntie Anne's Cream Cheese Almond Stix"
+ },
+ {
+  "label": "auntie_anne_s_jumbo_cheese_sausage",
+  "food": "Auntie Anne's Jumbo Cheese Sausage"
+ },
+ {
+  "label": "auntie_anne_s_original_stix",
+  "food": "Auntie Anne's Original Stix"
+ },
+ {
+  "label": "auntie_anne_s_smoked_sausage_nuggets",
+  "food": "Auntie Anne's Smoked Sausage Nuggets"
+ },
+ {
+  "label": "auntie_anne_s_caramel_dip",
+  "food": "Auntie Anne's caramel dip"
+ },
+ {
+  "label": "auntie_anne_s_cheese_dip",
+  "food": "Auntie Anne's cheese dip"
+ },
+ {
+  "label": "auntie_anne_s_choco_dip",
+  "food": "Auntie Anne's choco dip"
+ },
+ {
+  "label": "auntie_anne_s_pretzel_bites_original",
+  "food": "Auntie Anne's pretzel bites, original"
+ },
+ {
+  "label": "auntie_anne_s_pretzel_dogs",
+  "food": "Auntie Anne's pretzel dogs"
+ },
+ {
+  "label": "auntie_anne_s_pretzel_almond",
+  "food": "Auntie Anne's pretzel, almond"
+ },
+ {
+  "label": "auntie_anne_s_pretzel_caramel_raisin",
+  "food": "Auntie Anne's pretzel, caramel raisin"
+ },
+ {
+  "label": "auntie_anne_s_pretzel_cheezzy_chicken",
+  "food": "Auntie Anne's pretzel, cheezzy chicken"
+ },
+ {
+  "label": "auntie_anne_s_pretzel_choco_eclairs",
+  "food": "Auntie Anne's pretzel, choco eclairs"
+ },
+ {
+  "label": "auntie_anne_s_pretzel_chocolate_mint",
+  "food": "Auntie Anne's pretzel, chocolate mint"
+ },
+ {
+  "label": "auntie_anne_s_pretzel_cinnamon_raisin",
+  "food": "Auntie Anne's pretzel, cinnamon raisin"
+ },
+ {
+  "label": "auntie_anne_s_pretzel_garlic",
+  "food": "Auntie Anne's pretzel, garlic"
+ },
+ {
+  "label": "auntie_anne_s_pretzel_green_tea",
+  "food": "Auntie Anne's pretzel, green tea"
+ },
+ {
+  "label": "auntie_anne_s_pretzel_jalapeno",
+  "food": "Auntie Anne's pretzel, jalapeno"
+ },
+ {
+  "label": "auntie_anne_s_pretzel_seaweed",
+  "food": "Auntie Anne's pretzel, seaweed"
+ },
+ {
+  "label": "auntie_anne_s_pretzel_sesame_seed",
+  "food": "Auntie Anne's pretzel, sesame seed"
+ },
+ {
+  "label": "auntie_anne_s_pretzel_sour_cream_and_onion",
+  "food": "Auntie Anne's pretzel, sour cream and onion"
  },
  {
   "label": "avocado",
@@ -284,16 +364,8 @@
   "food": "Banana bread"
  },
  {
-  "label": "banana_leaf_rice_kanna_curry_house",
-  "food": "Banana leaf rice (Kanna Curry House)"
- },
- {
   "label": "banana_leaf_rice_with_chicken",
   "food": "Banana leaf rice with chicken"
- },
- {
-  "label": "banana_leaf_rice_vegetarian",
-  "food": "Banana leaf rice, vegetarian"
  },
  {
   "label": "banana_pudding",
@@ -316,8 +388,76 @@
   "food": "Barley, fu chuk and gingko"
  },
  {
+  "label": "baskin_robbins_citrus_twist_ice_single_scoop",
+  "food": "Baskin Robbins Citrus Twist Ice, single scoop"
+ },
+ {
+  "label": "baskin_robbins_cookies_n_cream_single_scoop",
+  "food": "Baskin Robbins Cookies 'N Cream, single scoop"
+ },
+ {
+  "label": "baskin_robbins_golden_choco_sundae",
+  "food": "Baskin Robbins Golden Choco Sundae"
+ },
+ {
+  "label": "baskin_robbins_jamoca_almond_fudge_single_scoop",
+  "food": "Baskin Robbins Jamoca Almond Fudge, single scoop"
+ },
+ {
+  "label": "baskin_robbins_mango_sticky_rice_single_scoop",
+  "food": "Baskin Robbins Mango Sticky Rice, single scoop"
+ },
+ {
+  "label": "baskin_robbins_matcha_single_scoop",
+  "food": "Baskin Robbins Matcha, single scoop"
+ },
+ {
+  "label": "baskin_robbins_pistachoco_sundae",
+  "food": "Baskin Robbins Pistachoco Sundae"
+ },
+ {
+  "label": "baskin_robbins_popping_shower_single_scoop",
+  "food": "Baskin Robbins Popping Shower, single scoop"
+ },
+ {
+  "label": "baskin_robbins_strawberry_cheesecake_single_scoop",
+  "food": "Baskin Robbins Strawberry Cheesecake, single scoop"
+ },
+ {
+  "label": "baskin_robbins_double_junior_scoops_cup",
+  "food": "Baskin Robbins double junior scoops, cup"
+ },
+ {
+  "label": "baskin_robbins_double_regular_scoops_cup",
+  "food": "Baskin Robbins double regular scoops, cup"
+ },
+ {
+  "label": "baskin_robbins_double_scoop_in_a_waffle_cone",
+  "food": "Baskin Robbins double scoop in a waffle cone"
+ },
+ {
   "label": "baskin_robbins_ice_cream_cake",
   "food": "Baskin Robbins ice cream cake"
+ },
+ {
+  "label": "baskin_robbins_ice_cream_waffle",
+  "food": "Baskin Robbins ice cream waffle"
+ },
+ {
+  "label": "baskin_robbins_kids_scoop",
+  "food": "Baskin Robbins kids scoop"
+ },
+ {
+  "label": "baskin_robbins_single_scoop_cup",
+  "food": "Baskin Robbins single scoop, cup"
+ },
+ {
+  "label": "baskin_robbins_sundae",
+  "food": "Baskin Robbins sundae"
+ },
+ {
+  "label": "baskin_robbins_whole_waffle_with_2_scoops",
+  "food": "Baskin Robbins whole waffle with 2 scoops"
  },
  {
   "label": "basmati_rice_plain",
@@ -340,10 +480,6 @@
   "food": "Beancurd skin roll, steamed"
  },
  {
-  "label": "beard_papa_original_cream_puff",
-  "food": "Beard Papa original cream puff"
- },
- {
   "label": "bee_cheng_hiang_bak_kwa_pork",
   "food": "Bee Cheng Hiang bak kwa, pork"
  },
@@ -358,10 +494,6 @@
  {
   "label": "bee_hoon_soup_with_fish_balls_and_greens",
   "food": "Bee hoon soup with fish balls and greens"
- },
- {
-  "label": "beef_bacon_fried",
-  "food": "Beef bacon, fried"
  },
  {
   "label": "beef_ball_noodle_soup",
@@ -462,10 +594,6 @@
  {
   "label": "blueberries",
   "food": "Blueberries"
- },
- {
-  "label": "blueberry_bagel_with_cream_cheese",
-  "food": "Blueberry bagel with cream cheese"
  },
  {
   "label": "blueberry_muffin",
@@ -596,20 +724,8 @@
   "food": "Bungeoppang (fish-shaped red bean pastry)"
  },
  {
-  "label": "burger_myburgerlab",
-  "food": "Burger (myBurgerLab)"
- },
- {
-  "label": "burger_king_onion_rings",
-  "food": "Burger King onion rings"
- },
- {
   "label": "burnt_cheesecake",
   "food": "Burnt cheesecake"
- },
- {
-  "label": "burrito_bowl_chicken",
-  "food": "Burrito bowl, chicken"
  },
  {
   "label": "butter_cake",
@@ -728,10 +844,6 @@
   "food": "Century egg"
  },
  {
-  "label": "century_egg_and_pork_porridge",
-  "food": "Century egg and pork porridge"
- },
- {
   "label": "cereal_prawns",
   "food": "Cereal prawns"
  },
@@ -750,10 +862,6 @@
  {
   "label": "chapati_with_dhal",
   "food": "Chapati with dhal"
- },
- {
-  "label": "char_kway_teow_kway_teow_goreng",
-  "food": "Char kway teow / Kway teow goreng"
  },
  {
   "label": "char_siu_bao",
@@ -940,10 +1048,6 @@
   "food": "Chicken pita"
  },
  {
-  "label": "chicken_porridge",
-  "food": "Chicken porridge"
- },
- {
   "label": "chicken_porridge_with_ginger",
   "food": "Chicken porridge with ginger"
  },
@@ -998,10 +1102,6 @@
  {
   "label": "chickpeas_canned_drained",
   "food": "Chickpeas (canned), drained"
- },
- {
-  "label": "chili_s_chicken_fajitas",
-  "food": "Chili's chicken fajitas"
  },
  {
   "label": "chilli_con_carne_with_rice",
@@ -1066,10 +1166,6 @@
  {
   "label": "chocolate_milk_packet",
   "food": "Chocolate milk, packet"
- },
- {
-  "label": "chocolate_milkshake",
-  "food": "Chocolate milkshake"
  },
  {
   "label": "chocolate_muffin",
@@ -1150,10 +1246,6 @@
  {
   "label": "coq_au_vin",
   "food": "Coq au vin"
- },
- {
-  "label": "corn_and_carrot_soup_with_chicken",
-  "food": "Corn and carrot soup with chicken"
  },
  {
   "label": "corn_cup",
@@ -1252,10 +1344,6 @@
   "food": "Curry gravy, add-on"
  },
  {
-  "label": "curry_laksa",
-  "food": "Curry laksa"
- },
- {
   "label": "curry_mee",
   "food": "Curry mee"
  },
@@ -1336,6 +1424,110 @@
   "food": "Doenjang jjigae with rice"
  },
  {
+  "label": "domino_s_aloha_chicken_pizza",
+  "food": "Domino's Aloha Chicken pizza"
+ },
+ {
+  "label": "domino_s_bbq_chicken_pizza",
+  "food": "Domino's BBQ Chicken pizza"
+ },
+ {
+  "label": "domino_s_beef_feast_pepperoni_pizza",
+  "food": "Domino's Beef Feast Pepperoni pizza"
+ },
+ {
+  "label": "domino_s_beef_pepperoni_pizza",
+  "food": "Domino's Beef Pepperoni pizza"
+ },
+ {
+  "label": "domino_s_chicken_confidenzzial_pizza",
+  "food": "Domino's Chicken Confidenzzial pizza"
+ },
+ {
+  "label": "domino_s_chicken_feast_pepperoni_pizza",
+  "food": "Domino's Chicken Feast Pepperoni pizza"
+ },
+ {
+  "label": "domino_s_chicken_pepperoni_pizza_hand_tossed",
+  "food": "Domino's Chicken Pepperoni pizza, hand tossed"
+ },
+ {
+  "label": "domino_s_classified_chicken_pizza",
+  "food": "Domino's Classified Chicken pizza"
+ },
+ {
+  "label": "domino_s_domino_s_deluxe_pizza_hand_tossed",
+  "food": "Domino's Domino's Deluxe pizza, hand tossed"
+ },
+ {
+  "label": "domino_s_extravaganzza_pizza",
+  "food": "Domino's Extravaganzza pizza"
+ },
+ {
+  "label": "domino_s_flaming_tuna_pizza",
+  "food": "Domino's Flaming Tuna pizza"
+ },
+ {
+  "label": "domino_s_hawaiian_paradise_pizza",
+  "food": "Domino's Hawaiian Paradise pizza"
+ },
+ {
+  "label": "domino_s_mac_cheesy_the_og_pizza",
+  "food": "Domino's Mac & Cheesy The OG pizza"
+ },
+ {
+  "label": "domino_s_pizza_puff_loaded_beef",
+  "food": "Domino's Pizza Puff Loaded Beef"
+ },
+ {
+  "label": "domino_s_pizza_puff_loaded_cheese",
+  "food": "Domino's Pizza Puff Loaded Cheese"
+ },
+ {
+  "label": "domino_s_pizza_puff_loaded_chicken",
+  "food": "Domino's Pizza Puff Loaded Chicken"
+ },
+ {
+  "label": "domino_s_prawn_senzzation_pizza",
+  "food": "Domino's Prawn Senzzation pizza"
+ },
+ {
+  "label": "domino_s_seafood_delight_pizza",
+  "food": "Domino's Seafood Delight pizza"
+ },
+ {
+  "label": "domino_s_simply_cheese_pizza",
+  "food": "Domino's Simply Cheese pizza"
+ },
+ {
+  "label": "domino_s_smoky_beef_chick_pizza",
+  "food": "Domino's Smoky Beef & Chick pizza"
+ },
+ {
+  "label": "domino_s_smoky_pepperoni_mushroom_pizza",
+  "food": "Domino's Smoky Pepperoni Mushroom pizza"
+ },
+ {
+  "label": "domino_s_super_cheese_pizza",
+  "food": "Domino's Super Cheese pizza"
+ },
+ {
+  "label": "domino_s_tuna_temptation_pizza",
+  "food": "Domino's Tuna Temptation pizza"
+ },
+ {
+  "label": "domino_s_ultimate_hawaiian_pizza",
+  "food": "Domino's Ultimate Hawaiian pizza"
+ },
+ {
+  "label": "domino_s_vegie_fiesta_pizza",
+  "food": "Domino's Vegie Fiesta pizza"
+ },
+ {
+  "label": "domino_s_vegie_galore_pizza",
+  "food": "Domino's Vegie Galore pizza"
+ },
+ {
   "label": "dorayaki",
   "food": "Dorayaki"
  },
@@ -1376,24 +1568,12 @@
   "food": "Dragon-i braised pork belly with rice"
  },
  {
-  "label": "dragon_i_dan_dan_noodles",
-  "food": "Dragon-i dan dan noodles"
- },
- {
-  "label": "dragon_i_hot_and_sour_soup",
-  "food": "Dragon-i hot and sour soup"
- },
- {
   "label": "dried_mango",
   "food": "Dried mango"
  },
  {
   "label": "dubai_chewy_cookie",
   "food": "Dubai chewy cookie"
- },
- {
-  "label": "dubai_chocolate_bar",
-  "food": "Dubai chocolate bar"
  },
  {
   "label": "dubai_chocolate_strawberry_cup",
@@ -1420,6 +1600,74 @@
   "food": "Dumplings in soup with greens"
  },
  {
+  "label": "dunkin_big_boss_donut",
+  "food": "Dunkin' Big Boss donut"
+ },
+ {
+  "label": "dunkin_boston_kreme_donut",
+  "food": "Dunkin' Boston Kreme donut"
+ },
+ {
+  "label": "dunkin_munchkins",
+  "food": "Dunkin' Munchkins"
+ },
+ {
+  "label": "dunkin_sunny_egg_cheese",
+  "food": "Dunkin' Sunny Egg, cheese"
+ },
+ {
+  "label": "dunkin_sunny_egg_chicken_mayo",
+  "food": "Dunkin' Sunny Egg, chicken mayo"
+ },
+ {
+  "label": "dunkin_sunny_egg_sausage",
+  "food": "Dunkin' Sunny Egg, sausage"
+ },
+ {
+  "label": "dunkin_sunny_egg_tuna",
+  "food": "Dunkin' Sunny Egg, tuna"
+ },
+ {
+  "label": "dunkin_sunny_sausage",
+  "food": "Dunkin' Sunny Sausage"
+ },
+ {
+  "label": "dunkin_chocolate_frosted_donut",
+  "food": "Dunkin' chocolate frosted donut"
+ },
+ {
+  "label": "dunkin_cookie",
+  "food": "Dunkin' cookie"
+ },
+ {
+  "label": "dunkin_glazed_donut",
+  "food": "Dunkin' glazed donut"
+ },
+ {
+  "label": "dunkin_sandwich_chicken_mayo",
+  "food": "Dunkin' sandwich, chicken mayo"
+ },
+ {
+  "label": "dunkin_sandwich_creamy_onion_chicken",
+  "food": "Dunkin' sandwich, creamy onion chicken"
+ },
+ {
+  "label": "dunkin_sandwich_double_egg_and_cheese",
+  "food": "Dunkin' sandwich, double egg and cheese"
+ },
+ {
+  "label": "dunkin_sandwich_smoked_chicken_breast",
+  "food": "Dunkin' sandwich, smoked chicken breast"
+ },
+ {
+  "label": "dunkin_sandwich_tuna",
+  "food": "Dunkin' sandwich, tuna"
+ },
+ {
+  "label": "dunkin_sandwich_vege_and_cheese",
+  "food": "Dunkin' sandwich, vege and cheese"
+ },
+ {
   "label": "durian_cendol",
   "food": "Durian cendol"
  },
@@ -1434,10 +1682,6 @@
  {
   "label": "economy_rice_home_kitchen",
   "food": "Economy rice (Home Kitchen)"
- },
- {
-  "label": "economy_rice_1_meat_2_veg",
-  "food": "Economy rice: 1 meat, 2 veg"
  },
  {
   "label": "economy_rice_steamed_fish_tofu_greens",
@@ -1540,10 +1784,6 @@
   "food": "FamilyMart nasi lemak"
  },
  {
-  "label": "familymart_oden_chikuwa",
-  "food": "FamilyMart oden, chikuwa"
- },
- {
   "label": "familymart_oden_crab_stick",
   "food": "FamilyMart oden, crab stick"
  },
@@ -1570,10 +1810,6 @@
  {
   "label": "familymart_oden_udon_noodles",
   "food": "FamilyMart oden, udon noodles"
- },
- {
-  "label": "familymart_onigiri_chicken_teriyaki",
-  "food": "FamilyMart onigiri, chicken teriyaki"
  },
  {
   "label": "familymart_onigiri_salmon",
@@ -1682,14 +1918,6 @@
  {
   "label": "founders_bakery_bun",
   "food": "Founders Bakery bun"
- },
- {
-  "label": "frankfurters_beef",
-  "food": "Frankfurters, beef"
- },
- {
-  "label": "frankfurters_chicken",
-  "food": "Frankfurters, chicken"
  },
  {
   "label": "frankfurters_chicken_cheese",
@@ -1856,16 +2084,376 @@
   "food": "Glass noodle stir-fry"
  },
  {
+  "label": "go_noodle_chinese_dumpling_claypot",
+  "food": "Go Noodle Chinese dumpling claypot"
+ },
+ {
+  "label": "go_noodle_chinese_dumpling_mi_xian",
+  "food": "Go Noodle Chinese dumpling mi xian"
+ },
+ {
+  "label": "go_noodle_fu_zhou_fish_ball_mi_xian",
+  "food": "Go Noodle Fu Zhou fish ball mi xian"
+ },
+ {
+  "label": "go_noodle_hakka_sauce_pan_mee_with_century_egg",
+  "food": "Go Noodle Hakka sauce pan mee with century egg"
+ },
+ {
+  "label": "go_noodle_hakka_sauce_pan_mee_with_onsen_egg",
+  "food": "Go Noodle Hakka sauce pan mee with onsen egg"
+ },
+ {
+  "label": "go_noodle_hakka_sauce_pan_mee_with_onsen_egg_and_century_egg",
+  "food": "Go Noodle Hakka sauce pan mee with onsen egg and century egg"
+ },
+ {
+  "label": "go_noodle_nyonya_curry_noodle",
+  "food": "Go Noodle Nyonya curry noodle"
+ },
+ {
+  "label": "go_noodle_nyonya_curry_noodle_with_bursting_meatball",
+  "food": "Go Noodle Nyonya curry noodle with bursting meatball"
+ },
+ {
+  "label": "go_noodle_nyonya_curry_noodle_with_crispy_chicken_chop",
+  "food": "Go Noodle Nyonya curry noodle with crispy chicken chop"
+ },
+ {
+  "label": "go_noodle_nyonya_curry_noodle_with_fried_wonton",
+  "food": "Go Noodle Nyonya curry noodle with fried wonton"
+ },
+ {
+  "label": "go_noodle_nyonya_curry_noodle_with_pork_belly_slice",
+  "food": "Go Noodle Nyonya curry noodle with pork belly slice"
+ },
+ {
+  "label": "go_noodle_trio_platter",
+  "food": "Go Noodle TRIO platter"
+ },
+ {
+  "label": "go_noodle_taiwan_juicy_sausage",
+  "food": "Go Noodle Taiwan juicy sausage"
+ },
+ {
+  "label": "go_noodle_add_on_baby_nai_pak_or_spinach",
+  "food": "Go Noodle add-on: baby nai pak or spinach"
+ },
+ {
+  "label": "go_noodle_add_on_bitter_gourd",
+  "food": "Go Noodle add-on: bitter gourd"
+ },
+ {
+  "label": "go_noodle_add_on_enoki_mushroom",
+  "food": "Go Noodle add-on: enoki mushroom"
+ },
+ {
+  "label": "go_noodle_add_on_pasteurised_onsen_egg",
+  "food": "Go Noodle add-on: pasteurised onsen egg"
+ },
+ {
+  "label": "go_noodle_baby_spinach_with_century_egg_claypot",
+  "food": "Go Noodle baby spinach with century egg claypot"
+ },
+ {
+  "label": "go_noodle_bak_kwa_and_floss_toasted_bun",
+  "food": "Go Noodle bak kwa and floss toasted bun"
+ },
+ {
+  "label": "go_noodle_beef_4_combo_dry_pan_mee",
+  "food": "Go Noodle beef 4 combo dry pan mee"
+ },
+ {
+  "label": "go_noodle_beef_4_combo_soup_noodle",
+  "food": "Go Noodle beef 4 combo soup noodle"
+ },
+ {
+  "label": "go_noodle_beef_ball_combo_soup_noodle",
+  "food": "Go Noodle beef ball combo soup noodle"
+ },
+ {
+  "label": "go_noodle_beef_slice_combo_soup_noodle",
+  "food": "Go Noodle beef slice combo soup noodle"
+ },
+ {
+  "label": "go_noodle_bursting_meatball_claypot",
+  "food": "Go Noodle bursting meatball claypot"
+ },
+ {
+  "label": "go_noodle_bursting_meatball_mi_xian",
+  "food": "Go Noodle bursting meatball mi xian"
+ },
+ {
+  "label": "go_noodle_cheese_eggette",
+  "food": "Go Noodle cheese eggette"
+ },
+ {
+  "label": "go_noodle_chocolate_eggette",
+  "food": "Go Noodle chocolate eggette"
+ },
+ {
+  "label": "go_noodle_clam_lala_mi_xian",
+  "food": "Go Noodle clam (lala) mi xian"
+ },
+ {
+  "label": "go_noodle_classic_eggette",
+  "food": "Go Noodle classic eggette"
+ },
+ {
+  "label": "go_noodle_crispy_chicken_chop",
+  "food": "Go Noodle crispy chicken chop"
+ },
+ {
+  "label": "go_noodle_crispy_chicken_chop_rice_with_fried_potato_cubes",
+  "food": "Go Noodle crispy chicken chop rice with fried potato cubes"
+ },
+ {
+  "label": "go_noodle_crispy_chicken_chop_toasted_bun",
+  "food": "Go Noodle crispy chicken chop toasted bun"
+ },
+ {
+  "label": "go_noodle_crispy_fish_nugget",
+  "food": "Go Noodle crispy fish nugget"
+ },
+ {
+  "label": "go_noodle_crispy_fuchuk",
+  "food": "Go Noodle crispy fuchuk"
+ },
+ {
+  "label": "go_noodle_crispy_pork_chop_rice_with_sour_vege",
+  "food": "Go Noodle crispy pork chop rice with sour vege"
+ },
+ {
+  "label": "go_noodle_crispy_pork_chop_toasted_bun",
+  "food": "Go Noodle crispy pork chop toasted bun"
+ },
+ {
+  "label": "go_noodle_crispy_wonton",
+  "food": "Go Noodle crispy wonton"
+ },
+ {
+  "label": "go_noodle_dark_sauce_pan_mee_with_bursting_meatballs",
+  "food": "Go Noodle dark sauce pan mee with bursting meatballs"
+ },
+ {
+  "label": "go_noodle_dark_sauce_pan_mee_with_crispy_chicken_chop",
+  "food": "Go Noodle dark sauce pan mee with crispy chicken chop"
+ },
+ {
+  "label": "go_noodle_dark_sauce_pan_mee_with_crispy_pork_chop",
+  "food": "Go Noodle dark sauce pan mee with crispy pork chop"
+ },
+ {
+  "label": "go_noodle_dark_sauce_pan_mee_with_fish_balls",
+  "food": "Go Noodle dark sauce pan mee with fish balls"
+ },
+ {
+  "label": "go_noodle_dark_sauce_pan_mee_with_pork_balls",
+  "food": "Go Noodle dark sauce pan mee with pork balls"
+ },
+ {
+  "label": "go_noodle_dark_sauce_ramen_with_fresh_fishballs",
+  "food": "Go Noodle dark sauce ramen with fresh fishballs"
+ },
+ {
+  "label": "go_noodle_dark_sauce_ramen_with_spicy_baby_prawns",
+  "food": "Go Noodle dark sauce ramen with spicy baby prawns"
+ },
+ {
+  "label": "go_noodle_five_spice_pork_roll",
+  "food": "Go Noodle five spice pork roll"
+ },
+ {
+  "label": "go_noodle_fresh_fishball_mi_xian",
+  "food": "Go Noodle fresh fishball mi xian"
+ },
+ {
+  "label": "go_noodle_freshwater_prawn_mi_xian",
+  "food": "Go Noodle freshwater prawn mi xian"
+ },
+ {
+  "label": "go_noodle_freshwater_prawn_with_glass_noodle_claypot",
+  "food": "Go Noodle freshwater prawn with glass noodle claypot"
+ },
+ {
+  "label": "go_noodle_fried_potato_cubes",
+  "food": "Go Noodle fried potato cubes"
+ },
+ {
+  "label": "go_noodle_gold_coin_pork",
+  "food": "Go Noodle gold coin (pork)"
+ },
+ {
+  "label": "go_noodle_golden_mini_bun_with_condensed_milk",
+  "food": "Go Noodle golden mini bun with condensed milk"
+ },
+ {
+  "label": "go_noodle_golden_pumpkin_soup_noodle_with_chinese_dumplings",
+  "food": "Go Noodle golden pumpkin soup noodle with Chinese dumplings"
+ },
+ {
+  "label": "go_noodle_golden_pumpkin_soup_noodle_with_crunchy_black_fish_fillet",
+  "food": "Go Noodle golden pumpkin soup noodle with crunchy black fish fillet"
+ },
+ {
+  "label": "go_noodle_golden_pumpkin_soup_noodle_with_pork_ball_and_baby_prawn",
+  "food": "Go Noodle golden pumpkin soup noodle with pork ball and baby prawn"
+ },
+ {
+  "label": "go_noodle_golden_pumpkin_soup_noodle_with_pork_belly_slice",
+  "food": "Go Noodle golden pumpkin soup noodle with pork belly slice"
+ },
+ {
+  "label": "go_noodle_golden_pumpkin_soup_noodle_with_prawn_paste_and_prawn_wonton",
+  "food": "Go Noodle golden pumpkin soup noodle with prawn paste and prawn wonton"
+ },
+ {
+  "label": "go_noodle_grouper_fish_slice_mi_xian",
+  "food": "Go Noodle grouper fish slice mi xian"
+ },
+ {
+  "label": "go_noodle_homemade_fish_paste_mi_xian",
+  "food": "Go Noodle homemade fish paste mi xian"
+ },
+ {
+  "label": "go_noodle_mala_beef_slice_noodle",
+  "food": "Go Noodle mala beef slice noodle"
+ },
+ {
+  "label": "go_noodle_mala_bursting_meatball_noodle",
+  "food": "Go Noodle mala bursting meatball noodle"
+ },
+ {
+  "label": "go_noodle_mala_crispy_chicken_chop_noodle",
+  "food": "Go Noodle mala crispy chicken chop noodle"
+ },
+ {
+  "label": "go_noodle_mala_crunchy_black_fish_fillet_noodle",
+  "food": "Go Noodle mala crunchy black fish fillet noodle"
+ },
+ {
+  "label": "go_noodle_mala_pork_belly_slice_noodle",
+  "food": "Go Noodle mala pork belly slice noodle"
+ },
+ {
+  "label": "go_noodle_milky_pickled_vegetable_noodle_with_bursting_meatball",
+  "food": "Go Noodle milky pickled vegetable noodle with bursting meatball"
+ },
+ {
+  "label": "go_noodle_milky_pickled_vegetable_noodle_with_crunchy_black_fish_fillet",
+  "food": "Go Noodle milky pickled vegetable noodle with crunchy black fish fillet"
+ },
+ {
+  "label": "go_noodle_milky_pickled_vegetable_noodle_with_fish_paste",
+  "food": "Go Noodle milky pickled vegetable noodle with fish paste"
+ },
+ {
+  "label": "go_noodle_milky_pickled_vegetable_noodle_with_freshwater_prawn",
+  "food": "Go Noodle milky pickled vegetable noodle with freshwater prawn"
+ },
+ {
+  "label": "go_noodle_milky_pickled_vegetable_noodle_with_pork_belly_slice",
+  "food": "Go Noodle milky pickled vegetable noodle with pork belly slice"
+ },
+ {
+  "label": "go_noodle_mini_you_tiao_with_nyonya_curry",
+  "food": "Go Noodle mini you tiao with Nyonya curry"
+ },
+ {
+  "label": "go_noodle_mini_you_tiao_with_soy_bean_milk",
+  "food": "Go Noodle mini you tiao with soy bean milk"
+ },
+ {
+  "label": "go_noodle_pickled_vegetable_soup_noodle",
+  "food": "Go Noodle pickled vegetable soup noodle"
+ },
+ {
+  "label": "go_noodle_pickled_vegetable_soup_with_chinese_dumplings",
+  "food": "Go Noodle pickled vegetable soup with Chinese dumplings"
+ },
+ {
+  "label": "go_noodle_pork_ball_mi_xian",
+  "food": "Go Noodle pork ball mi xian"
+ },
+ {
+  "label": "go_noodle_pork_belly_slice_mi_xian",
+  "food": "Go Noodle pork belly slice mi xian"
+ },
+ {
+  "label": "go_noodle_prawn_paste_and_prawn_wonton_mi_xian",
+  "food": "Go Noodle prawn paste and prawn wonton mi xian"
+ },
+ {
+  "label": "go_noodle_seafood_claypot",
+  "food": "Go Noodle seafood claypot"
+ },
+ {
+  "label": "go_noodle_signature_mixed_pork_noodle_soup",
+  "food": "Go Noodle signature mixed pork noodle soup"
+ },
+ {
+  "label": "go_noodle_soupy_rice_bursting_meatball",
+  "food": "Go Noodle soupy rice, bursting meatball"
+ },
+ {
+  "label": "go_noodle_soupy_rice_crispy_wonton",
+  "food": "Go Noodle soupy rice, crispy wonton"
+ },
+ {
+  "label": "go_noodle_soupy_rice_grouper_fish_slice",
+  "food": "Go Noodle soupy rice, grouper fish slice"
+ },
+ {
+  "label": "go_noodle_soupy_rice_pork_belly_slice",
+  "food": "Go Noodle soupy rice, pork belly slice"
+ },
+ {
+  "label": "go_noodle_soupy_rice_pork_belly_slice_and_pork_ball",
+  "food": "Go Noodle soupy rice, pork belly slice and pork ball"
+ },
+ {
+  "label": "go_noodle_special_dark_sauce_pan_mee",
+  "food": "Go Noodle special dark sauce pan mee"
+ },
+ {
+  "label": "go_noodle_special_spicy_dark_sauce_pan_mee",
+  "food": "Go Noodle special spicy dark sauce pan mee"
+ },
+ {
+  "label": "go_noodle_spicy_baby_prawn_rice_with_fried_potato_cubes",
+  "food": "Go Noodle spicy baby prawn rice with fried potato cubes"
+ },
+ {
+  "label": "go_noodle_spicy_soup_pan_mee",
+  "food": "Go Noodle spicy soup pan mee"
+ },
+ {
+  "label": "go_noodle_spicy_soup_pork_belly_slice_noodle",
+  "food": "Go Noodle spicy soup pork belly slice noodle"
+ },
+ {
+  "label": "go_noodle_steamed_pork_patty_dry_noodles",
+  "food": "Go Noodle steamed pork patty dry noodles"
+ },
+ {
+  "label": "go_noodle_steamed_pork_patty_noodle_soup",
+  "food": "Go Noodle steamed pork patty noodle soup"
+ },
+ {
+  "label": "go_noodle_steamed_pork_patty_soupy_rice",
+  "food": "Go Noodle steamed pork patty soupy rice"
+ },
+ {
+  "label": "go_noodle_superior_soup_pan_mee",
+  "food": "Go Noodle superior soup pan mee"
+ },
+ {
   "label": "granola_bar",
   "food": "Granola bar"
  },
  {
   "label": "grapefruit",
   "food": "Grapefruit"
- },
- {
-  "label": "grapes_green_seedless",
-  "food": "Grapes, green seedless"
  },
  {
   "label": "grapes_purple_seedless",
@@ -1920,10 +2508,6 @@
   "food": "Grilled chicken burger (GCB)"
  },
  {
-  "label": "grilled_chicken_chop_with_salad",
-  "food": "Grilled chicken chop with salad"
- },
- {
   "label": "grilled_chicken_salad",
   "food": "Grilled chicken salad"
  },
@@ -1942,10 +2526,6 @@
  {
   "label": "grilled_fish_with_salad_and_sweet_potato",
   "food": "Grilled fish with salad and sweet potato"
- },
- {
-  "label": "grilled_fish_with_vegetables",
-  "food": "Grilled fish with vegetables"
  },
  {
   "label": "grilled_lean_beef_with_asparagus_and_mash",
@@ -2028,10 +2608,6 @@
   "food": "Hailam mee (Yut Kee)"
  },
  {
-  "label": "hainan_chicken_rice_hometown_hainan_coffee",
-  "food": "Hainan chicken rice (Hometown Hainan Coffee)"
- },
- {
   "label": "hainan_toast_with_kaya_and_eggs",
   "food": "Hainan toast with kaya, and eggs"
  },
@@ -2040,20 +2616,8 @@
   "food": "Hainanese chicken chop"
  },
  {
-  "label": "half_boiled_eggs",
-  "food": "Half-boiled eggs"
- },
- {
   "label": "half_boiled_eggs_with_wholemeal_toast",
   "food": "Half-boiled eggs with wholemeal toast"
- },
- {
-  "label": "halla_holla_korean_corn_dog",
-  "food": "Halla Holla Korean corn dog"
- },
- {
-  "label": "ham_and_cheese_sandwich",
-  "food": "Ham and cheese sandwich"
  },
  {
   "label": "ham_croquetas",
@@ -2110,10 +2674,6 @@
  {
   "label": "hershey_s_kisses",
   "food": "Hershey's Kisses"
- },
- {
-  "label": "hokkaido_sushi_chirashi_don",
-  "food": "Hokkaido Sushi chirashi don"
  },
  {
   "label": "hokkien_mee_kl",
@@ -2248,18 +2808,6 @@
   "food": "Jam\u00f3n serrano"
  },
  {
-  "label": "japanese_curry_rice_dua",
-  "food": "Japanese curry rice (Dua)"
- },
- {
-  "label": "japanese_curry_rice_beef",
-  "food": "Japanese curry rice, beef"
- },
- {
-  "label": "japanese_curry_rice_chicken",
-  "food": "Japanese curry rice, chicken"
- },
- {
   "label": "japanese_rice",
   "food": "Japanese rice"
  },
@@ -2310,10 +2858,6 @@
  {
   "label": "kfc_original_recipe_thigh",
   "food": "KFC Original Recipe, thigh"
- },
- {
-  "label": "kfc_original_recipe_wing",
-  "food": "KFC Original Recipe, wing"
  },
  {
   "label": "kfc_nuggets",
@@ -2520,12 +3064,44 @@
   "food": "Korean fried chicken, yangnyeom"
  },
  {
-  "label": "korean_garlic_cream_cheese_bun",
-  "food": "Korean garlic cream cheese bun"
- },
- {
   "label": "korokke_potato_croquette",
   "food": "Korokke (potato croquette)"
+ },
+ {
+  "label": "krispy_kreme_original_glazed",
+  "food": "Krispy Kreme Original Glazed"
+ },
+ {
+  "label": "krispy_kreme_chocolate_iced_glazed",
+  "food": "Krispy Kreme chocolate iced glazed"
+ },
+ {
+  "label": "krispy_kreme_chocolate_kreme_filled_doughnut",
+  "food": "Krispy Kreme chocolate kreme filled doughnut"
+ },
+ {
+  "label": "krispy_kreme_churro_doughnut",
+  "food": "Krispy Kreme churro doughnut"
+ },
+ {
+  "label": "krispy_kreme_cookies_and_kreme_doughnut",
+  "food": "Krispy Kreme cookies and kreme doughnut"
+ },
+ {
+  "label": "krispy_kreme_festive_doughnut",
+  "food": "Krispy Kreme festive doughnut"
+ },
+ {
+  "label": "krispy_kreme_filled_doughnut",
+  "food": "Krispy Kreme filled doughnut"
+ },
+ {
+  "label": "krispy_kreme_mini_doughnut",
+  "food": "Krispy Kreme mini doughnut"
+ },
+ {
+  "label": "krispy_kreme_strawberry_filled_doughnut",
+  "food": "Krispy Kreme strawberry filled doughnut"
  },
  {
   "label": "kuaci_sunflower_seeds",
@@ -2630,6 +3206,214 @@
  {
   "label": "latte_iced",
   "food": "Latte, iced"
+ },
+ {
+  "label": "lavender_hanjuku_cheese_cake",
+  "food": "Lavender Hanjuku cheese cake"
+ },
+ {
+  "label": "lavender_japanese_cheese_stick",
+  "food": "Lavender Japanese cheese stick"
+ },
+ {
+  "label": "lavender_luo_song_bread",
+  "food": "Lavender Luo Song bread"
+ },
+ {
+  "label": "lavender_black_sesame_mochi_bun",
+  "food": "Lavender black sesame mochi bun"
+ },
+ {
+  "label": "lavender_butter_bun",
+  "food": "Lavender butter bun"
+ },
+ {
+  "label": "lavender_butter_cookies",
+  "food": "Lavender butter cookies"
+ },
+ {
+  "label": "lavender_butter_croissant",
+  "food": "Lavender butter croissant"
+ },
+ {
+  "label": "lavender_caramel_milk_stick",
+  "food": "Lavender caramel milk stick"
+ },
+ {
+  "label": "lavender_cheese_twist",
+  "food": "Lavender cheese twist"
+ },
+ {
+  "label": "lavender_cheesy_chicken_slice_toast",
+  "food": "Lavender cheesy chicken slice toast"
+ },
+ {
+  "label": "lavender_chicken_floss_bun",
+  "food": "Lavender chicken floss bun"
+ },
+ {
+  "label": "lavender_chicken_floss_cake_wrap",
+  "food": "Lavender chicken floss cake wrap"
+ },
+ {
+  "label": "lavender_chicken_sausage_bonito_bun",
+  "food": "Lavender chicken sausage bonito bun"
+ },
+ {
+  "label": "lavender_chicken_sausage_vegetable_braid",
+  "food": "Lavender chicken sausage vegetable braid"
+ },
+ {
+  "label": "lavender_chicken_slice_and_cheese_bun",
+  "food": "Lavender chicken slice and cheese bun"
+ },
+ {
+  "label": "lavender_chocolate_danish",
+  "food": "Lavender chocolate Danish"
+ },
+ {
+  "label": "lavender_chocolate_roll",
+  "food": "Lavender chocolate roll"
+ },
+ {
+  "label": "lavender_coconut_bun",
+  "food": "Lavender coconut bun"
+ },
+ {
+  "label": "lavender_cotton_cake",
+  "food": "Lavender cotton cake"
+ },
+ {
+  "label": "lavender_cranberry_cream_cheese_bun",
+  "food": "Lavender cranberry cream cheese bun"
+ },
+ {
+  "label": "lavender_custard_danish_roll",
+  "food": "Lavender custard Danish roll"
+ },
+ {
+  "label": "lavender_dark_chocolate_chiffon",
+  "food": "Lavender dark chocolate chiffon"
+ },
+ {
+  "label": "lavender_egg_loaf",
+  "food": "Lavender egg loaf"
+ },
+ {
+  "label": "lavender_flaxseed_cranberry_bread",
+  "food": "Lavender flaxseed cranberry bread"
+ },
+ {
+  "label": "lavender_focaccia",
+  "food": "Lavender focaccia"
+ },
+ {
+  "label": "lavender_garlic_chicken_sausage_bun",
+  "food": "Lavender garlic chicken sausage bun"
+ },
+ {
+  "label": "lavender_garlic_cream_cheese_shio_pan",
+  "food": "Lavender garlic cream cheese shio pan"
+ },
+ {
+  "label": "lavender_golden_blueberry_bun",
+  "food": "Lavender golden blueberry bun"
+ },
+ {
+  "label": "lavender_golden_honey_egg_roll",
+  "food": "Lavender golden honey egg roll"
+ },
+ {
+  "label": "lavender_green_tea_red_bean_mochi_bun",
+  "food": "Lavender green tea red bean mochi bun"
+ },
+ {
+  "label": "lavender_jalapeno_cheese_chicken_slice_bagel",
+  "food": "Lavender jalapeno cheese chicken slice bagel"
+ },
+ {
+  "label": "lavender_macaron",
+  "food": "Lavender macaron"
+ },
+ {
+  "label": "lavender_mandarin_pound_cake",
+  "food": "Lavender mandarin pound cake"
+ },
+ {
+  "label": "lavender_matcha_red_bean_bagel",
+  "food": "Lavender matcha red bean bagel"
+ },
+ {
+  "label": "lavender_milky_cheese_stick",
+  "food": "Lavender milky cheese stick"
+ },
+ {
+  "label": "lavender_mini_custard_cake",
+  "food": "Lavender mini custard cake"
+ },
+ {
+  "label": "lavender_multigrain_bun",
+  "food": "Lavender multigrain bun"
+ },
+ {
+  "label": "lavender_mushroom_cheeza",
+  "food": "Lavender mushroom cheeza"
+ },
+ {
+  "label": "lavender_otak_cheese_bun",
+  "food": "Lavender otak cheese bun"
+ },
+ {
+  "label": "lavender_pandan_swiss_roll",
+  "food": "Lavender pandan Swiss roll"
+ },
+ {
+  "label": "lavender_pandan_kaya_dorayaki",
+  "food": "Lavender pandan kaya dorayaki"
+ },
+ {
+  "label": "lavender_peanut_butter_mochi_bun",
+  "food": "Lavender peanut butter mochi bun"
+ },
+ {
+  "label": "lavender_prune_lapis",
+  "food": "Lavender prune lapis"
+ },
+ {
+  "label": "lavender_rye_sourdough",
+  "food": "Lavender rye sourdough"
+ },
+ {
+  "label": "lavender_satay_chicken_bun",
+  "food": "Lavender satay chicken bun"
+ },
+ {
+  "label": "lavender_soft_raisin_ball",
+  "food": "Lavender soft raisin ball"
+ },
+ {
+  "label": "lavender_spicy_chicken_floss_bun",
+  "food": "Lavender spicy chicken floss bun"
+ },
+ {
+  "label": "lavender_sweet_potato_bagel",
+  "food": "Lavender sweet potato bagel"
+ },
+ {
+  "label": "lavender_sweet_potato_bun",
+  "food": "Lavender sweet potato bun"
+ },
+ {
+  "label": "lavender_taro_mochi_bun",
+  "food": "Lavender taro mochi bun"
+ },
+ {
+  "label": "lavender_toffee_danish",
+  "food": "Lavender toffee Danish"
+ },
+ {
+  "label": "lavender_tomato_cheeza",
+  "food": "Lavender tomato cheeza"
  },
  {
   "label": "lay_s_classic",
@@ -2852,10 +3636,6 @@
   "food": "Mamee Snek Ku"
  },
  {
-  "label": "mandarin_orange",
-  "food": "Mandarin orange"
- },
- {
   "label": "mango",
   "food": "Mango"
  },
@@ -2884,10 +3664,6 @@
   "food": "Mango sago pomelo"
  },
  {
-  "label": "mango_sticky_rice",
-  "food": "Mango sticky rice"
- },
- {
   "label": "mangosteen",
   "food": "Mangosteen"
  },
@@ -2908,10 +3684,6 @@
   "food": "Mars"
  },
  {
-  "label": "martabak_manis_terang_bulan",
-  "food": "Martabak manis (terang bulan)"
- },
- {
   "label": "masala_king_chicken_tikka_masala",
   "food": "Masala King chicken tikka masala"
  },
@@ -2930,10 +3702,6 @@
  {
   "label": "matcha_eight_matcha_cake",
   "food": "Matcha Eight matcha cake"
- },
- {
-  "label": "matcha_latte_iced",
-  "food": "Matcha latte, iced"
  },
  {
   "label": "matcha_milk_tea_with_pearls",
@@ -3080,12 +3848,40 @@
   "food": "Mixed vegetables (frozen), boiled"
  },
  {
+  "label": "mixue_oreo_sundae",
+  "food": "Mixue Oreo sundae"
+ },
+ {
+  "label": "mixue_boba_sundae",
+  "food": "Mixue boba sundae"
+ },
+ {
+  "label": "mixue_chocolate_lucky_sundae",
+  "food": "Mixue chocolate lucky sundae"
+ },
+ {
   "label": "mixue_ice_cream_cone",
   "food": "Mixue ice cream cone"
  },
  {
   "label": "mixue_lemonade",
   "food": "Mixue lemonade"
+ },
+ {
+  "label": "mixue_mango_sundae",
+  "food": "Mixue mango sundae"
+ },
+ {
+  "label": "mixue_peach_sundae",
+  "food": "Mixue peach sundae"
+ },
+ {
+  "label": "mixue_pearl_brulee_sundae",
+  "food": "Mixue pearl brulee sundae"
+ },
+ {
+  "label": "mixue_strawberry_sundae",
+  "food": "Mixue strawberry sundae"
  },
  {
   "label": "mocha_iced",
@@ -3112,16 +3908,184 @@
   "food": "Mont Blanc"
  },
  {
-  "label": "moo_ping_with_sticky_rice",
-  "food": "Moo ping with sticky rice"
- },
- {
   "label": "mookata_thai_bbq_typical_meal",
   "food": "Mookata (Thai BBQ), typical meal"
  },
  {
   "label": "mooncake_lotus_paste",
   "food": "Mooncake, lotus paste"
+ },
+ {
+  "label": "mora_ganghwa_style_beef_rib_soup_with_rice",
+  "food": "Mora Ganghwa-style beef rib soup with rice"
+ },
+ {
+  "label": "mora_korean_corn_cheese",
+  "food": "Mora Korean corn cheese"
+ },
+ {
+  "label": "mora_korean_spicy_chicken_feet",
+  "food": "Mora Korean spicy chicken feet"
+ },
+ {
+  "label": "mora_korean_style_caesar_salad",
+  "food": "Mora Korean-style Caesar salad"
+ },
+ {
+  "label": "mora_korean_style_beef_flatbread",
+  "food": "Mora Korean-style beef flatbread"
+ },
+ {
+  "label": "mora_oreo_chocolate_bingsu",
+  "food": "Mora Oreo chocolate bingsu"
+ },
+ {
+  "label": "mora_shin_ramyeon_with_prawns",
+  "food": "Mora Shin ramyeon with prawns"
+ },
+ {
+  "label": "mora_abalone_and_ginseng_chicken_soup_with_rice",
+  "food": "Mora abalone and ginseng chicken soup with rice"
+ },
+ {
+  "label": "mora_avocado_and_prawn_salad",
+  "food": "Mora avocado and prawn salad"
+ },
+ {
+  "label": "mora_beef_ribs_with_pumpkin_and_chestnuts",
+  "food": "Mora beef ribs with pumpkin and chestnuts"
+ },
+ {
+  "label": "mora_black_truffle_fried_chicken",
+  "food": "Mora black truffle fried chicken"
+ },
+ {
+  "label": "mora_black_truffle_waffle_fries",
+  "food": "Mora black truffle waffle fries"
+ },
+ {
+  "label": "mora_blue_citrus_and_mango_bingsu",
+  "food": "Mora blue citrus and mango bingsu"
+ },
+ {
+  "label": "mora_budae_jjigae_korean_army_stew",
+  "food": "Mora budae jjigae (Korean army stew)"
+ },
+ {
+  "label": "mora_chargrilled_beef_rib_fingers",
+  "food": "Mora chargrilled beef rib fingers"
+ },
+ {
+  "label": "mora_chargrilled_beef_ribs_in_spicy_sauce",
+  "food": "Mora chargrilled beef ribs in spicy sauce"
+ },
+ {
+  "label": "mora_cheesy_buldak_ramyeon",
+  "food": "Mora cheesy buldak ramyeon"
+ },
+ {
+  "label": "mora_cheesy_corn_prawn_and_fried_chicken_flatbread",
+  "food": "Mora cheesy corn, prawn and fried chicken flatbread"
+ },
+ {
+  "label": "mora_chilled_korean_rice_cakes",
+  "food": "Mora chilled Korean rice cakes"
+ },
+ {
+  "label": "mora_creamy_bacon_pasta_in_a_bread_bowl",
+  "food": "Mora creamy bacon pasta in a bread bowl"
+ },
+ {
+  "label": "mora_crispy_chicken_wings_with_corn_and_almonds",
+  "food": "Mora crispy chicken wings with corn and almonds"
+ },
+ {
+  "label": "mora_flame_grilled_beef_slices",
+  "food": "Mora flame-grilled beef slices"
+ },
+ {
+  "label": "mora_honeycomb_and_fig_bingsu",
+  "food": "Mora honeycomb and fig bingsu"
+ },
+ {
+  "label": "mora_japchae_korean_glass_noodles",
+  "food": "Mora japchae (Korean glass noodles)"
+ },
+ {
+  "label": "mora_kimchi_and_soft_tofu_soup",
+  "food": "Mora kimchi and soft tofu soup"
+ },
+ {
+  "label": "mora_mango_and_chicken_salad",
+  "food": "Mora mango and chicken salad"
+ },
+ {
+  "label": "mora_marbled_beef_bibimbap",
+  "food": "Mora marbled beef bibimbap"
+ },
+ {
+  "label": "mora_matcha_and_red_bean_bingsu",
+  "food": "Mora matcha and red bean bingsu"
+ },
+ {
+  "label": "mora_prawn_pasta_in_mala_cream_sauce",
+  "food": "Mora prawn pasta in mala cream sauce"
+ },
+ {
+  "label": "mora_roast_chicken_in_spicy_cream_sauce",
+  "food": "Mora roast chicken in spicy cream sauce"
+ },
+ {
+  "label": "mora_salted_egg_yolk_prawn_and_chicken_flatbread",
+  "food": "Mora salted egg yolk, prawn and chicken flatbread"
+ },
+ {
+  "label": "mora_spiced_fried_chicken_with_crab_roe_cheese_sauce",
+  "food": "Mora spiced fried chicken with crab roe cheese sauce"
+ },
+ {
+  "label": "mora_spicy_chicken_and_cheese_bibimbap",
+  "food": "Mora spicy chicken and cheese bibimbap"
+ },
+ {
+  "label": "mora_spicy_chicken_with_mozzarella",
+  "food": "Mora spicy chicken with mozzarella"
+ },
+ {
+  "label": "mora_spicy_octopus_rice",
+  "food": "Mora spicy octopus rice"
+ },
+ {
+  "label": "mora_spicy_red_curry_rice_with_lemongrass_fried_chicken",
+  "food": "Mora spicy red curry rice with lemongrass fried chicken"
+ },
+ {
+  "label": "mora_spicy_squid_and_rice_cakes",
+  "food": "Mora spicy squid and rice cakes"
+ },
+ {
+  "label": "mora_spicy_steak_and_tofu_hot_pot",
+  "food": "Mora spicy steak and tofu hot pot"
+ },
+ {
+  "label": "mora_spicy_tuna_flatbread",
+  "food": "Mora spicy tuna flatbread"
+ },
+ {
+  "label": "mora_strawberry_bingsu",
+  "food": "Mora strawberry bingsu"
+ },
+ {
+  "label": "mora_sweet_and_spicy_prawns_with_rice_cakes",
+  "food": "Mora sweet and spicy prawns with rice cakes"
+ },
+ {
+  "label": "mora_tiger_cheese_fried_chicken",
+  "food": "Mora tiger cheese fried chicken"
+ },
+ {
+  "label": "mora_volcano_steamed_egg_with_cheese",
+  "food": "Mora volcano steamed egg with cheese"
  },
  {
   "label": "moules_frites_mussels_and_fries",
@@ -3168,10 +4132,6 @@
   "food": "Mushroom clear soup"
  },
  {
-  "label": "mushroom_soup_with_garlic_bread",
-  "food": "Mushroom soup with garlic bread"
- },
- {
   "label": "mutton_curry_with_rice",
   "food": "Mutton curry with rice"
  },
@@ -3184,20 +4144,12 @@
   "food": "Naengmyeon (Korean cold noodles)"
  },
  {
-  "label": "nando_s_chicken_butterfly",
-  "food": "Nando's chicken butterfly"
- },
- {
   "label": "nando_s_half_chicken",
   "food": "Nando's half chicken"
  },
  {
   "label": "nando_s_spicy_rice",
   "food": "Nando's spicy rice"
- },
- {
-  "label": "nang_flatbread",
-  "food": "Nang flatbread"
  },
  {
   "label": "nasi_lemak_mcd",
@@ -3260,10 +4212,6 @@
   "food": "Nasi goreng tom yum"
  },
  {
-  "label": "nasi_goreng_with_fried_egg",
-  "food": "Nasi goreng with fried egg"
- },
- {
   "label": "nasi_kandar",
   "food": "Nasi kandar"
  },
@@ -3298,10 +4246,6 @@
  {
   "label": "nasi_lemak_telur_mata",
   "food": "Nasi lemak telur mata"
- },
- {
-  "label": "nasi_lemak_telur_rebus_kurang_nasi",
-  "food": "Nasi lemak telur rebus, kurang nasi"
  },
  {
   "label": "nasi_mandi_ayam",
@@ -3388,16 +4332,192 @@
   "food": "Ondeh-ondeh cake"
  },
  {
-  "label": "onigiri_and_boiled_egg",
-  "food": "Onigiri and boiled egg"
- },
- {
   "label": "onion_rings",
   "food": "Onion rings"
  },
  {
   "label": "orange",
   "food": "Orange"
+ },
+ {
+  "label": "oriental_kopi_abc",
+  "food": "Oriental Kopi ABC"
+ },
+ {
+  "label": "oriental_kopi_chinese_herbal_jelly",
+  "food": "Oriental Kopi Chinese herbal jelly"
+ },
+ {
+  "label": "oriental_kopi_hainanese_chicken_rice",
+  "food": "Oriental Kopi Hainanese chicken rice"
+ },
+ {
+  "label": "oriental_kopi_nanyang_curry_chicken_nasi_lemak",
+  "food": "Oriental Kopi Nanyang curry chicken nasi lemak"
+ },
+ {
+  "label": "oriental_kopi_nanyang_curry_chicken_rice",
+  "food": "Oriental Kopi Nanyang curry chicken rice"
+ },
+ {
+  "label": "oriental_kopi_nanyang_curry_fish_balls",
+  "food": "Oriental Kopi Nanyang curry fish balls"
+ },
+ {
+  "label": "oriental_kopi_penang_char_kuey_teow",
+  "food": "Oriental Kopi Penang char kuey teow"
+ },
+ {
+  "label": "oriental_kopi_penang_rojak",
+  "food": "Oriental Kopi Penang rojak"
+ },
+ {
+  "label": "oriental_kopi_yang_zhou_fried_rice",
+  "food": "Oriental Kopi Yang Zhou fried rice"
+ },
+ {
+  "label": "oriental_kopi_cendol",
+  "food": "Oriental Kopi cendol"
+ },
+ {
+  "label": "oriental_kopi_cendol_durian",
+  "food": "Oriental Kopi cendol durian"
+ },
+ {
+  "label": "oriental_kopi_chicken_hor_fun",
+  "food": "Oriental Kopi chicken hor fun"
+ },
+ {
+  "label": "oriental_kopi_crunchy_peanut_toast",
+  "food": "Oriental Kopi crunchy peanut toast"
+ },
+ {
+  "label": "oriental_kopi_curry_cheong_fun",
+  "food": "Oriental Kopi curry cheong fun"
+ },
+ {
+  "label": "oriental_kopi_curry_double_lava_egg_toast",
+  "food": "Oriental Kopi curry double lava egg toast"
+ },
+ {
+  "label": "oriental_kopi_curry_laksa_mee",
+  "food": "Oriental Kopi curry laksa mee"
+ },
+ {
+  "label": "oriental_kopi_double_butter_kaya_toast",
+  "food": "Oriental Kopi double butter kaya toast"
+ },
+ {
+  "label": "oriental_kopi_dry_noodle_original",
+  "food": "Oriental Kopi dry noodle, original"
+ },
+ {
+  "label": "oriental_kopi_egg_mayo_toast",
+  "food": "Oriental Kopi egg mayo toast"
+ },
+ {
+  "label": "oriental_kopi_egg_tart",
+  "food": "Oriental Kopi egg tart"
+ },
+ {
+  "label": "oriental_kopi_fried_chicken_drumstick",
+  "food": "Oriental Kopi fried chicken drumstick"
+ },
+ {
+  "label": "oriental_kopi_fried_chicken_meat_mee_siam",
+  "food": "Oriental Kopi fried chicken meat mee siam"
+ },
+ {
+  "label": "oriental_kopi_fried_chicken_meat_nasi_lemak",
+  "food": "Oriental Kopi fried chicken meat nasi lemak"
+ },
+ {
+  "label": "oriental_kopi_fried_golden_mantou",
+  "food": "Oriental Kopi fried golden mantou"
+ },
+ {
+  "label": "oriental_kopi_kampung_fried_rice",
+  "food": "Oriental Kopi kampung fried rice"
+ },
+ {
+  "label": "oriental_kopi_kampung_meehoon_with_fried_chicken",
+  "food": "Oriental Kopi kampung meehoon with fried chicken"
+ },
+ {
+  "label": "oriental_kopi_kaya_butter_toast",
+  "food": "Oriental Kopi kaya butter toast"
+ },
+ {
+  "label": "oriental_kopi_lontong",
+  "food": "Oriental Kopi lontong"
+ },
+ {
+  "label": "oriental_kopi_mango_pomelo",
+  "food": "Oriental Kopi mango pomelo"
+ },
+ {
+  "label": "oriental_kopi_mango_sago",
+  "food": "Oriental Kopi mango sago"
+ },
+ {
+  "label": "oriental_kopi_margarine_sugar_toast",
+  "food": "Oriental Kopi margarine sugar toast"
+ },
+ {
+  "label": "oriental_kopi_mee_goreng_mamak",
+  "food": "Oriental Kopi mee goreng mamak"
+ },
+ {
+  "label": "oriental_kopi_mee_rebus",
+  "food": "Oriental Kopi mee rebus"
+ },
+ {
+  "label": "oriental_kopi_peach_gum_with_snow_fungus",
+  "food": "Oriental Kopi peach gum with snow fungus"
+ },
+ {
+  "label": "oriental_kopi_peanut_butter_wholemeal_bun",
+  "food": "Oriental Kopi peanut butter wholemeal bun"
+ },
+ {
+  "label": "oriental_kopi_polo_bun",
+  "food": "Oriental Kopi polo bun"
+ },
+ {
+  "label": "oriental_kopi_prawn_meehoon_mee",
+  "food": "Oriental Kopi prawn meehoon mee"
+ },
+ {
+  "label": "oriental_kopi_rendang_beef_nasi_lemak",
+  "food": "Oriental Kopi rendang beef nasi lemak"
+ },
+ {
+  "label": "oriental_kopi_rendang_chicken_mee_siam",
+  "food": "Oriental Kopi rendang chicken mee siam"
+ },
+ {
+  "label": "oriental_kopi_rendang_chicken_nasi_briyani",
+  "food": "Oriental Kopi rendang chicken nasi briyani"
+ },
+ {
+  "label": "oriental_kopi_rendang_chicken_nasi_lemak",
+  "food": "Oriental Kopi rendang chicken nasi lemak"
+ },
+ {
+  "label": "oriental_kopi_signature_mee_siam",
+  "food": "Oriental Kopi signature mee siam"
+ },
+ {
+  "label": "oriental_kopi_signature_nasi_lemak",
+  "food": "Oriental Kopi signature nasi lemak"
+ },
+ {
+  "label": "oriental_kopi_soup_pan_mee",
+  "food": "Oriental Kopi soup pan mee"
+ },
+ {
+  "label": "oriental_kopi_tang_yuan_in_ginger_soup",
+  "food": "Oriental Kopi tang yuan in ginger soup"
  },
  {
   "label": "original_recipe_chicken_2_pieces",
@@ -3448,10 +4568,6 @@
   "food": "Pan-fried beef pancake"
  },
  {
-  "label": "pan_fried_pork_dumplings",
-  "food": "Pan-fried pork dumplings"
- },
- {
   "label": "pan_seared_salmon_rice_and_greens",
   "food": "Pan-seared salmon, rice and greens"
  },
@@ -3484,10 +4600,6 @@
   "food": "Paper thosai"
  },
  {
-  "label": "paradise_dynasty_dan_dan_noodles",
-  "food": "Paradise Dynasty dan dan noodles"
- },
- {
   "label": "paris_baguette_soboro_bread",
   "food": "Paris Baguette soboro bread"
  },
@@ -3514,10 +4626,6 @@
  {
   "label": "peanut_butter_banana_toast",
   "food": "Peanut butter banana toast"
- },
- {
-  "label": "peanut_butter_toast",
-  "food": "Peanut butter toast"
  },
  {
   "label": "peanut_paste",
@@ -3636,10 +4744,6 @@
   "food": "Pizza, veggie"
  },
  {
-  "label": "plain_fried_rice",
-  "food": "Plain fried rice"
- },
- {
   "label": "plain_naan",
   "food": "Plain naan"
  },
@@ -3658,10 +4762,6 @@
  {
   "label": "poached_eggs",
   "food": "Poached eggs"
- },
- {
-  "label": "poke_bowl_salmon",
-  "food": "Poke bowl, salmon"
  },
  {
   "label": "polo_bun_with_butter",
@@ -3908,10 +5008,6 @@
   "food": "Ritz crackers"
  },
  {
-  "label": "roast_chicken_quarter",
-  "food": "Roast chicken, quarter"
- },
- {
   "label": "roast_duck_rice",
   "food": "Roast duck rice"
  },
@@ -3922,10 +5018,6 @@
  {
   "label": "roasted_chestnuts",
   "food": "Roasted chestnuts"
- },
- {
-  "label": "roasted_chicken_rice_choon_yien",
-  "food": "Roasted chicken rice (Choon Yien)"
  },
  {
   "label": "rock_melon",
@@ -4288,10 +5380,6 @@
   "food": "Soft drink"
  },
  {
-  "label": "soft_drink_zero_sugar",
-  "food": "Soft drink, zero sugar"
- },
- {
   "label": "soft_serve_cone",
   "food": "Soft serve cone"
  },
@@ -4336,10 +5424,6 @@
   "food": "Soy garlic chicken rice box"
  },
  {
-  "label": "soy_sauce_chicken_economy_rice",
-  "food": "Soy sauce chicken (economy rice)"
- },
- {
   "label": "soy_sauce_fried_fish",
   "food": "Soy sauce fried fish"
  },
@@ -4354,10 +5438,6 @@
  {
   "label": "spaghetti_aglio_olio_with_chicken",
   "food": "Spaghetti aglio olio with chicken"
- },
- {
-  "label": "spaghetti_aglio_olio_with_prawns",
-  "food": "Spaghetti aglio olio with prawns"
  },
  {
   "label": "spaghetti_alfredo",
@@ -4468,10 +5548,6 @@
   "food": "Steamed fish balls"
  },
  {
-  "label": "steamed_fish_with_rice_and_greens",
-  "food": "Steamed fish with rice and greens"
- },
- {
   "label": "steamed_fish_with_tofu_and_spring_onion_no_rice",
   "food": "Steamed fish with tofu and spring onion, no rice"
  },
@@ -4560,10 +5636,6 @@
   "food": "Strawberry shortcake"
  },
  {
-  "label": "stuffed_tofu_and_brinjal",
-  "food": "Stuffed tofu and brinjal"
- },
- {
   "label": "sugarcane_juice",
   "food": "Sugarcane juice"
  },
@@ -4604,10 +5676,6 @@
   "food": "Sushi plates"
  },
  {
-  "label": "sweet_and_sour_chicken",
-  "food": "Sweet and sour chicken"
- },
- {
   "label": "sweet_and_sour_chicken_with_rice",
   "food": "Sweet and sour chicken with rice"
  },
@@ -4618,10 +5686,6 @@
  {
   "label": "sweet_and_sour_pork",
   "food": "Sweet and sour pork"
- },
- {
-  "label": "sweet_and_sour_pork_with_rice",
-  "food": "Sweet and sour pork with rice"
  },
  {
   "label": "sweet_corn_kernels_canned_drained",
@@ -4640,20 +5704,68 @@
   "food": "TGI Fridays Jack Daniel's glazed chicken"
  },
  {
+  "label": "taco_bell_2_kickin_chicken_tacos",
+  "food": "Taco Bell 2 Kickin' Chicken Tacos"
+ },
+ {
+  "label": "taco_bell_2_taco_supreme",
+  "food": "Taco Bell 2 Taco Supreme"
+ },
+ {
+  "label": "taco_bell_bell_rice_bowl",
+  "food": "Taco Bell Bell Rice Bowl"
+ },
+ {
+  "label": "taco_bell_cheesy_nachos",
+  "food": "Taco Bell Cheesy Nachos"
+ },
+ {
+  "label": "taco_bell_chicken_quesadilla",
+  "food": "Taco Bell Chicken Quesadilla"
+ },
+ {
+  "label": "taco_bell_chickstar",
+  "food": "Taco Bell Chickstar"
+ },
+ {
+  "label": "taco_bell_crispy_chicken_burrito",
+  "food": "Taco Bell Crispy Chicken Burrito"
+ },
+ {
+  "label": "taco_bell_crunchwrap_supreme",
+  "food": "Taco Bell Crunchwrap Supreme"
+ },
+ {
+  "label": "taco_bell_crunchy_taco",
+  "food": "Taco Bell Crunchy Taco"
+ },
+ {
+  "label": "taco_bell_grilled_stuft_burrito",
+  "food": "Taco Bell Grilled Stuft Burrito"
+ },
+ {
+  "label": "taco_bell_loaded_fries",
+  "food": "Taco Bell Loaded Fries"
+ },
+ {
+  "label": "taco_bell_loaded_nachos",
+  "food": "Taco Bell Loaded Nachos"
+ },
+ {
+  "label": "taco_bell_nacho_fries",
+  "food": "Taco Bell Nacho Fries"
+ },
+ {
+  "label": "taco_bell_soft_taco",
+  "food": "Taco Bell Soft Taco"
+ },
+ {
   "label": "tacos",
   "food": "Tacos"
  },
  {
   "label": "taiwan_braised_pork_rice",
   "food": "Taiwan braised pork rice"
- },
- {
-  "label": "taiwanese_xxl_fried_chicken",
-  "food": "Taiwanese XXL fried chicken"
- },
- {
-  "label": "taiwanese_sausage_grilled",
-  "food": "Taiwanese sausage, grilled"
  },
  {
   "label": "taiyaki",
@@ -4772,6 +5884,170 @@
   "food": "Thai milk tea, iced"
  },
  {
+  "label": "the_chicken_rice_shop_ayam_bakar_oh_semm_quarter_chicken",
+  "food": "The Chicken Rice Shop Ayam Bakar Oh-Semm, quarter chicken"
+ },
+ {
+  "label": "the_chicken_rice_shop_bbq_chicken_mayo_pai_tee",
+  "food": "The Chicken Rice Shop BBQ chicken mayo pai tee"
+ },
+ {
+  "label": "the_chicken_rice_shop_hainanese_chicken_rice_bowl",
+  "food": "The Chicken Rice Shop Hainanese chicken rice, bowl"
+ },
+ {
+  "label": "the_chicken_rice_shop_hainanese_curry_chicken",
+  "food": "The Chicken Rice Shop Hainanese curry chicken"
+ },
+ {
+  "label": "the_chicken_rice_shop_hainanese_curry_chicken_noodles",
+  "food": "The Chicken Rice Shop Hainanese curry chicken noodles"
+ },
+ {
+  "label": "the_chicken_rice_shop_hainanese_steamed_chicken_single_portion",
+  "food": "The Chicken Rice Shop Hainanese steamed chicken, single portion"
+ },
+ {
+  "label": "the_chicken_rice_shop_nyonya_assam_fish",
+  "food": "The Chicken Rice Shop Nyonya assam fish"
+ },
+ {
+  "label": "the_chicken_rice_shop_penang_rojak",
+  "food": "The Chicken Rice Shop Penang rojak"
+ },
+ {
+  "label": "the_chicken_rice_shop_penang_rojak_pai_tee",
+  "food": "The Chicken Rice Shop Penang rojak pai tee"
+ },
+ {
+  "label": "the_chicken_rice_shop_rainbow_delight",
+  "food": "The Chicken Rice Shop Rainbow Delight"
+ },
+ {
+  "label": "the_chicken_rice_shop_sai_to_fish_ball_soup",
+  "food": "The Chicken Rice Shop Sai To fish ball soup"
+ },
+ {
+  "label": "the_chicken_rice_shop_sai_to_fish_ball_with_shredded_chicken_noodles",
+  "food": "The Chicken Rice Shop Sai To fish ball with shredded chicken noodles"
+ },
+ {
+  "label": "the_chicken_rice_shop_bean_sprouts",
+  "food": "The Chicken Rice Shop bean sprouts"
+ },
+ {
+  "label": "the_chicken_rice_shop_braised_egg",
+  "food": "The Chicken Rice Shop braised egg"
+ },
+ {
+  "label": "the_chicken_rice_shop_braised_tofu",
+  "food": "The Chicken Rice Shop braised tofu"
+ },
+ {
+  "label": "the_chicken_rice_shop_cakoi_with_pandan_gula_melaka",
+  "food": "The Chicken Rice Shop cakoi with pandan gula Melaka"
+ },
+ {
+  "label": "the_chicken_rice_shop_chicken_mushroom_noodles",
+  "food": "The Chicken Rice Shop chicken mushroom noodles"
+ },
+ {
+  "label": "the_chicken_rice_shop_crispy_roast_chicken_single_combo_meal",
+  "food": "The Chicken Rice Shop crispy roast chicken, single combo meal"
+ },
+ {
+  "label": "the_chicken_rice_shop_crispy_roast_chicken_single_portion",
+  "food": "The Chicken Rice Shop crispy roast chicken, single portion"
+ },
+ {
+  "label": "the_chicken_rice_shop_crispy_wanton",
+  "food": "The Chicken Rice Shop crispy wanton"
+ },
+ {
+  "label": "the_chicken_rice_shop_crispy_whole_prawn_wanton",
+  "food": "The Chicken Rice Shop crispy whole prawn wanton"
+ },
+ {
+  "label": "the_chicken_rice_shop_curry_laksa",
+  "food": "The Chicken Rice Shop curry laksa"
+ },
+ {
+  "label": "the_chicken_rice_shop_fruit_cocktail",
+  "food": "The Chicken Rice Shop fruit cocktail"
+ },
+ {
+  "label": "the_chicken_rice_shop_golden_fortune_rolls",
+  "food": "The Chicken Rice Shop golden fortune rolls"
+ },
+ {
+  "label": "the_chicken_rice_shop_homestyle_chicken_dumpling_soup",
+  "food": "The Chicken Rice Shop homestyle chicken dumpling soup"
+ },
+ {
+  "label": "the_chicken_rice_shop_homestyle_chicken_fritters",
+  "food": "The Chicken Rice Shop homestyle chicken fritters"
+ },
+ {
+  "label": "the_chicken_rice_shop_homestyle_chicken_tofu",
+  "food": "The Chicken Rice Shop homestyle chicken tofu"
+ },
+ {
+  "label": "the_chicken_rice_shop_kunafa_strawberry_pai_tee",
+  "food": "The Chicken Rice Shop kunafa strawberry pai tee"
+ },
+ {
+  "label": "the_chicken_rice_shop_pak_choy_with_oyster_sauce",
+  "food": "The Chicken Rice Shop pak choy with oyster sauce"
+ },
+ {
+  "label": "the_chicken_rice_shop_prime_honey_bbq_chicken",
+  "food": "The Chicken Rice Shop prime honey BBQ chicken"
+ },
+ {
+  "label": "the_chicken_rice_shop_prime_honey_bbq_chicken_noodles",
+  "food": "The Chicken Rice Shop prime honey BBQ chicken noodles"
+ },
+ {
+  "label": "the_chicken_rice_shop_roasted_chicken_rice_set",
+  "food": "The Chicken Rice Shop roasted chicken rice set"
+ },
+ {
+  "label": "the_chicken_rice_shop_sliced_chicken_noodles",
+  "food": "The Chicken Rice Shop sliced chicken noodles"
+ },
+ {
+  "label": "the_chicken_rice_shop_soy_sauce_chicken_single_portion",
+  "food": "The Chicken Rice Shop soy sauce chicken, single portion"
+ },
+ {
+  "label": "the_chicken_rice_shop_spicy_savoury_ladies_fingers",
+  "food": "The Chicken Rice Shop spicy savoury ladies' fingers"
+ },
+ {
+  "label": "the_chicken_rice_shop_spicy_savoury_long_beans",
+  "food": "The Chicken Rice Shop spicy savoury long beans"
+ },
+ {
+  "label": "the_chicken_rice_shop_stuffed_fish_balls",
+  "food": "The Chicken Rice Shop stuffed fish balls"
+ },
+ {
+  "label": "the_chicken_rice_shop_tofu_with_oyster_sauce",
+  "food": "The Chicken Rice Shop tofu with oyster sauce"
+ },
+ {
+  "label": "the_chicken_rice_shop_wanton_noodles",
+  "food": "The Chicken Rice Shop wanton noodles"
+ },
+ {
+  "label": "the_chicken_rice_shop_wanton_soup",
+  "food": "The Chicken Rice Shop wanton soup"
+ },
+ {
+  "label": "the_chicken_rice_shop_whole_prawn_wanton_soup",
+  "food": "The Chicken Rice Shop whole prawn wanton soup"
+ },
+ {
   "label": "thosai_telur",
   "food": "Thosai telur"
  },
@@ -4814,10 +6090,6 @@
  {
   "label": "tofu_and_minced_chicken_with_long_beans",
   "food": "Tofu and minced chicken with long beans"
- },
- {
-  "label": "tofu_and_vegetable_stir_fry_with_rice",
-  "food": "Tofu and vegetable stir-fry with rice"
  },
  {
   "label": "tofu_and_vegetable_stir_fry_no_rice",
@@ -4984,16 +6256,136 @@
   "food": "Vietnamese prawn rice paper rolls"
  },
  {
+  "label": "village_park_hainanese_chicken_rice",
+  "food": "Village Park Hainanese chicken rice"
+ },
+ {
+  "label": "village_park_japanese_tofu",
+  "food": "Village Park Japanese tofu"
+ },
+ {
+  "label": "village_park_ayam_api_set",
+  "food": "Village Park ayam api set"
+ },
+ {
+  "label": "village_park_ayam_madu_set",
+  "food": "Village Park ayam madu set"
+ },
+ {
+  "label": "village_park_ayam_rendang",
+  "food": "Village Park ayam rendang"
+ },
+ {
+  "label": "village_park_beehoon_goreng_with_fried_egg",
+  "food": "Village Park beehoon goreng with fried egg"
+ },
+ {
+  "label": "village_park_daging_rendang",
+  "food": "Village Park daging rendang"
+ },
+ {
+  "label": "village_park_ikan_bawal_goreng",
+  "food": "Village Park ikan bawal goreng"
+ },
+ {
+  "label": "village_park_ikan_cencaru_sumbat",
+  "food": "Village Park ikan cencaru sumbat"
+ },
+ {
+  "label": "village_park_ikan_goreng",
+  "food": "Village Park ikan goreng"
+ },
+ {
+  "label": "village_park_ikan_kembung_goreng",
+  "food": "Village Park ikan kembung goreng"
+ },
+ {
+  "label": "village_park_kambing_rendang",
+  "food": "Village Park kambing rendang"
+ },
+ {
+  "label": "village_park_kentang_petai",
+  "food": "Village Park kentang petai"
+ },
+ {
+  "label": "village_park_kuih_kacang_hijau",
+  "food": "Village Park kuih kacang hijau"
+ },
+ {
+  "label": "village_park_kuih_kaswi",
+  "food": "Village Park kuih kaswi"
+ },
+ {
+  "label": "village_park_kuih_keria",
+  "food": "Village Park kuih keria"
+ },
+ {
+  "label": "village_park_kuih_ketayap",
+  "food": "Village Park kuih ketayap"
+ },
+ {
+  "label": "village_park_kuih_sagu",
+  "food": "Village Park kuih sagu"
+ },
+ {
+  "label": "village_park_nasi_lemak_biasa",
+  "food": "Village Park nasi lemak biasa"
+ },
+ {
+  "label": "village_park_nasi_lemak_ikan_goreng",
+  "food": "Village Park nasi lemak ikan goreng"
+ },
+ {
+  "label": "village_park_nasi_lemak_rendang_daging",
+  "food": "Village Park nasi lemak rendang daging"
+ },
+ {
+  "label": "village_park_nasi_lemak_rice_only",
+  "food": "Village Park nasi lemak rice only"
+ },
+ {
+  "label": "village_park_nasi_lemak_sambal_sotong",
+  "food": "Village Park nasi lemak sambal sotong"
+ },
+ {
+  "label": "village_park_nasi_lemak_telur_goreng",
+  "food": "Village Park nasi lemak telur goreng"
+ },
+ {
+  "label": "village_park_sambal_kerang",
+  "food": "Village Park sambal kerang"
+ },
+ {
+  "label": "village_park_sambal_petai",
+  "food": "Village Park sambal petai"
+ },
+ {
+  "label": "village_park_sambal_sotong",
+  "food": "Village Park sambal sotong"
+ },
+ {
+  "label": "village_park_sambal_tempeh_kentang",
+  "food": "Village Park sambal tempeh kentang"
+ },
+ {
+  "label": "village_park_sambal_udang_kering_petai",
+  "food": "Village Park sambal udang kering petai"
+ },
+ {
+  "label": "village_park_sotong_putih_petai",
+  "food": "Village Park sotong putih petai"
+ },
+ {
+  "label": "village_park_tofu_belado",
+  "food": "Village Park tofu belado"
+ },
+ {
   "label": "vinegar_pork_trotter",
   "food": "Vinegar pork trotter"
  },
  {
   "label": "vitagen",
   "food": "Vitagen"
- },
- {
-  "label": "waffle_with_ice_cream",
-  "food": "Waffle with ice cream"
  },
  {
   "label": "waffle_with_syrup",
@@ -5124,14 +6516,6 @@
   "food": "Yang chow fried rice"
  },
  {
-  "label": "yat_yat_seng_roast_pork_rice",
-  "food": "Yat Yat Seng roast pork rice"
- },
- {
-  "label": "yong_tau_foo_pj_old_town",
-  "food": "Yong tau foo (PJ Old Town)"
- },
- {
   "label": "yong_tau_foo_soup",
   "food": "Yong tau foo, soup"
  },
@@ -5164,8 +6548,32 @@
   "food": "bhc cheese balls"
  },
  {
+  "label": "llaollao_granillao",
+  "food": "llaollao Granillao"
+ },
+ {
+  "label": "llaollao_petit_llao",
+  "food": "llaollao Petit llao"
+ },
+ {
   "label": "llaollao_sanum",
   "food": "llaollao Sanum"
+ },
+ {
+  "label": "llaollao_sensations",
+  "food": "llaollao Sensations"
+ },
+ {
+  "label": "llaollao_large_tub_with_3_toppings",
+  "food": "llaollao large tub with 3 toppings"
+ },
+ {
+  "label": "llaollao_llaobox_crunchy",
+  "food": "llaollao llaobox Crunchy"
+ },
+ {
+  "label": "llaollao_llaobox_fruity",
+  "food": "llaollao llaobox Fruity"
  },
  {
   "label": "llaollao_medium_tub_with_3_toppings",
@@ -5178,10 +6586,6 @@
  {
   "label": "mynews_maru_bento_chicken",
   "food": "myNEWS Maru bento, chicken"
- },
- {
-  "label": "mynews_maru_onigiri_tuna_mayo",
-  "food": "myNEWS Maru onigiri, tuna mayo"
  },
  {
   "label": "mynews_maru_sandwich_egg_mayo",
