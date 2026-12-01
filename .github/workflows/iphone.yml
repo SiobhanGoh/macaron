@@ -1,0 +1,55 @@
+name: iPhone engine check
+
+# Runs Macaron in WebKit (the engine inside Safari on iPhone) with iPhone screen sizes,
+# both as a Home Screen app and inside Safari. Runs on every app update.
+# The report (iphone_report.txt) and screenshots are published to the iphone-report branch.
+on:
+  push:
+    branches: [main, iphone-check]
+    paths: [index.html, sw.js, "tests/iphone/**", .github/workflows/iphone.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: iphone-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  iphone:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install WebKit
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps webkit
+      - name: Serve a test copy of the app
+        run: |
+          mkdir -p /tmp/site
+          for f in *; do ln -s "$PWD/$f" "/tmp/site/$f"; done
+          rm /tmp/site/index.html
+          python - <<'EOF'
+          s=open('index.html').read();i=s.rindex('\n}\n</script>')
+          open('/tmp/site/index.html','w').write(s[:i]+'\nwindow.__ev=s=>eval(s);'+s[i:])
+          EOF
+          (python -m http.server 8765 --directory /tmp/site >/dev/null 2>&1 &)
+          sleep 2
+      - name: Run the iPhone check
+        run: |
+          mkdir -p report
+          python tests/iphone/check.py http://localhost:8765/index.html report 2>&1 | tee report/log.txt
+          echo "commit ${GITHUB_SHA}" >> report/iphone_report.txt
+      - name: Publish the report
+        if: always()
+        run: |
+          mkdir -p report && cd report && git init -q -b iphone-report
+          git config user.name "Siobhan Goh"
+          git config user.email "216317456+SiobhanGoh@users.noreply.github.com"
+          git add . && git commit -q -m "iPhone engine check"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" iphone-report
