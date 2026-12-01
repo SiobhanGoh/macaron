@@ -103,6 +103,33 @@ with sync_playwright() as p:
             except Exception as e: fail("add food: "+str(e)[:200])
             ev("closeSheets(true)");pg.wait_for_timeout(600)
         ev(SETUP)
+        if theme=="light":
+            # ---- search: index vs checking every food ----
+            try:
+                ev("closeSheets(true);document.querySelector('[data-act=openDish][data-t=local]').click()");pg.wait_for_timeout(3000)
+                ready=ev("hxOk()&&!!HX.tk")
+                a=pg.evaluate(f"qs=>window.__ev('('+{json.dumps(RUN)}+')('+JSON.stringify(qs)+')')",SEARCH_QS)
+                full=pg.evaluate(f"qs=>window.__ev('(()=>{{const keep=HX;HX=null;try{{return ('+{json.dumps(RUN)}+')('+JSON.stringify(qs)+')}}finally{{HX=keep}}}})()')",SEARCH_QS)
+                d=[q for q,x,y in zip(SEARCH_QS,a,full) if x!=y]
+                t=ev("(()=>{let w=0;for(const q of ['n','na','nas','nasi','nasi l','noodle','chicken rice','teh']){document.querySelector('#q').value=q;const t=performance.now();renderDish();w=Math.max(w,performance.now()-t)}return w})()")
+                log(f"  search: index ready {ready}, {len(SEARCH_QS)} searches, {len(d)} different from checking every food, slowest keystroke {t:.0f} ms")
+                if not ready or d: fail(f"search index (different: {d[:5]})")
+                if t>150: fail(f"search slow in WebKit: {t:.0f} ms")
+            except Exception as e: fail("search: "+str(e)[:160])
+            # ---- drawings on canvas (3D hot pot, drink) ----
+            for k,ids in (("hotpot","['btom','fbeef','tofu','enoki']"),("drink","['teh','evap','ice','prl']")):
+                try:
+                    ev(f"closeSheets(true);setTimeout(()=>{{openBuild('{k}');for(const i of {ids})bSet(i,1)}},300)");pg.wait_for_timeout(4500)
+                    px=ev("(()=>{const c=[...document.querySelectorAll('canvas')].filter(c=>c.offsetWidth>100).pop();if(!c)return -1;const x=c.getContext('2d').getImageData(0,0,c.width,c.height).data;let n=0;for(let i=3;i<x.length;i+=16)if(x[i]>20)n++;return n/(x.length/16)})()")
+                    log(f"  {k} drawing: {px*100:.0f}% of the canvas painted")
+                    if px<0.08: fail(f"{k} drawing looks empty ({px})")
+                    if shots: pg.screenshot(path=f"{OUT}/shots/build_{k}_drawn.jpg",type="jpeg",quality=55)
+                except Exception as e: fail(f"{k} drawing: "+str(e)[:160])
+            ev("closeSheets(true)");pg.wait_for_timeout(500)
+            # ---- glass blur: the style must be accepted (painting it needs a GPU, which these test computers lack) ----
+            g=ev("(()=>{const e=document.createElement('div');e.style.cssText='-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)';document.body.appendChild(e);const s=getComputedStyle(e);const r=(s.backdropFilter||s.webkitBackdropFilter||'');e.remove();return r})()")
+            log(f"  glass blur style: {g or 'NOT SUPPORTED'} (accepted; the blur itself is only painted on a real phone, so glass looks see-through in these screenshots)")
+            if "blur" not in (g or ""): fail("glass blur not supported")
         # ---- layout on every page ----
         found=0
         for name,code,scroll in (PAGES if theme=="light" else PAGES[:16]):
@@ -122,34 +149,7 @@ with sync_playwright() as p:
             except Exception as e: fail(f"{name}: {str(e)[:140]}")
             if len(errs)>n0: fail(f"page error on {name}: {errs[n0:][:2]}")
         if found: fail(f"{found} layout findings on {dev} {theme}")
-        else: log(f"  layout: all pages clean")
-        if theme=="dark":
-            b.close();continue
-        # ---- search: index vs checking every food ----
-        try:
-            ev("closeSheets(true);document.querySelector('[data-act=openDish][data-t=local]').click()");pg.wait_for_timeout(3000)
-            ready=ev("hxOk()&&!!HX.tk")
-            a=pg.evaluate(f"qs=>window.__ev('('+{json.dumps(RUN)}+')('+JSON.stringify(qs)+')')",SEARCH_QS)
-            full=pg.evaluate(f"qs=>window.__ev('(()=>{{const keep=HX;HX=null;try{{return ('+{json.dumps(RUN)}+')('+JSON.stringify(qs)+')}}finally{{HX=keep}}}})()')",SEARCH_QS)
-            d=[q for q,x,y in zip(SEARCH_QS,a,full) if x!=y]
-            t=ev("(()=>{let w=0;for(const q of ['n','na','nas','nasi','nasi l','noodle','chicken rice','teh']){document.querySelector('#q').value=q;const t=performance.now();renderDish();w=Math.max(w,performance.now()-t)}return w})()")
-            log(f"  search: index ready {ready}, {len(SEARCH_QS)} searches, {len(d)} different from checking every food, slowest keystroke {t:.0f} ms")
-            if not ready or d: fail(f"search index (different: {d[:5]})")
-            if t>150: fail(f"search slow in WebKit: {t:.0f} ms")
-        except Exception as e: fail("search: "+str(e)[:160])
-        # ---- drawings on canvas (3D hot pot, drink) ----
-        for k,ids in (("hotpot","['btom','fbeef','tofu','enoki']"),("drink","['teh','evap','ice','prl']")):
-            try:
-                ev(f"closeSheets(true);setTimeout(()=>{{openBuild('{k}');for(const i of {ids})bSet(i,1)}},300)");pg.wait_for_timeout(4500)
-                px=ev("(()=>{const c=[...document.querySelectorAll('canvas')].filter(c=>c.offsetWidth>100).pop();if(!c)return -1;const x=c.getContext('2d').getImageData(0,0,c.width,c.height).data;let n=0;for(let i=3;i<x.length;i+=16)if(x[i]>20)n++;return n/(x.length/16)})()")
-                log(f"  {k} drawing: {px*100:.0f}% of the canvas painted")
-                if px<0.08: fail(f"{k} drawing looks empty ({px})")
-                if shots: pg.screenshot(path=f"{OUT}/shots/build_{k}_drawn.jpg",type="jpeg",quality=55)
-            except Exception as e: fail(f"{k} drawing: "+str(e)[:160])
-        # ---- glass blur support ----
-        g=ev("(()=>{const e=document.createElement('div');e.style.cssText='-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)';document.body.appendChild(e);const s=getComputedStyle(e);const r=(s.backdropFilter||s.webkitBackdropFilter||'');e.remove();return r})()")
-        log(f"  glass blur: {g or 'NOT SUPPORTED'}")
-        if "blur" not in (g or ""): fail("glass blur not supported")
+        else: log(f"  layout: all {len(PAGES) if theme=='light' else 16} pages clean")
         if errs: fail(f"page errors: {errs[:3]}")
         b.close()
     log("\n"+("IPHONE ENGINE OK" if not bad else f"IPHONE ENGINE: {bad} problem(s)"))
