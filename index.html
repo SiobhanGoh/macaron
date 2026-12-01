@@ -8634,7 +8634,7 @@ function renderBuild(first){const body=$("#buildBody"),foot=$("#buildFoot");
     else el.innerHTML=`<ul class="bos">${opts.map(o=>{const q=num(B.q[o[0]]),u=bUnit(o),per=o[3][0]*u[1]*u[2];return `<li class="bo${q?" on":""}">${bSw(o)}<div><b>${esc(o[1])}</b><small>${u[0]==="g"&&u[3]?fmt(o[3][0]*u[1]*100)+" kcal per 100 g":fmt(per)+" kcal per "+(u[2]>1?u[2]+" ":"")+u[0].split("|")[0]}</small>${bRec(o)?`<em class="rec">${bRec(o)}</em>`:""}</div>${o[2].length>1?`<button class="bun" data-act="bUnit" data-id="${o[0]}" aria-label="Change unit for ${esc(o[1])}">${bU(o,2)}</button>`:"<span></span>"}<div class="stp"><button data-act="bStep" data-id="${o[0]}" data-d="-1" aria-label="Less ${esc(o[1])}"${q?"":" disabled"}>−</button><output>${f1(q)}</output><button data-act="bStep" data-id="${o[0]}" data-d="1" aria-label="More ${esc(o[1])}">+</button></div></li>`}).join("")}</ul>`});
   const t=bTot(),bud=slotBudget(B.slot),pn=bN();if($("#bShare"))$("#bShare").innerHTML=bShareHTML();$("#bGo").textContent=pn>1?"Add my share":"Put it together and add";$("#bK").textContent=fmt(t[0]);$("#bM").innerHTML=`<span class="chip">Protein ${fmt(t[1])} g</span><span class="chip">Carbs ${fmt(t[2])} g</span><span class="chip">Fat ${fmt(t[3])} g</span>`;
   $("#bBud").textContent=t[0]&&pn>1?`Your share. Whole table ${fmt(t[0]*pn)} kcal ÷ ${pn} people`:t[0]?(t[0]<=bud.kcal*1.1?`Fits your ${SLOTNAME[B.slot].toLowerCase()} (about ${fmt(bud.kcal)} kcal)`:`About ${fmt(t[0]-bud.kcal)} kcal over your usual ${SLOTNAME[B.slot].toLowerCase()}. Fine now and then.`):"Tap + to start adding";
-  if(/^(yog|oats)$/.test(B.kit)||bpicOn()&&/^(hotpot|salad)$/.test(B.kit))bpicStage();else if(bpicOn()&&/^(sub|toast)$/.test(B.kit)){BP=null;BP2=null;bp2Card()}else if(bpicOn()&&/^(rice|kbbq|drink)$/.test(B.kit))bp2Stage();else{BP=null;BP2=null;$("#bArt").innerHTML=bDraw()}$("#bGo").disabled=!t[0]&&!Object.values(B.q).some(Boolean);B.last=""}
+  if(/^(yog|oats|salad)$/.test(B.kit)||bpicOn()&&B.kit==="hotpot")bpicStage();else if(/^(sub|toast)$/.test(B.kit)){BP=null;BP2=null;bp2Card()}else if(/^(rice|kbbq|drink)$/.test(B.kit))bp2Stage();else{BP=null;BP2=null;$("#bArt").innerHTML=bDraw()}$("#bGo").disabled=!t[0]&&!Object.values(B.q).some(Boolean);B.last=""}
 
 /* BPIC_ENGINE: picture-based build-your-own (yogurt, oats, hot pot, salad; sub, toast, plate, BBQ and drink in BPIC2). Flag: ?bpic or prefs.flags.bpic */
 const bpicOn=()=>/[?&]bpic/.test(location.search)||!!(S.prefs.flags&&S.prefs.flags.bpic);
@@ -8659,14 +8659,14 @@ function bpSpot(){let best=null,bd=-1;const pot=BP.kit==="hotpot";
     if(pot){x=BP.c.x+Math.cos(a)*BP.c.r*r;y=BP.c.y+Math.sin(a)*BP.c.r*r}else{x=BP.rim.cx+Math.cos(a)*BP.rim.rx*r;y=BP.rim.cy+BP.rim.ry*(BP.kit==="salad"?.42:.1)+Math.sin(a)*BP.rim.ry*r*.72}
     let dm=1e9;for(const p of BP.pieces){if(p.gone)continue;const dx=p.tx-x,dy=(p.ty-y)*(pot?1:2);dm=Math.min(dm,dx*dx+dy*dy)}if(dm>bd){bd=dm;best=[x,y]}}return best}
 function bpWant(o){const q=num(B.q[o[0]])*bUnit(o)[1]/(o[5]||1);return q}
-function bpSync(){const sel=B.order.map(id=>bOpt(B.kit,id)).filter(o=>o&&B.q[o[0]]),pot=BP.kit==="hotpot",ids=new Set(sel.map(o=>o[0]));
+function bpSync(){const sel=B.order.map(id=>bOpt(B.kit,id)).filter(o=>o&&B.q[o[0]]),pot=BP.kit==="hotpot",ids=new Set(sel.map(o=>o[0]));const tops=pot?[]:sel.filter(o=>{const f=BPF[o[0]];return f&&typeof f[0]!=="string"&&!/^(rom|mix|spi)$/.test(o[0])}),raw=tops.reduce((a,o)=>{const f=BPF[o[0]];return a+f[1]*Math.min(3,Math.max(.4,bpWant(o)))},0);BP.room=raw>34?34/raw:1;BP.sc=pot?1:Math.min(1,Math.sqrt(6/Math.max(6,tops.length)));
   if(pot){BP.broths=sel.filter(o=>BPOT[o[0]]).map(o=>BPOT[o[0]])}
   else{const b=sel.find(o=>BPBASE[o[0]]);const col=b?BPBASE[b[0]]:null;if(col&&BP.base!==col){BP.base=col;BP.baseT=0;BP.baseY=-BP.h*.6}else if(!col)BP.base=null;
     let m=0;for(const o of sel)if(BPMILK[o[0]]!==undefined)m=Math.max(m,BPMILK[o[0]]);BP.milk=m}
   for(const id of Object.keys(BP.have))if(!ids.has(id)){for(const p of BP.pieces)if(p.id===id)p.gone=1;BP.liq=BP.liq.filter(l=>l.id!==id);BP.dust=BP.dust.filter(d=>d.id!==id);delete BP.have[id]}
   for(const o of sel){const id=o[0];if(BPOT[id]||BPBASE[id]||BPMILK[id]!==undefined)continue;let want=0,kind="pic",ims=null,size=.13;
     if(pot){const pid=bpPotId(o[1]);if(!pid)continue;ims=[pid];const nm=o[1];want=Math.max(1,Math.min(6,Math.round(bpWant(o)*(BPOTN.noodle.test(nm)?1:BPOTN.ball.test(nm)?3:BPOTN.slice.test(nm)?3:2))));size=BPOTN.noodle.test(nm)?.3:BPOTN.slice.test(nm)?.2:.16}
-    else{const f=BPF[id];if(!f)continue;if(typeof f[0]==="string"){kind=f[0];want=f[0]==="liq"?Math.min(3,Math.max(1,Math.round(bpWant(o)))):Math.round(f[1]*Math.min(2.5,Math.max(.6,bpWant(o))))}else{ims=f[0];want=Math.max(1,Math.min(f[1]*3,Math.round(f[1]*Math.min(3,Math.max(.4,bpWant(o))))));size=f[2]}}
+    else{const f=BPF[id];if(!f)continue;if(typeof f[0]==="string"){kind=f[0];want=f[0]==="liq"?Math.min(3,Math.max(1,Math.round(bpWant(o)))):Math.round(f[1]*Math.min(2.5,Math.max(.6,bpWant(o))))}else{ims=f[0];want=Math.max(1,Math.min(f[1]*3,Math.round(f[1]*Math.min(3,Math.max(.4,bpWant(o)))*(/^(rom|mix|spi)$/.test(id)?1:BP.room))));size=f[2]}}
     const have=BP.have[id]||0;if(want===have)continue;
     if(want<have){let n=have-want;for(let i=BP.pieces.length-1;i>=0&&n>0;i--){const p=BP.pieces[i];if(p.id===id&&!p.gone){p.gone=1;n--}}if(kind==="liq")BP.liq=BP.liq.filter(l=>l.id!==id).slice(0);BP.have[id]=want;continue}
     if(!pot&&!BP.base){/* toppings wait for the base */}
@@ -8731,19 +8731,27 @@ function bp2Pics(id){const k=BP2.kit;if(k==="kbbq"&&bp2Grp(id)>=2){const c=BP2T.
 function bp2Spot(o,j,n){const k=BP2.kit,W=BP2.w,H=BP2.h,R=BP2.R,g=bp2Grp(o[0]),id=o[0];
   if(k==="sub"||k==="toast"){const L=BP2.layers.indexOf(id),m=Math.max(2,n),sz=bp2Sz(id,.18),span=BP2.bw*(k==="sub"?.62:.55),h=bpRand(id.length*7+j*13);
     return{x:W/2+(m>1?(j/(m-1)-.5)*span:0)+(h()-.5)*W*.03,y:bp2LayerY(L)+W*sz*.28,s:sz,z:10+L}}
-  if(k==="rice"){const P=BP2.plate,gi=(BP2.gi[id]||0),S=[[[-.38,.28],[-.15,.0]],[[.3,.62],[-.05,.72],[.6,.3]],[[.28,-.05],[-.05,-.12],[.62,.0]]][g]||[[0,0]],o2=S[gi%S.length],sz=bp2Sz(id,[.31,.3,.2][g]||.2);
-    return{x:P.cx+P.rx*(o2[0]+(j-(n-1)/2)*.14),y:P.cy+P.ry*(o2[1]+(gi>=S.length?.12:0)),s:sz,z:g===2?1:g===0?2:3}}
-  if(k==="kbbq"){const G=BP2.grill;if(g>=2){const i=BP2.sides.indexOf(id),per=4,row=Math.floor(i/per),col=i%per,inRow=Math.min(per,BP2.sides.length-row*per);
+  if(k==="rice"){const P=BP2.plate,gi=(BP2.gi[id]||0),S=[[[-.4,.28],[-.15,.02],[-.62,.05]],[[.3,.62],[-.05,.72],[.6,.32],[.15,.36],[.5,.66]],[[.28,-.05],[-.05,-.12],[.62,.0],[.42,-.3],[.1,-.36]]][g]||[[0,0]],o2=S[gi%S.length],sz=bp2Sz(id,[.31,.3,.2][g]||.2);
+    return{x:P.cx+P.rx*(o2[0]+(j-(n-1)/2)*.14),y:P.cy+P.ry*o2[1],s:sz,z:g===2?1:g===0?2:3}}
+  if(k==="kbbq"){const G=BP2.grill;if(g>=2){const i=BP2.sides.indexOf(id),per=4,row=Math.floor(i/per),col=i%per,inRow=Math.min(per,Math.min(8,BP2.sides.length)-row*per);if(i>=(BP2.sides.length>8?7:8))return null;
       return{x:W/2+(col-(inRow-1)/2)*W*.245,y:H*(.71+row*.19),s:.21,z:50+i,up:1}}
-    let best=null,bd=-1;for(let i=0;i<16;i++){const a=R()*7,r=Math.sqrt(R())*.74,x=G.cx+Math.cos(a)*G.r*r,y=G.cy+Math.sin(a)*G.r*r*G.f;
+    let best=null,bd=-1;for(let i=0;i<24;i++){const a=R()*7,r=Math.sqrt(R())*.66,x=G.cx+Math.cos(a)*G.r*r,y=G.cy+Math.sin(a)*G.r*r*G.f;
       let dm=1e9;for(const p of BP2.pieces)if(!p.gone&&p.z<50){const dx=p.tx-x,dy=p.ty-y;dm=Math.min(dm,dx*dx+dy*dy)}if(dm>bd){bd=dm;best=[x,y]}}
     return{x:best[0],y:best[1]+W*.04,s:bp2Sz(id,.14),z:5}}
   if(k==="drink"){const Gl=BP2.glass,bot=Gl.y1-Gl.h*.04;if(id==="wc")return{x:W/2,y:Gl.y0+Gl.h*.2,s:.36,z:30};
     if(id==="ice")return{x:W/2+(R()-.5)*Gl.wt*.5,y:Gl.y0+Gl.h*(.3+.08*j),s:.13,z:20+j};
     return{x:W/2+(R()-.5)*Gl.wb*.6,y:bot-(id==="gj"?0:R()*Gl.h*.04),s:id==="gj"?.11:.075,z:5+j}}
   return{x:W/2,y:H/2,s:.2,z:1}}
+/* how crowded the picture is: pieces shrink a little as more kinds of food are added */
+function bp2Crowd(){const k=BP2.kit,pics=Object.keys(BP2.have).filter(id=>BP2.have[id]&&(k!=="kbbq"||bp2Grp(id)<2));const n=pics.length;
+  BP2.sc=k==="rice"?Math.min(1,Math.sqrt(5/Math.max(5,n))):k==="kbbq"?Math.min(1,Math.sqrt(9/Math.max(9,BP2.pieces.filter(p=>!p.gone&&p.z<50).length))):1}
+function bp2More(k,n,x,y){if(n<=0)return;const t="+"+n+" more";k.font="700 "+Math.round(BP2.w*.058)+"px system-ui,sans-serif";const tw=k.measureText(t).width,h=BP2.w*.1;x=Math.max(tw/2+h*.4+3,Math.min(BP2.w-tw/2-h*.4-3,x));
+  k.fillStyle="rgba(255,255,255,.92)";k.beginPath();k.roundRect(x-tw/2-h*.4,y-h/2,tw+h*.8,h,h/2);k.fill();k.strokeStyle="#f2b8c8";k.lineWidth=1.2;k.stroke();k.fillStyle="#9a4a62";k.textAlign="center";k.textBaseline="middle";k.fillText(t,x,y+1)}
 function bp2Want(o){const k=BP2.kit,g=bp2Grp(o[0]),q=bpWant(o);if(k==="drink")return o[0]==="ice"?3:o[0]==="prl"?Math.round(6*Math.min(2,Math.max(.5,q))):o[0]==="gj"?Math.round(4*Math.min(2,Math.max(.5,q))):1;
-  if(k==="sub"||k==="toast"){const sz=bp2Sz(o[0],.18),fit=Math.max(1,Math.min(4,Math.floor(BP2.bw*(k==="sub"?.8:.7)/(BP2.w*sz*.85))));return Math.max(1,Math.min(fit,Math.round(fit*Math.min(1.5,Math.max(.6,q)))))}if(k==="kbbq"&&g>=2)return 1;return Math.max(1,Math.min(k==="kbbq"?6:3,Math.round(q*(k==="kbbq"?2:1))))}
+  if(k==="sub"||k==="toast"){const sz=bp2Sz(o[0],.18),fit=Math.max(1,Math.min(4,Math.floor(BP2.bw*(k==="sub"?.8:.7)/(BP2.w*sz*.85))));return Math.max(1,Math.min(fit,Math.round(fit*Math.min(1.5,Math.max(.6,q)))))}if(k==="kbbq"&&g>=2)return 1;
+  if(k==="rice"){const gi=BP2.gi[o[0]]||0,cap=[3,5,5][g]||3;if(gi>=cap)return 0;const busy=Object.keys(BP2.gi).filter(i=>bp2Grp(i)<3).length;return busy>4?1:Math.max(1,Math.min(2,Math.round(q)))}
+  if(k==="kbbq"){const on=Object.keys(BP2.gi).filter(i=>bp2Grp(i)<2&&bp2Pics(i)).length,each=Math.max(1,Math.floor(14/Math.max(1,on)));if((BP2.gi[o[0]]||0)+(g===1?(Object.keys(BP2.gi).filter(i=>bp2Grp(i)===0).length):0)>=12)return 0;return Math.max(1,Math.min(each,Math.round(q*2)))}
+  return Math.max(1,Math.min(3,Math.round(q)))}
 function bp2Sync(){const sel=B.order.map(id=>bOpt(B.kit,id)).filter(o=>o&&B.q[o[0]]),ids=new Set(sel.map(o=>o[0])),k=BP2.kit;
   for(const id of Object.keys(BP2.have))if(!ids.has(id)){for(const p of BP2.pieces)if(p.id===id)p.gone=1;BP2.liq=BP2.liq.filter(l=>l.id!==id);delete BP2.have[id]}
   BP2.gi={};const gc={};for(const o of sel){const g=bp2Grp(o[0]);BP2.gi[o[0]]=gc[g]=(gc[g]||0);gc[g]++}
@@ -8753,7 +8761,7 @@ function bp2Sync(){const sel=B.order.map(id=>bOpt(B.kit,id)).filter(o=>o&&B.q[o[
   if(k==="kbbq"){if(!BP2.grill)BP2.grill={cx:BP2.w/2,cy:BP2.h*.28,r:BP2.w*.45,f:.52};BP2.sides=sel.filter(o=>bp2Grp(o[0])>=2).map(o=>o[0])}
   if(k==="drink"){if(!BP2.glass){const W=BP2.w,H=BP2.h;BP2.glass={y0:H*.14,y1:H*.95,h:H*.81,wt:W*.5,wb:W*.4}}
     const d=sel.find(o=>BP2DRINK[o[0]]);let c=d?BP2DRINK[d[0]]:null,m=0;for(const o of sel)if(BP2MILK[o[0]]!==undefined)m=Math.max(m,BP2MILK[o[0]]);
-    if(c&&m)c=hexMix(c,"#f8ecdc",m);const sw=sel.some(o=>o[0]==="bss"),hn=sel.some(o=>o[0]==="hon"),ice=sel.some(o=>o[0]==="ice");
+    if(c&&m)c=hexMix(c,"#f8ecdc",m);else if(!c&&m)c=sel.some(o=>o[0]==="cond")?"#f6ead2":"#fbf6ee";const sw=sel.some(o=>o[0]==="bss"),hn=sel.some(o=>o[0]==="hon"),ice=sel.some(o=>o[0]==="ice");
     if(c!==BP2.drink){BP2.dc0=BP2.dc||c;BP2.drink=c;BP2.dcT=0}BP2.lvlGoal=c?(m?.86:.78):0;BP2.syrup=sw;BP2.honey=hn;BP2.iced=ice}
   for(const o of sel){const id=o[0];
     if(k==="sub"&&BP2SAUCE[id]){if(!BP2.have[id]){BP2.have[id]=1;BP2.liq.push({id,c:BP2SAUCE[id][0],hi:BP2SAUCE[id][1],t:0,seed:id.length*17+BP2.liq.length*31})}continue}
@@ -8761,25 +8769,25 @@ function bp2Sync(){const sel=B.order.map(id=>bOpt(B.kit,id)).filter(o=>o&&B.q[o[
     if(k==="rice"&&BP2GRAVY[id]){if(!BP2.have[id]){BP2.have[id]=1;BP2.liq.push({id,gravy:BP2GRAVY[id],t:0,n:BP2.liq.length})}continue}
     if(k==="rice"&&id==="sp"){if(!BP2.have[id]){BP2.have[id]=1;BP2.liq.push({id,soup:1,t:0})}continue}
     if(k==="kbbq"&&BP2DIP[id]){if(!BP2.have[id]){BP2.have[id]=1;BP2.liq.push({id,dip:BP2DIP[id],t:0})}continue}
-    const ims=bp2Pics(id);if(!ims)continue;const want=bp2Want(o),have=BP2.have[id]||0;if(want===have)continue;
+    const ims=bp2Pics(id);if(!ims)continue;const want=bp2Want(o),have=BP2.have[id]||0;if(want===have)continue;if(!want&&!have){continue}
     if(want<have){let n=have-want;for(let i=BP2.pieces.length-1;i>=0&&n>0;i--){const p=BP2.pieces[i];if(p.id===id&&!p.gone){p.gone=1;n--}}BP2.have[id]=want;continue}
     if((k==="sub"||k==="toast")&&bp2Grp(id)===0)continue;
     if((k==="sub"||k==="toast")&&have)for(const p of BP2.pieces)if(p.id===id&&!p.gone)p.n=want;
     for(let j=have;j<want;j++)setTimeout(()=>bp2Drop(o,ims[j%ims.length],j,want),(j-have)*110);BP2.have[id]=want}
   /* restack sandwich layers and the BBQ side row whenever something is added or taken away */
-  if(k==="sub"||k==="toast"||k==="kbbq")for(const p of BP2.pieces){if(k==="kbbq"&&p.z<50)continue;if(p.gone)continue;const o=bOpt(k,p.id);if(!o)continue;const sp=bp2Spot(o,p.j,p.n);p.tx=sp.x;p.ty=sp.y;p.z=sp.z;if(p.done){p.x=p.tx;p.y=p.ty}}}
+  if(k==="sub"||k==="toast"||k==="kbbq")for(const p of BP2.pieces){if(k==="kbbq"&&p.z<50)continue;if(p.gone)continue;const o=bOpt(k,p.id);if(!o)continue;const sp=bp2Spot(o,p.j,p.n);if(!sp){p.gone=1;if(BP2.have[p.id])BP2.have[p.id]=0;continue}p.tx=sp.x;p.ty=sp.y;p.z=sp.z;if(p.done){p.x=p.tx;p.y=p.ty}}}
 function bp2Drop(o,pid,j,n){if(!BP2)return;const sp=bp2Spot(o,j,n);if(!sp)return;const R=BP2.R,im=bpI(pid);
   const p={id:o[0],j,n,im,tx:sp.x,ty:sp.y,z:sp.z,w:BP2.w*sp.s/(BP2LONG[pid]||1)*(sp.up?1:.96+R()*.08),t:0,gone:0,a:1,r1:sp.up?0:(BP2.kit==="kbbq"?(R()-.5)*.5:(R()-.5)*.16),land:-1,v:0};
   const hh=BP2.h*.45+R()*BP2.h*.2;p.x0=sp.up?sp.x:sp.x+(R()-.5)*BP2.w*.1;p.x=p.x0;p.y=sp.y-hh;p.r0=sp.up?0:(R()-.5)*2;p.rot=p.r0;p.done=BP2.rm;if(BP2.rm){p.x=p.tx;p.y=p.ty;p.rot=p.r1}
   if(BP2.kit==="drink"&&(o[0]==="prl"||o[0]==="gj")){p.sink=1}
   BP2.pieces.push(p);BP2.pieces.sort((a,b)=>a.z-b.z||a.ty-b.ty)}
-function bp2Frame(now){if(!BP2||!BP2.cv.isConnected){if(BP2)BP2.run=false;return}const dt=Math.min(.033,(now-BP2.last)/1000);BP2.last=now;BP2.t+=dt;const k=BP2.k;k.clearRect(0,0,BP2.w,BP2.h);
+function bp2Frame(now){if(!BP2||!BP2.cv.isConnected){if(BP2)BP2.run=false;return}const dt=Math.min(.033,(now-BP2.last)/1000);BP2.last=now;BP2.t+=dt;bp2Crowd();BP2.scv=(BP2.scv||1)+((BP2.sc||1)-(BP2.scv||1))*Math.min(1,dt*(BP2.rm?60:3));const k=BP2.k;k.clearRect(0,0,BP2.w,BP2.h);
   ({sub:bp2Sand,toast:bp2Sand,rice:bp2Plate,kbbq:bp2Grill,drink:bp2Glass})[BP2.kit](k,dt);BP2.pieces=BP2.pieces.filter(p=>!(p.gone&&p.a<=0));requestAnimationFrame(bp2Frame)}
 function bp2Piece(k,p,dt,o){if(!p.im.naturalWidth)return;p.t+=dt;if(p.gone)p.a-=dt*2.5;o=o||{};
   if(!p.done){const g=o.slow?BP2.h*2.2:BP2.h*7;p.v+=g*dt;p.y+=p.v*dt;const q=Math.min(1,p.t/.42);p.x=p.x0+(p.tx-p.x0)*bpEase(q);p.rot=p.r0+(p.r1-p.r0)*bpEase(q);
     if(p.y>=p.ty&&p.v>0){const s=p.v;p.y=p.ty;p.sq=.16*Math.min(1,s/(BP2.h*3));p.land=p.t;p.v=-s*.22;if(o.puff)for(let i=0;i<3;i++)BP2.puffs.push({x:p.tx+(BP2.R()-.5)*p.w*.6,y:p.ty-p.w*.2,t:-i*.12});if(-p.v<BP2.h*.2){p.v=0;p.done=true;p.rot=p.r1;p.x=p.tx}}}
   let sx=1,sy=1;if(p.land>=0){const d=p.t-p.land;if(d<.12){const s_=p.sq*Math.sin(Math.PI*d/.12);sx=1+s_;sy=1-s_}}
-  const w=p.w,h=w*p.im.naturalHeight/p.im.naturalWidth,bob=o.bob&&p.done?Math.sin(BP2.t*1.4+p.tx*.07)*2:0;
+  const sc=(p.z<50?BP2.scv||1:1),w=p.w*sc,h=w*p.im.naturalHeight/p.im.naturalWidth,bob=o.bob&&p.done?Math.sin(BP2.t*1.4+p.tx*.07)*2:0;
   k.save();k.globalAlpha=Math.max(0,p.a)*(o.alpha||1);k.translate(p.x,p.y+bob);k.rotate(p.rot);k.scale(sx,sy);
   if(!o.noShadow){k.fillStyle="rgba(120,80,60,.12)";k.beginPath();k.ellipse(0,-h*.06,w*.42,h*.1,0,0,7);k.fill()}k.drawImage(p.im,-w/2,-h,w,h);k.restore()}
 /* sauces drizzled in a zigzag across the top of the sandwich */
@@ -8814,10 +8822,11 @@ function bp2Plate(k,dt){const P=BP2.plate;k.fillStyle="rgba(106,52,66,.12)";k.be
   for(const L of BP2.liq){L.t+=dt;const q=BP2.rm?1:Math.min(1,L.t/.7),e=bpEase(q);
     if(L.soup){const x=BP2.w*.84,y=BP2.h*.13,r=BP2.w*.11;k.fillStyle="rgba(106,52,66,.1)";k.beginPath();k.ellipse(x,y+r*.35,r*1.05,r*.5,0,0,7);k.fill();k.fillStyle="#fffaf3";k.beginPath();k.ellipse(x,y,r,r*.55,0,0,7);k.fill();k.strokeStyle="#e6d3c3";k.lineWidth=1.5;k.stroke();
       k.fillStyle="#f0dca8";k.globalAlpha=e;k.beginPath();k.ellipse(x,y+r*.04,r*.8,r*.4,0,0,7);k.fill();k.globalAlpha=1;for(let i=0;i<3;i++){const ph=(BP2.t*.6+i*.33)%1;k.strokeStyle=`rgba(255,255,255,${.5*(1-ph)})`;k.lineWidth=1.6;k.beginPath();k.moveTo(x-r*.3+i*r*.3,y-r*.3-ph*r);k.quadraticCurveTo(x-r*.2+i*r*.3,y-r*.5-ph*r,x-r*.3+i*r*.3,y-r*.7-ph*r);k.stroke()}continue}
-    if(!L.gravy)continue;const x=P.cx+P.rx*(-.3+.32*L.n),y=P.cy+P.ry*.62,r=P.rx*.17*e;k.fillStyle=L.gravy[0];k.globalAlpha=.92;k.beginPath();
+    if(!L.gravy)continue;const gn=L.n%3,x=P.cx+P.rx*(-.32+.3*gn),y=P.cy+P.ry*(.6-(L.n>=3?.22:0)),r=P.rx*(L.n>=3?.12:.16)*e;k.fillStyle=L.gravy[0];k.globalAlpha=.92;k.beginPath();
     for(let i=0;i<=24;i++){const a=i/24*Math.PI*2,rr=r*(1+.12*Math.sin(a*3+L.n)+.06*Math.sin(a*5));const px=x+Math.cos(a)*rr,py=y+Math.sin(a)*rr*.55;i?k.lineTo(px,py):k.moveTo(px,py)}k.closePath();k.fill();
     k.fillStyle=L.gravy[1];k.globalAlpha=.55*e;k.beginPath();k.ellipse(x-r*.3,y-r*.15,r*.3,r*.08,-.2,0,7);k.fill();k.globalAlpha=1}
-  for(const p of BP2.pieces)bp2Piece(k,p,dt)}
+  for(const p of BP2.pieces)bp2Piece(k,p,dt);
+  {const hid=Object.keys(BP2.gi).filter(i=>bp2Grp(i)<3&&bp2Pics(i)&&(BP2.gi[i]||0)>=([3,5,5][bp2Grp(i)]||3)).length;bp2More(k,hid,BP2.w*.82,BP2.h*.94)}}
 function bp2Grill(k,dt){const G=BP2.grill,W=BP2.w,H=BP2.h,f=G.f,d=G.r*.16;k.fillStyle="rgba(60,30,30,.16)";k.beginPath();k.ellipse(G.cx,G.cy+d+G.r*f*.25,G.r*1.12,G.r*f*1.05,0,0,7);k.fill();
   const sd=k.createLinearGradient(G.cx-G.r,0,G.cx+G.r,0);sd.addColorStop(0,"#1e1719");sd.addColorStop(.5,"#3e3437");sd.addColorStop(1,"#1e1719");k.fillStyle=sd;k.beginPath();k.ellipse(G.cx,G.cy+d,G.r*1.08,G.r*f*1.08,0,0,Math.PI);k.lineTo(G.cx-G.r*1.08,G.cy);k.ellipse(G.cx,G.cy,G.r*1.08,G.r*f*1.08,0,Math.PI,0,true);k.closePath();k.fill();
   const g=k.createRadialGradient(G.cx-G.r*.3,G.cy-G.r*f*.3,G.r*.1,G.cx,G.cy,G.r*1.1);g.addColorStop(0,"#5d5054");g.addColorStop(1,"#272022");k.fillStyle=g;k.beginPath();k.ellipse(G.cx,G.cy,G.r*1.08,G.r*f*1.08,0,0,7);k.fill();
@@ -8829,7 +8838,8 @@ function bp2Grill(k,dt){const G=BP2.grill,W=BP2.w,H=BP2.h,f=G.f,d=G.r*.16;k.fill
   /* a little smoke keeps rising while meat is on */
   if(!BP2.rm&&BP2.pieces.some(p=>p.z<50&&p.done&&!p.gone)&&BP2.R()<dt*3){const q=BP2.pieces.filter(p=>p.z<50&&p.done&&!p.gone);const p=q[Math.floor(BP2.R()*q.length)];BP2.puffs.push({x:p.tx,y:p.ty-p.w*.2,t:0})}
   for(const p of BP2.pieces)if(p.z>=50)bp2Piece(k,p,dt);
-  for(const L of BP2.liq)if(L.dip){L.t+=dt;const i=BP2.sides.indexOf(L.id),per=4,row=Math.floor(i/per),col=i%per,inRow=Math.min(per,BP2.sides.length-row*per),e=BP2.rm?1:bpEase(Math.min(1,L.t/.5)),x=W/2+(col-(inRow-1)/2)*W*.245,y=H*(.71+row*.19)-W*.05,r=W*.085;
+  if(BP2.sides.length>8)bp2More(k,BP2.sides.length-7,W/2+1.5*W*.245,H*.9);
+  for(const L of BP2.liq)if(L.dip){L.t+=dt;const i=BP2.sides.indexOf(L.id);if(i>=(BP2.sides.length>8?7:8))continue;const per=4,row=Math.floor(i/per),col=i%per,inRow=Math.min(per,Math.min(8,BP2.sides.length)-row*per),e=BP2.rm?1:bpEase(Math.min(1,L.t/.5)),x=W/2+(col-(inRow-1)/2)*W*.245,y=H*(.71+row*.19)-W*.05,r=W*.085;
     k.fillStyle="rgba(106,52,66,.12)";k.beginPath();k.ellipse(x,y+r*.4,r*1.05,r*.45,0,0,7);k.fill();k.fillStyle="#fffaf3";k.beginPath();k.ellipse(x,y,r,r*.55,0,0,7);k.fill();k.strokeStyle="#e6d3c3";k.lineWidth=1.2;k.stroke();k.fillStyle=L.dip;k.globalAlpha=e;k.beginPath();k.ellipse(x,y+r*.04,r*.74,r*.38,0,0,7);k.fill();k.globalAlpha=1}}
 function bp2GlassPath(k,G,inset){const W=BP2.w,x0t=W/2-G.wt/2+inset,x1t=W/2+G.wt/2-inset,x0b=W/2-G.wb/2+inset,x1b=W/2+G.wb/2-inset;k.beginPath();k.moveTo(x0t,G.y0);k.lineTo(x1t,G.y0);k.lineTo(x1b,G.y1-8);k.quadraticCurveTo(x1b,G.y1,x1b-8,G.y1);k.lineTo(x0b+8,G.y1);k.quadraticCurveTo(x0b,G.y1,x0b,G.y1-8);k.closePath()}
 function bp2Glass(k,dt){const G=BP2.glass,W=BP2.w,H=BP2.h;k.fillStyle="rgba(106,52,66,.1)";k.beginPath();k.ellipse(W/2,G.y1+2,G.wb*.62,H*.02,0,0,7);k.fill();
@@ -8884,7 +8894,7 @@ function bpBowl(k,dt){const im=bpI(7600),bw=BP.bow,M=BP.rim;if(!im.naturalWidth)
     if(!p.done){p.v+=BP.h*7*dt;p.y+=p.v*dt;const q=Math.min(1,p.t/.42);p.x=p.x0+(p.tx-p.x0)*bpEase(q);p.rot=p.r0+(p.r1-p.r0)*bpEase(q);
       if(p.y>=p.ty&&p.v>0){const sp=p.v;p.y=p.ty;p.sq=.16*Math.min(1,sp/(BP.h*3));p.land=p.t;p.v=-sp*.22;if(-p.v<BP.h*.2){p.v=0;p.done=true;p.rot=p.r1;p.x=p.tx}}}
     let sx=1,sy=1;if(p.land>=0){const d=p.t-p.land;if(d<.12){const s_=p.sq*Math.sin(Math.PI*d/.12);sx=1+s_;sy=1-s_}}
-    const w=p.w,h=w*p.im.naturalHeight/p.im.naturalWidth;k.save();k.globalAlpha=Math.max(0,p.a);k.translate(p.x,p.y);k.rotate(p.rot);k.scale(sx,sy);k.fillStyle="rgba(120,80,60,.1)";k.beginPath();k.ellipse(0,-h*.08,w*.42,h*.12,0,0,7);k.fill();k.drawImage(p.im,-w/2,-h,w,h);k.restore()}
+    BP.scv=(BP.scv||1)+((BP.sc||1)-(BP.scv||1))*Math.min(1,dt*.5);const w=p.w*(p.L===0?1:BP.scv),h=w*p.im.naturalHeight/p.im.naturalWidth;k.save();k.globalAlpha=Math.max(0,p.a);k.translate(p.x,p.y);k.rotate(p.rot);k.scale(sx,sy);k.fillStyle="rgba(120,80,60,.1)";k.beginPath();k.ellipse(0,-h*.08,w*.42,h*.12,0,0,7);k.fill();k.drawImage(p.im,-w/2,-h,w,h);k.restore()}
   for(const d of BP.dust){d.t+=dt;if(d.t<d.delay)continue;if(!d.done){d.v+=BP.h*5*dt;d.y+=d.v*dt;d.x+=(d.tx-d.x)*Math.min(1,dt*4);if(d.y>=d.ty){d.y=d.ty;d.done=true}}
     if(d.kind==="dust"){k.fillStyle=`rgba(107,70,48,${d.done?.55:.4})`;k.beginPath();k.arc(d.x,d.y,d.done?1.6:1.1,0,7);k.fill()}
     else if(d.kind==="seed"){k.save();k.translate(d.x,d.y);k.rotate(d.rot);k.fillStyle="#3d3a3c";k.beginPath();k.ellipse(0,0,2.1,1.4,0,0,7);k.fill();k.restore()}
