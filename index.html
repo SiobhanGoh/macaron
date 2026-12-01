@@ -1449,7 +1449,6 @@ button.meMac{background:none;border:0;padding:0;box-shadow:none;border-radius:40
     <div class="card stepsCard" id="stepsCard"></div>
     <div id="suppToday"></div>
     <div id="planToday"></div>
-    <div id="exToday"></div>
     <div class="bigPic"><div id="weekCard"></div><div id="journey"></div></div>
     <h2 id="mealsH" hidden>Meals</h2>
     <div id="meals" hidden></div>
@@ -5605,7 +5604,6 @@ function renderToday(){renderSupp();try{renderQuests()}catch(x){}
     el.querySelector("small").textContent=kind==="lim"?"limit "+fmt(g)+" "+u:"goal "+fmt(g)+" "+u;el.querySelector("b").textContent=(kk==="fv"||kk==="fib"?f1(v):fmt(v))+" / "+fmt(g)+(kk==="fv"?"":" "+u)+(kind==="lim"?" limit":"");bar.style.width=Math.min(100,v/g*100)+"%";bar.className=over?"over":kind==="lim"?"lim":"";el.style.setProperty("--p",Math.min(100,v/g*100).toFixed(1));el.dataset.s=over?"over":kind==="lim"?"lim":"";el.querySelector("b").textContent=kk==="sod"?(v/1000).toFixed(1)+" / "+(g/1000).toFixed(g%1000?1:0)+" g":(kk==="fv"||kk==="fib"?f1(v):fmt(v))+" / "+fmt(g)+(kk==="fv"?"":" "+u);el.setAttribute("aria-label",n+": "+el.querySelector("b").textContent+(over?", over the limit":kind==="lim"?" limit":""))}
   renderSteps(T,d,isT);
   fixPlan();const pd=S.plan?.days?.find(x=>x.date===k),done=!!S.plan?.done?.[k];
-  $("#exToday").innerHTML=pd?.exercise?`<div class="card excard"><div><p>${isT?"Today's":"That day's"} exercise</p><h3>${esc(pd.exercise.title)}</h3><p>${fmt(pd.exercise.minutes)} min, ${esc(pd.exercise.intensity)}</p></div><button data-act="exDone" data-k="${k}" aria-pressed="${done}">${done?"Done":"Mark done"}</button></div>`:"";
   const pDone=new Set([...d.entries.map(e=>e.slot),...(d.skips||[])]),pLeft=(pd?.meals||[]).map((m,i)=>[m,i]).filter(([m])=>!pDone.has(m.slot)),pGone=SLOTS.filter(([key])=>pDone.has(key)&&(pd?.meals||[]).some(m=>m.slot===key)).map(x=>x[1]);
   $("#planToday").innerHTML=!T?"":pd?.meals?.length?`<div class="card" style="margin-top:16px"><div class="waterHead"><h3>${isT?"Today's":"That day's"} meal plan</h3><a href="#plan">See the whole week</a></div>${pGone.length?`<p class="pgone">${ic(I.check||I.star)}<span>${pLeft.length?`Already logged: ${esc(pGone.join(", ").toLowerCase().replace(/^./,c=>c.toUpperCase()))}`:"Every planned meal is logged. Nice."}</span></p>`:""}${pLeft.length?`<ul class="entries" style="gap:0;margin-top:10px">${pLeft.map(([m,i])=>`<li class="prow">${fe(m,1)}<span class="en"><em class="pslot">${esc(SLOTNAME[m.slot]||"")} at ${esc(m.time)}</em><b>${esc(dn(m.name))}</b><small>${esc(m.place||"")}${m.place?", ":""}${fmt(m.kcal)} kcal${priceOf(m)?", "+priceOf(m):""}</small></span><button data-act="logPlan" data-k="${k}" data-i="${i}">Log</button></li>`).join("")}</ul>`:""}</div>`:"";
   renderWins(T,t,d);renderJourney(T);$("#tipNow").innerHTML=tipHtml(T,t,d,isT);upNextCell(T,t,d,isT);tipPopSync();$$("#dayStrip button").forEach(b=>b.classList.toggle("has",day(b.dataset.k).entries.length>0));
