@@ -1400,7 +1400,12 @@ button.meMac{background:none;border:0;padding:0;box-shadow:none;border-radius:40
 .qRow.fun .qMid b::after{content:" · fun quest";color:var(--pkd,#c4617d);font-weight:600;font-size:12px}
 .qSecret{margin-top:6px;border-top:1px solid var(--line);padding-top:10px}.qSecret summary{display:flex;align-items:center;gap:12px;cursor:pointer;list-style:none;min-height:48px}.qSecret summary::-webkit-details-marker{display:none}.qSecret summary>span:last-child{display:grid;gap:2px}.qSecret summary b{font-size:14.5px}.qSecret summary small{color:var(--mute);font-size:12px}
 .qLock{flex:none;width:46px;height:46px}.qSecret ul{list-style:none;margin:10px 0 2px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}.qSecret li{display:grid;gap:2px;padding:10px 12px;border-radius:16px;background:color-mix(in srgb,var(--pk) 12%,transparent)}.qSecret li b{font-size:13.5px}.qSecret li small{font-size:11.5px;color:var(--mute);line-height:1.3}.qSecret li.qHid{opacity:.6}#mrBody.mrFix{overflow:hidden;display:flex;flex-direction:column}#mrBody.mrFix .mrIn{flex:1 1 auto;min-height:0;height:100%;justify-content:flex-start;padding-bottom:0}
-#mrBody.mrFix .mrIn>h2{margin-top:10px}#mrBody.mrFix #mrListWrap{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;margin:0 -22px;padding:2px 22px 18px}#mrBody.mrFix #mrListWrap .mrCard{margin-bottom:0}#mrBody.mrFix #mrListWrap{-webkit-mask-image:linear-gradient(transparent 0,#000 14px,#000 calc(100% - 14px),transparent);mask-image:linear-gradient(transparent 0,#000 14px,#000 calc(100% - 14px),transparent)}</style>
+#mrBody.mrFix .mrIn>h2{margin-top:10px}#mrBody.mrFix #mrListWrap{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;margin:0 -22px;padding:2px 22px 18px}#mrBody.mrFix #mrListWrap .mrCard{margin-bottom:0}#mrBody.mrFix #mrListWrap{-webkit-mask-image:linear-gradient(transparent 0,#000 14px,#000 calc(100% - 14px),transparent);mask-image:linear-gradient(transparent 0,#000 14px,#000 calc(100% - 14px),transparent)}.upNext{padding:0 2px 0 10px;min-width:92px}.stepTile{display:grid;justify-items:center;gap:0;width:100%;background:none;border:0;padding:2px 4px;color:var(--ink);cursor:pointer;min-height:0}
+.stFig{width:76px;height:58px;display:block}.stFig svg{width:100%;height:100%}.stepTile b{font-size:15px;line-height:1.2}.stepTile small{font-size:11.5px;color:var(--mute)}
+.stPanel{max-height:86%;overflow-y:auto}.stPanel header{display:flex;align-items:center;justify-content:space-between;gap:12px}.stPanel header h2{margin:0;font:700 24px var(--disp)}#stepsSheet .stepsCard{margin-top:12px}
+#v-today .glH{margin-top:22px}
+.upNext .stepTile{background:none;border-radius:18px;margin:0;padding:2px 4px;color:var(--ink);font-size:inherit;min-height:0}.upNext .stepTile:active{transform:scale(.96)}
+#stepsSheet .stepsCard .waterHead h3{display:none}#stepsSheet .stepsCard .waterHead{justify-content:flex-start}#stepsSheet .strow{display:grid;grid-template-columns:1fr;gap:12px}#stepsSheet #stepsIn{width:100%;min-height:50px;font-size:17px}#stepsSheet .strow .primary{min-height:50px}</style>
 <script>try{const p=JSON.parse(localStorage.getItem("tingkat:prefs"))||{},t=p.theme||"light",d=t==="dark"||(t==="auto"&&matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.dataset.mood=p.mood||"pink";document.documentElement.dataset.theme=d?"dark":"light"}catch(e){}</script>
 </head>
 <body>
@@ -1438,13 +1443,12 @@ button.meMac{background:none;border:0;padding:0;box-shadow:none;border-radius:40
       <div class="waterHead"><h3 id="waterH">Water</h3><b id="waterTxt">0 of 8 glasses</b></div>
       <div class="glasses" id="glasses"></div>
     </div>
-    <div class="card stepsCard" id="stepsCard"></div>
-    <div id="suppToday"></div>
-    <div id="planToday"></div>
-    <div id="exToday"></div>
     <h2 class="glH">Goals and limits</h2>
     <div class="chipWrap"><div id="nbars" class="nchips"></div><button class="chipNext" data-act="chipNext" aria-label="More goals and limits">&rsaquo;</button></div>
     <div id="questsToday"></div>
+    <div id="suppToday"></div>
+    <div id="planToday"></div>
+    <div id="exToday"></div>
     <div class="bigPic"><div id="weekCard"></div><div id="journey"></div></div>
     <h2 id="mealsH" hidden>Meals</h2>
     <div id="meals" hidden></div>
@@ -1658,6 +1662,14 @@ button.meMac{background:none;border:0;padding:0;box-shadow:none;border-radius:40
     <header><button class="backLnk" data-act="cdClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Close</button></header>
     <div id="coolBody"></div>
     <div id="coolFoot"></div>
+  </div>
+</div>
+<div class="sheet float" id="stepsSheet" hidden>
+  <div class="scrim" data-act="closeSheet"></div>
+  <div class="panel stPanel" role="dialog" aria-modal="true" aria-label="Steps">
+    <span class="grab"></span>
+    <header><h2>Steps</h2><button class="ghost" data-act="closeSheet" aria-label="Close">✕</button></header>
+    <div class="card stepsCard" id="stepsCard"></div>
   </div>
 </div>
 <div class="sheet float" id="careSheet" hidden>
@@ -5609,7 +5621,8 @@ function renderToday(){renderSupp();try{renderQuests()}catch(x){}
   return `<div class="slot has"><details class="slotx" data-s="${key}"${op?" open":""}><summary><h3><b>${name}</b><span class="sic" aria-hidden="true">${ic}</span><span class="stot">${tot}</span></h3></summary><ul class="entries">${es.map(e=>entryHtml(e)).join("")}</ul></details></div>`}
   return `<div class="slot"><h3>${name}<span>${tot}</span></h3>${es.length?"":(d.skips||[]).includes(key)?`<p class="empty">Skipped.<button data-act="skipMeal" data-k="${S.view}" data-s="${key}">Undo</button></p>`:isT&&T?`<p class="empty">Nothing logged yet.<button data-act="suggest" data-s="${key}">Suggest ideas</button><button data-act="skipMeal" data-k="${S.view}" data-s="${key}">Skip</button></p>`:'<p class="empty">Nothing logged yet.</p>'}</div>`}).join("")}
 const nextSlot=d=>{const O=["breakfast","lunch","snack","dinner"],e=O.filter(sl=>!d.entries.some(x=>x.slot===sl)&&!(d.skips||[]).includes(sl)),h=new Date().getHours(),now=slotNow();if(e.includes(now))return now;const from=h<5?4:h<11?0:h<16?2:h<21?3:4;return O.slice(from).find(x=>e.includes(x))||(e.includes("snack")&&h>=5?"snack":undefined)};
-function upNextCell(T,t,d,isT){const el=$("#upNext");if(!el)return;const nx=nextSlot(d);
+function upNextCell(T,t,d,isT){const el=$("#upNext");if(!el)return;const st=num(d.steps);
+  el.innerHTML=`<button class="stepTile" data-act="stepsOpen" aria-label="${st?fmt(st)+" steps. Tap to change":"Add your steps"}"><span class="stFig" aria-hidden="true">${fig("walk")}</span><b>${st?fmt(st):"Add"}</b><small>steps</small></button>`;return;const nx=nextSlot(d);
   if(!T||!isT){const n=SLOTS.filter(([k])=>d.entries.some(e=>e.slot===k)).length;el.innerHTML=`<small>Meals</small><b>${n} of 4</b><small>logged</small>`;return}
   if(!nx){el.innerHTML=`<small>Meals</small><b>All logged</b><small>nice work</small>`;return}
   const sh=SLOTS.find(x=>x[0]===nx)[2],room=Math.max(0,Math.round(Math.min(T.kcal*sh,T.kcal-t.kcal)/10)*10);
@@ -9250,6 +9263,7 @@ document.addEventListener("click",ev=>{const b=ev.target.closest("[data-act]");i
   else if(a==="cdPause"){if(CD){CD.run=!CD.run;renderCool()}}
   else if(a==="cdSkip"){if(CD){if(CD.i<CD.ids.length-1){CD.i++;CD.left=cdLen(CD.ids[CD.i])}else{CD.done=true;CD.run=false}renderCool()}}
   else if(a==="cdClose"){if(CD&&CD.tm)clearInterval(CD.tm);CD=null;closeSheets()}
+  else if(a==="stepsOpen"){openSheet("#stepsSheet");setTimeout(()=>{const i=$("#stepsIn");if(i&&!i.value)i.focus({preventScroll:true})},350)}
   else if(a==="mrOpen"){MRFROMSCAN=false;openMixed({from:"build"})}
   else if(a==="mrBack"){if(MR&&MR.step==="plate"){MR.step="tray";renderMixed();$("#mrBody").scrollTop=0}else if(MR&&MR.from==="build"){MR=null;openBuild()}else{MR=null;closeSheets()}}
   else if(a==="mrTab"){const tl=$("#mrBody .mrTabs")?.scrollLeft||0;MR.tab=b.dataset.k;MR.q="";renderMixed();const t=$("#mrBody .mrTabs");if(t)t.scrollLeft=tl;const w=$("#mrListWrap");if(w)w.scrollTop=0}
