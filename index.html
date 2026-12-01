@@ -1443,7 +1443,7 @@ button.meMac{background:none;border:0;padding:0;box-shadow:none;border-radius:40
 .bo small{display:block;margin-top:2px;line-height:1.35}
 .bo .rec{margin:6px 0 0}
 /* pop-up cards: the button bar is solid, with a soft fade above it */
-.cBtns{background:var(--card);box-shadow:0 -16px 16px -6px var(--card)}
+.cBtns{position:static;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;margin:16px 0 2px;padding:0;border-radius:0}
 /* search: a dish already in the tray gets a rounded highlight with room inside it */
 .drow.in{border-radius:18px;margin:0 -8px;padding:0 8px;border-top-color:transparent}
 .drow.in+.drow{border-top-color:transparent}
@@ -1462,6 +1462,45 @@ body:has(.sheet.open,#sportPop.open,#entPop.open,#custPop.open) :is(#tipPop,#tip
 /* the sleepy z's keep their own lilac, with no label halo */
 .mf text.mfZ{fill:#b9a0d8;stroke:none;paint-order:normal;font:700 15px system-ui,sans-serif}
 .mf text.mfZ+text.mfZ{font-size:11px}
+
+/* Progress matched to Today: the same glass cards, titles inside cards, 3D icons and the pink palette */
+#v-progress .pCard{margin-top:12px;padding:16px 16px 14px}
+#v-progress .pcHead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}
+#v-progress .pcHead h3{font:700 19px/1.2 var(--disp);color:var(--ink);margin:0}
+#v-progress .pcIc{width:42px;height:42px;object-fit:contain;flex:none;margin:-6px -4px -6px 0}
+#v-progress .pcKey{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:2px 6px;font-size:11.5px;font-weight:600;color:var(--mute)}
+#v-progress .pcKey i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-left:4px}
+#v-progress .pcKey .k1{background:#ee93ae}#v-progress .pcKey .k2{background:#e8b24e}
+#v-progress .bars{gap:11px}
+#v-progress .bar{grid-template-columns:3.4em minmax(0,1fr) 3.9em;gap:10px;font-size:13.5px}
+#v-progress .bar>span:first-child{font-weight:600;color:var(--ink)}
+#v-progress .bt{height:14px;border-radius:99px;background:rgb(var(--wr)/.8);box-shadow:inset 0 0 0 1px var(--line)}
+#v-progress .bt i{border-radius:99px;background:linear-gradient(90deg,#f7c6d4,#ee93ae)}
+#v-progress .bt i.over{background:linear-gradient(90deg,#f6dca4,#e8b24e)}
+#v-progress .bt u{width:0;background:none;border-left:2px dashed color-mix(in srgb,var(--ink) 55%,transparent);top:-5px;bottom:-5px}
+#v-progress .bar b{font:700 15px var(--disp)}
+#v-progress .pCard .note{font-size:12px;margin:12px 0 0}
+#v-progress .avgs{gap:10px}
+#v-progress .avg{background:rgb(var(--wr)/.62);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:14px 12px 12px}
+#v-progress .pStats{gap:10px}
+#v-progress .pst{background:rgb(var(--wr)/.62)!important;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:20px;padding:12px 8px 12px}
+#v-progress .pst .psIc{display:block;width:40px;height:40px;object-fit:contain;margin:0 auto 4px}
+#v-progress .pst b{font:700 22px/1.1 var(--disp)}
+#v-progress .fig{margin-top:14px}
+#v-progress .wEmpty{display:grid;grid-template-columns:58px minmax(0,1fr);gap:12px;align-items:center;margin-top:14px;padding:12px 14px;border-radius:18px;background:rgb(var(--wr)/.5);border:1.5px dashed var(--line)}
+#v-progress .wEmpty img{width:58px;height:58px;object-fit:contain}
+#v-progress .wEmpty b{display:block;font:700 15.5px/1.3 var(--disp);color:var(--ink)}
+#v-progress .wEmpty small{display:block;margin-top:2px;font-size:13px;line-height:1.4;color:var(--mute)}
+#v-progress .wlist:empty{display:none}
+#v-progress .rb>span img{display:block;width:32px;height:32px;object-fit:contain}
+#v-progress .rbLead{font-size:14px;line-height:1.45;margin:0 0 8px}
+#v-progress .ptab>h2{margin-top:20px}
+#v-progress .pcEdit{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:999px;font-size:13.5px;font-weight:700;color:var(--ink);background:rgb(var(--wr)/.7);border:1.5px solid var(--line)}
+#v-progress .pcEdit svg{width:15px;height:15px}
+#v-progress .pcEdit[aria-expanded=true]{background:var(--a1);border-color:var(--rose)}
+#v-progress #meas .gs2{margin-top:0}
+#v-progress #meas .measForm{margin-top:12px}
+#v-progress #meas>.sub:only-child{margin:0}
 </style>
 <script>try{const p=JSON.parse(localStorage.getItem("tingkat:prefs"))||{},t=p.theme||"light",d=t==="dark"||(t==="auto"&&matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.dataset.mood=p.mood||"pink";document.documentElement.dataset.theme=d?"dark":"light"}catch(e){}</script>
 </head>
@@ -1590,21 +1629,20 @@ body:has(.sheet.open,#sportPop.open,#entPop.open,#custPop.open) :is(#tipPop,#tip
   <div class="review" id="review"></div>
   </div>
   <div class="ptab" data-tab="food" hidden>
-  <h2>Last 7 days</h2>
+  <div class="card pCard"><div class="pcHead"><h3>Last 7 days</h3><span class="pcKey"><i class="k1"></i>On target<i class="k2"></i>A little over</span></div>
   <div class="bars" id="bars"></div>
-  <p class="note" id="barKey">The dark line on each bar is your daily target.</p>
+  <p class="note" id="barKey">The dashed line on each bar is your daily target.</p></div>
   <h2>Daily averages</h2>
   <div class="avgs" id="avgs"></div>
   </div>
   <div class="ptab" data-tab="body" hidden>
-  <h2>Weight</h2>
+  <div class="card pCard"><div class="pcHead"><h3>Weight</h3></div>
   <form id="wForm"><label for="wIn">Today's weight (kg)</label><div class="inl"><input id="wIn" type="number" inputmode="decimal" step="0.1" min="30" max="250"><button class="primary" type="submit">Log weight</button></div></form>
   <div class="fig"><svg id="wChart" role="img" aria-label="Weight over time"></svg></div>
-  <ul class="wlist" id="wList"></ul>
-  <h2>Body measurements</h2>
-  <div class="card" id="meas"></div>
-  <h2>Your real burn</h2>
-  <div class="card" id="adapt"></div>
+  <div class="wEmpty" id="wEmpty" hidden><img class="icw" src="art/ic2/x_lose.webp" alt="" decoding="async"><span><b>Log two weights to see your line</b><small>Weigh in two or three mornings a week, before breakfast.</small></span></div>
+  <ul class="wlist" id="wList"></ul></div>
+  <div class="card pCard"><div class="pcHead"><h3>Body measurements</h3><button class="pcEdit" id="measEd" data-act="measEdit" aria-expanded="false" aria-controls="meas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>Edit</span></button></div><div id="meas"></div></div>
+  <div class="card pCard"><div class="pcHead"><h3>Your real burn</h3><img class="pcIc icw" src="art/ic/kcal.webp" alt="" decoding="async"></div><div id="adapt"></div></div>
   </div>
 </section>
 
@@ -5681,7 +5719,7 @@ function tipKey(h){return String(h||"").replace(/<[^>]+>/g,"").replace(/\d{1,2}:
 function tipPopSync(){const pop=$("#tipPop"),dot=$("#tipDot");if(!pop)return;const h=$("#tipNow").innerHTML,k=today()+"|"+tipKey(h);
   if(!h||curView!=="today"){pop.hidden=true;dot.hidden=true;return}
   const tb=$(".tabs");document.documentElement.style.setProperty("--tipB",((tb?tb.offsetHeight:84)+8)+"px");
-  if(S.prefs.tipSeen===k){if(pop.hidden||pop.classList.contains("off")){pop.hidden=true;dot.hidden=false}else pop.innerHTML=h;return}
+  if(S.prefs.tipSeen===k||String(S.prefs.tipSeen||"").startsWith(today()+"|")){if(pop.hidden||pop.classList.contains("off")){pop.hidden=true;dot.hidden=false}else pop.innerHTML=h;return}
   pop.innerHTML=h;dot.hidden=true;if(pop.hidden){pop.hidden=false;pop.classList.add("off");requestAnimationFrame(()=>requestAnimationFrame(()=>pop.classList.remove("off")))}}
 function tipPopClose(){const pop=$("#tipPop");if(!pop||pop.hidden)return;S.prefs.tipSeen=today()+"|"+tipKey($("#tipNow").innerHTML);store.set("prefs",S.prefs);pop.style.transform="";pop.classList.add("off");setTimeout(()=>{pop.hidden=true;pop.classList.remove("off");$("#tipDot").hidden=false},calm?0:340)}
 function tipPopOpen(){const pop=$("#tipPop");pop.innerHTML=$("#tipNow").innerHTML;$("#tipDot").hidden=true;pop.hidden=false;pop.classList.add("off");requestAnimationFrame(()=>requestAnimationFrame(()=>pop.classList.remove("off")))}
@@ -8144,8 +8182,7 @@ function swap(k,i){const d=S.plan?.days.find(x=>x.date===k),m=d?.meals[i];if(!m)
 
 /* progress */
 const wChart=$("#wChart");let WL=[];
-function drawW(){const W=wChart.clientWidth,H=wChart.clientHeight;if(!W||!H)return;const L=WL;
-  if(L.length<2){wChart.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle">Log two weights to see your line</text>`;return}
+function drawW(){const few=WL.length<2,we=$("#wEmpty");wChart.parentElement.hidden=few;if(we)we.hidden=!few;if(few){wChart.innerHTML="";return}const W=wChart.clientWidth,H=wChart.clientHeight;if(!W||!H)return;const L=WL;
   const g=targets(S.profile)?.goal||0,ys=L.map(w=>num(w.kg)).concat(g?[g]:[]),lo=Math.min(...ys)-1,hi=Math.max(...ys)+1,m={l:14,r:W<520?58:72,t:22,b:26};
   const x=i=>m.l+(W-m.l-m.r)*(i/(L.length-1)),y=v=>m.t+(H-m.t-m.b)*(1-(v-lo)/(hi-lo));let s="";
   if(g)s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(g)}" y2="${y(g)}" stroke="var(--pandan)" stroke-width="2" stroke-dasharray="6 5"/><text x="${W-m.r+6}" y="${y(g)+4}">Goal ${g}</text>`;
@@ -8163,7 +8200,7 @@ function adaptive(){const end=today(),start=addDays(end,-27),ks=[...Array(28)].m
   return{ready:true,avg,slope,burn,ok:burn>=1000&&burn<=4500,logged:logged.length,weighs:n}}
 function renderAdapt(){const a=adaptive(),T=targets(S.profile),el=$("#adapt"),f='<p class="f" style="font-weight:600;background:var(--panel);padding:8px 10px;border-radius:10px;margin:8px 0">Real burn = average kcal eaten − (kg gained per day × 7,700)</p>';
   if(!a.ready){const bar=(e,t,v,m)=>`<div class="rb"><span>${e}</span><div><p>${t}<b>${Math.min(v,m)} / ${m}</b></p><div class="ab"><i style="width:${Math.min(100,v/m*100)}%"></i></div></div>${v>=m?"<em>✓</em>":""}</div>`;
-    el.innerHTML=`<p class="rbLead">🔓 <b>Unlocks your real burn</b>, worked out from your own food and weight.</p>${bar("📝","Logged days",a.logged,10)}${bar("⚖️","Weigh-ins",a.weighs,4)}${bar("📆","Days between weigh-ins",10-a.need.span,10)}<p class="cLim">Tip: weigh in two or three mornings a week.</p><details class="cF"><summary>Show the formula</summary>${f}</details>`;return}
+    el.innerHTML=`<p class="rbLead"><b>Unlocks your real burn</b>, worked out from your own food and weight.</p>${bar('<img src="art/ic2/g_track.webp" alt="">',"Logged days",a.logged,10)}${bar('<img src="art/ic2/x_lose.webp" alt="">',"Weigh-ins",a.weighs,4)}${bar('<img src="art/ic2/g_date.webp" alt="">',"Days between weigh-ins",10-a.need.span,10)}<p class="cLim">Tip: weigh in two or three mornings a week.</p><details class="cF"><summary>Show the formula</summary>${f}</details>`;return}
   el.innerHTML=`${f}<p class="f" style="font-weight:600;background:var(--panel);padding:8px 10px;border-radius:10px">${fmt(a.avg)} − (${(a.slope).toFixed(3)} × 7,700) = <b>${fmt(a.burn)} kcal a day</b></p><p class="sub">From ${a.logged} logged days and ${a.weighs} weigh-ins in the last 4 weeks.${T?` The formula guessed ${fmt(T.bmr*T.act)}.`:""} If you sometimes forget to log food, the real number is higher.</p>${!a.ok?'<p class="warn" style="margin-top:8px">This number looks off, usually because some days were only partly logged. Keep logging and it will settle.</p>':T?`<div class="rowb">${T.custom?`<button data-act="useFormula">Go back to the formula</button>`:""}<button class="primary" data-act="useBurn" data-v="${a.burn}">${T.custom===a.burn?"In use for your target":"Use this for my target"}</button></div>`:""}`}
 function weekData(){const ks=[...Array(7)].map((_,i)=>addDays(today(),i-6)),ts=ks.map(k=>totals(day(k)));return{ks,ts,logged:ts.filter(t=>t.kcal>0)}}
 function renderProgHero(){const el=$("#progHero");if(!el)return;const T=targets(S.profile),t0=today(),mon=addDays(t0,-((toDate(t0).getDay()+6)%7)),wk=[...Array(7)].map((_,i)=>addDays(mon,i)),l7=[...Array(7)].map((_,i)=>addDays(t0,i-6)),n=l7.filter(k=>S.days[k]&&S.days[k].entries.length).length,mo=t0.slice(0,7),vis=visitKeys().filter(x=>x.startsWith(mo)).length,wat=l7.filter(k=>S.days[k]&&S.days[k].water>=WATER).length,st=streak(),lv=($("#lvlN")?.textContent||"").trim();
@@ -8176,8 +8213,8 @@ function renderProgHero(){const el=$("#progHero");if(!el)return;const T=targets(
       <div class="wkPick moPick" role="group" aria-label="This month">${wkL().map(x=>`<i>${x}</i>`).join("")}${'<span></span>'.repeat(lead)}${cells}</div>`})():`<div class="wkPick" role="group" aria-label="The last 7 days">${l7.map((k,i)=>`<button data-act="peekDay" data-k="${k}" aria-pressed="${k===S.peek}"${k>t0?" disabled":""} style="animation-delay:${i*60}ms">${mac(col(k))}<b>${toDate(k).toLocaleDateString(LOC(),{weekday:"narrow"})}</b><small>${toDate(k).getDate()}</small></button>`).join("")}</div>`}
   <p class="note c">Pink is on target, gold is a little over, grey is not logged.</p>`;
   peekRender();
-  const tile=(ico,v,lab,cl)=>`<div class="pst ${cl}"><svg viewBox="0 0 24 24" aria-hidden="true">${ico}</svg><b>${v}</b><small>${lab}</small></div>`;
-  $("#progStats").innerHTML=tile('<circle cx="12" cy="12" r="8" fill="none" stroke="#c4617d" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="#ffd0dd"/>',n+"/7","days logged","s1")+tile('<rect x="4" y="5" width="16" height="15" rx="3" fill="none" stroke="#c4617d" stroke-width="2"/><path d="M8 3v4M16 3v4M8 13l3 3 5-6" stroke="#c4617d" stroke-width="2" fill="none" stroke-linecap="round"/>',vis,"check-ins this month","s2")+tile('<path d="M7 4h10l-1.5 16h-7z" fill="#cfe9f8" stroke="#7fb9dc" stroke-width="2" stroke-linejoin="round"/>',wat,"days with all 8 glasses","s3")}
+  const tile=(ic,v,lab,cl,d)=>`<div class="pst ${cl}"><img class="psIc icw" style="--d:-${d}s" src="art/${ic}.webp" alt="" decoding="async"><b>${v}</b><small>${lab}</small></div>`;
+  $("#progStats").innerHTML=tile("ic2/g_track",n+"/7","days logged","s1",0)+tile("ic2/g_date",vis,"check-ins this month","s2",.5)+tile("ic2/water",wat,"days with all 8 glasses","s3",1)}
 function peekRender(){const el=$("#dayPeek");if(!el)return;const k=S.peek||today(),d=S.days[k],t=d?totals(d):null,meals=d?SLOTS.filter(([x])=>d.entries.some(e=>e.slot===x)).length:0;
   el.innerHTML=`<div class="peek"><span><b>${k===today()?"Today":esc(short(k))+" "+toDate(k).getDate()}</b> · ${d&&d.entries.length?`${fmt(t.kcal)} kcal · ${meals} meal${meals===1?"":"s"} · ${d.water||0} glass${(d.water||0)===1?"":"es"}`:"nothing logged"}</span><button class="linkBtn" data-act="peekOpen" data-k="${k}">Open day</button></div>`}
 document.addEventListener("click",ev=>{const b=ev.target.closest("[data-act]");if(!b)return;const a=b.dataset.act;
@@ -8192,7 +8229,7 @@ function renderProgress(){renderProgHero();const T=targets(S.profile),{ks,ts,log
   const lim={sug:T?.sug||50,sod:2000,sat:T?.sat||20};
   $("#avgs").innerHTML=n?[["ic/kcal","Calories",avg("kcal"),"kcal",T?.kcal||2000,"t"],["ic2/protein","Protein",avg("p"),"g",T?.protein||60,"a"],["ic/fib","Fibre",avg("fib"),"g",25,"a"],["ic/fv","Fruit and veg",avg("fv"),"",5,"a"],["ic2/water","Water",water,"glasses",8,"a"],["ic/sug","Sugar",avg("sug"),"g",lim.sug,"l"],["ic/sod","Sodium",avg("sod"),"mg",lim.sod,"l"],["ic/sat","Sat. fat",avg("sat"),"g",lim.sat,"l"]].map(([e,nm,v,u,g,kind],ai)=>{const r=v/g,bad=kind==="l"?r>1.05:kind==="t"?r>1.05:false,ok=kind==="a"?r>=.9:kind==="l"?r<=1:Math.abs(r-1)<=.08;return `<div class="avg${bad?" bad":ok?" ok":""}"><img class="ae icw" style="--d:-${(ai*.45).toFixed(2)}s" src="art/${e}.webp" alt="" decoding="async"><b>${u===""||u==="glasses"?f1(v):fmt(v)}<small> ${u}</small></b><small>${nm}</small><div class="ab"><i style="width:${Math.min(100,r*100).toFixed(0)}%"></i></div><small class="ag">${kind==="l"?"limit":"goal"} ${fmt(g)}${bad?" · over":ok?" ✓":""}</small></div>`}).join(""):'<p class="empty">No averages yet.</p>';
   cleanWeights();renderReview();renderPace();renderCal();renderMeas();progTabs();
-  $("#wList").innerHTML=WL.slice(-8).reverse().map(w=>`<li><span>${esc(longDate(w.date))}</span><b>${num(w.kg).toFixed(1)} kg</b></li>`).join("")||'<li class="empty">No weights logged yet.</li>';drawW();renderAdapt()}
+  $("#wList").innerHTML=WL.slice(-8).reverse().map(w=>`<li><span>${esc(longDate(w.date))}</span><b>${num(w.kg).toFixed(1)} kg</b></li>`).join("")||'';drawW();renderAdapt()}
 function renderReview(){const T=targets(S.profile),{ks,logged}=weekData(),out=$("#review"),n=logged.length;if(n<2||!T){out.textContent=n<2?"Log at least 2 days to get a review of your week.":"Set your target in Me to get a review.";return}
   const avg=f=>logged.reduce((a,t)=>a+t[f],0)/n,water=ks.reduce((a,k)=>a+day(k).water,0)/7,exd=ks.filter(k=>S.plan?.done?.[k]).length,good=[`you logged ${n} of 7 days`];
   if(avg("p")>=T.protein*.9)good.push("you hit your protein");if(avg("fib")>=20)good.push("your fibre was solid");if(water>=6)good.push("you drank enough water");if(exd>=3)good.push(`you did ${exd} workouts`);if(Math.abs(avg("kcal")-T.kcal)<=T.kcal*.08)good.push("your calories stayed close to target");
@@ -9125,9 +9162,10 @@ function startNudge(){if(!S.prefs.flags.nudge&&Date.now()-lastAct<6000){setTimeo
 /* body measurements and backups */
 const MEAS=[["waist","Waist"],["hips","Hips"],["chest","Chest"],["thigh","Thigh"],["arm","Upper arm"]];
 function renderMeas(){const el=$("#meas");if(!el)return;const L=(S.meas?.list||[]).slice().sort((a,b)=>a.date<b.date?-1:1),last=L[L.length-1],first=L[0];
-  el.innerHTML=`<p class="sub">Optional. A tape measure often shows change when the scale doesn't. Every 2 to 4 weeks is plenty.</p>${last?`<div class="gs2">${MEAS.filter(([k])=>num(last[k])>0).map(([k,n])=>{const d=first&&first!==last&&num(first[k])>0?num(last[k])-num(first[k]):0;return `<div><b>${f1(last[k])}</b><small>${n}, cm</small>${d?`<small>${d<0?"down":"up"} ${f1(Math.abs(d))} since ${short(first.date)}</small>`:""}</div>`}).join("")}</div><p class="sub" style="margin-top:8px">Last measured ${longDate(last.date)}</p>`:""}<div class="mgrid">${MEAS.map(([k,n])=>`<label>${n} (cm)<input id="m_${k}" type="number" inputmode="decimal" step="0.1" min="10" max="250" placeholder="${last&&num(last[k])>0?f1(last[k]):""}"></label>`).join("")}</div><div class="rowb"><button class="primary" data-act="saveMeas">Save measurements</button></div>`}
+  const open=!!S.measOpen,eb=$("#measEd");if(eb){eb.setAttribute("aria-expanded",String(open));eb.querySelector("span").textContent=open?"Close":last?"Edit":"Add"}
+  el.innerHTML=`${last?"":`<p class="sub">Optional. A tape measure often shows change when the scale doesn't. Every 2 to 4 weeks is plenty.</p>`}${last?`<div class="gs2">${MEAS.filter(([k])=>num(last[k])>0).map(([k,n])=>{const d=first&&first!==last&&num(first[k])>0?num(last[k])-num(first[k]):0;return `<div><b>${f1(last[k])}</b><small>${n}, cm</small>${d?`<small>${d<0?"down":"up"} ${f1(Math.abs(d))} since ${toDate(first.date).getDate()} ${toDate(first.date).toLocaleDateString("en-GB",{month:"short"})}</small>`:""}</div>`}).join("")}</div><p class="sub" style="margin-top:8px">Last measured ${longDate(last.date)}</p>`:""}<div class="measForm"${open?"":" hidden"}><p class="sub">${last?"Type only what you measured today.":"Measure in the morning, around the widest part."}</p><div class="mgrid">${MEAS.map(([k,n])=>`<label>${n} (cm)<input id="m_${k}" type="number" inputmode="decimal" step="0.1" min="10" max="250" placeholder="${last&&num(last[k])>0?f1(last[k]):""}"></label>`).join("")}</div><div class="rowb"><button class="primary" data-act="saveMeas">Save measurements</button></div></div>`}
 function saveMeas(){const e={date:today()};let n=0;for(const[k]of MEAS){const v=num($("#m_"+k).value);if(v>=10&&v<=250){e[k]=Math.round(v*10)/10;n++}}if(!n){toast("Type at least one measurement");return}
-  S.meas=S.meas||{list:[]};const old=S.meas.list.find(x=>x.date===e.date);if(old)Object.assign(old,e);else{S.meas.list.push(e);addXP(10)}store.set("meas",S.meas);renderMeas();toast("Measurements saved")}
+  S.meas=S.meas||{list:[]};const old=S.meas.list.find(x=>x.date===e.date);if(old)Object.assign(old,e);else{S.meas.list.push(e);addXP(10)}store.set("meas",S.meas);S.measOpen=false;renderMeas();toast("Measurements saved")}
 const dataText=()=>JSON.stringify({profile:S.profile,plan:S.plan,weights:S.weights,favs:S.favs,prefs:S.prefs,meas:S.meas,days:S.days},(k,v)=>k==="thumb"?undefined:v,1);
 async function backup(){const txt=dataText(),name="macaron-backup-"+today()+".json";let ok=false;
   try{const f=new File([txt],name,{type:"application/json"});if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:"Macaron backup"});ok=true}}catch(e){if(e&&e.name==="AbortError")return}
@@ -9574,6 +9612,7 @@ document.addEventListener("click",ev=>{const b=ev.target.closest("[data-act]");i
   else if(a==="kneeMode"&&S.plan){const st=S.plan.settings=S.plan.settings||readSettings();st.knees=st.knees==="yes"?"no":"yes";regenEx();toast(st.knees==="yes"?"Switched to gentle, knee-friendly workouts":"Switched to regular workouts")}
   else if(a==="setDiff"&&S.plan){const st=S.plan.settings=S.plan.settings||readSettings();st.diff=b.dataset.v;regenEx();toast(b.dataset.v==="hard"?"Set to hard. Drop back to medium if your form slips.":"Difficulty set to "+b.dataset.v)}
   else if(a==="saveMeas")saveMeas();
+  else if(a==="measEdit"){S.measOpen=!S.measOpen;renderMeas();if(S.measOpen){const f=$("#meas .measForm input");if(f)f.focus({preventScroll:true})}}
   else if(a==="backup")backup();
   else if(a==="theme"){S.prefs.theme=b.dataset.v;if(b.dataset.v==="dark"){S.prefs.flags.dark=1;setTimeout(checkBadges,300)}store.set("prefs",S.prefs);applyTheme();renderMood()}
   else if(a==="mood"){S.prefs.mood=b.dataset.m;store.set("prefs",S.prefs);applyMood();setTimeout(checkBadges,300);renderMood()}
