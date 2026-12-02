@@ -1,0 +1,88 @@
+action: collect  job: dishart
+Wed Dec  2 08:29:05 UTC 2026
+Kaggle CLI 2.2.5
+siobhangoh/macaron-dish-art has status "KernelWorkerStatus.COMPLETE"
+Downloading contact_dish_0000.jpg to out
+  0%|          | 0.00/138k [00:00<?, ?B/s]100%|██████████| 138k/138k [00:00<00:00, 2.35MB/s]
+
+Output file downloaded to out/contact_dish_0000.jpg
+Kernel log downloaded to out/macaron-dish-art.log 
+total 396
+drwxr-xr-x  2 runner runner   4096 Dec  2 08:29 .
+drwxr-xr-x 16 runner runner   4096 Dec  2 08:29 ..
+-rw-r--r--  1 runner runner   7252 Dec  2 08:16 c9413.webp
+-rw-r--r--  1 runner runner   7268 Dec  2 08:16 c9414.webp
+-rw-r--r--  1 runner runner   7690 Dec  2 08:16 c9415.webp
+-rw-r--r--  1 runner runner   8372 Dec  2 08:16 c9416.webp
+-rw-r--r--  1 runner runner   6912 Dec  2 08:16 c9417.webp
+-rw-r--r--  1 runner runner   7614 Dec  2 08:16 c9418.webp
+-rw-r--r--  1 runner runner   8600 Dec  2 08:16 c9419.webp
+-rw-r--r--  1 runner runner  11306 Dec  2 08:16 c9420.webp
+-rw-r--r--  1 runner runner   7852 Dec  2 08:16 c9421.webp
+-rw-r--r--  1 runner runner   7630 Dec  2 08:16 c9422.webp
+-rw-r--r--  1 runner runner   9196 Dec  2 08:16 c9423.webp
+-rw-r--r--  1 runner runner  10576 Dec  2 08:16 c9424.webp
+-rw-r--r--  1 runner runner   6662 Dec  2 08:16 c9425.webp
+-rw-r--r--  1 runner runner   7120 Dec  2 08:16 c9426.webp
+-rw-r--r--  1 runner runner   9576 Dec  2 08:16 c9427.webp
+-rw-r--r--  1 runner runner   9614 Dec  2 08:16 c9428.webp
+-rw-r--r--  1 runner runner  11216 Dec  2 08:16 c9429.webp
+-rw-r--r--  1 runner runner  11300 Dec  2 08:16 c9430.webp
+-rw-r--r--  1 runner runner  11472 Dec  2 08:16 c9431.webp
+-rw-r--r--  1 runner runner  15748 Dec  2 08:16 c9432.webp
+-rw-r--r--  1 runner runner  12382 Dec  2 08:16 c9433.webp
+-rw-r--r--  1 runner runner  10630 Dec  2 08:16 c9434.webp
+-rw-r--r--  1 runner runner 140850 Dec  2 08:16 contact_dish_0000.jpg
+-rw-r--r--  1 runner runner   9155 Dec  2 08:29 macaron-dish-art.log
+dishes with enough photos: 0 | left out: 0
+left out: 
+ 77%|██████████████████████████████▏        | 138M/179M [00:02<00:00, 44.7MB/s]
+ 80%|███████████████████████████████▏       | 143M/179M [00:03<00:00, 41.8MB/s]
+ 82%|████████████████████████████████       | 147M/179M [00:03<00:00, 39.9MB/s]
+ 84%|████████████████████████████████▉      | 151M/179M [00:03<00:00, 39.3MB/s]
+ 87%|█████████████████████████████████▊     | 155M/179M [00:03<00:00, 39.0MB/s]
+ 89%|██████████████████████████████████▋    | 159M/179M [00:03<00:00, 38.9MB/s]
+ 91%|███████████████████████████████████▌   | 163M/179M [00:03<00:00, 38.9MB/s]
+ 93%|████████████████████████████████████▍  | 167M/179M [00:03<00:00, 39.0MB/s]
+ 96%|█████████████████████████████████████▎ | 171M/179M [00:03<00:00, 39.2MB/s]
+ 98%|██████████████████████████████████████▏| 175M/179M [00:03<00:00, 39.6MB/s]
+----- last part of the Kaggle log -----
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+GPUs: 2
+GPUs found: 2
+gpu0: ready after 365 s
+gpu1: ready after 155 s
+gpu0 ended with code 0
+gpu0: 10/11 done, 47.0 s each
+gpu0 finished 11 of 11 in 518 s, 47.1 s each, full precision painting
+gpu1 ended with code 0
+  warnings.warn(
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+gpu1: tried full precision painting: loaded in 97 s, test picture 40 s, OK
+gpu1: using full precision painting; memory in use 7.0 GB, peak 7.7 GB
+gpu1: 10/11 done, 49.9 s each
+gpu1 finished 11 of 11 in 552 s, 50.2 s each, full precision painting
+all workers finished
+pictures made: 22 of 22
+sheets done
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 35220 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 342069 bytes to __results__.html
+DISH ART READY: 22 pictures
