@@ -64,7 +64,7 @@ PAGES=[("today top","location.hash='today'",0),("today mid","location.hash='toda
 SETUP="document.querySelectorAll('#onb').forEach(x=>x.hidden=true);for(const n of ['Nasi lemak','Teh tarik','Roti canai']){const f=FOODS.find(x=>x.name.startsWith(n));if(f)day(today()).entries.push(entryOf(f,'lunch'))}day(today()).water=3;saveDay(today());renderToday();genPlan(today(),{start:'today',where:{breakfast:'home',lunch:'out',dinner:'out'},style:'Mostly eating out',budget:'RM10 to RM20',place:'At home, no equipment',equip:['chair','mat'],eqFor:'home',minutes:'30',knees:'no',focus:['auto'],level:'Beginner',diff:'easy'},true)"
 SEARCH_QS=["n","na","nas","nasi","nasi lemak","nasi l","noodle","noodles","chicken rice","teh","teh o","kopi o kosong","coke","100 plus","7-eleven","roti canai","mee","mi","tom yam","banh mi","bak kut teh","boat noodle","fruit","buah","hot pot","火锅","叻沙","鸡饭","咖啡","面","ayam","sayur","sup","economy rice","chap fan","bubble tea","ice cream","cake","mora","llaollao","zzzq","kaya toast","milo","yee mee","char kway teow","laksa","sushi","ramen","egg","telur"]
 RUN="qs=>qs.map(q=>{document.querySelector('#q').value=q;renderDish();return dList.map(x=>x[1]).join(',')})"
-lines=[];bad=0
+lines=[];bad=0;OUTSIDE=set()
 def log(s):
     print(s,flush=True);lines.append(s)
 def fail(s):
@@ -75,6 +75,7 @@ def open_app(p,dev,theme="light",home=False):
     if home: d["viewport"]={"width":d["viewport"]["width"],"height":852}   # added to the Home Screen: no Safari bars
     b=p.webkit.launch();c=b.new_context(**d);pg=c.new_page();errs=[]
     pg.on("pageerror",lambda e:errs.append(str(e)[:160]))
+    pg.on("request",lambda r:OUTSIDE.add(r.url.split('?')[0][:90]) if not r.url.startswith(("http://localhost","data:","blob:")) and "ytimg.com" not in r.url and "youtube.com" not in r.url else None)
     pf=dict(base,theme=theme)
     pg.add_init_script(f"localStorage.setItem('tingkat:profile',{json.dumps(json.dumps(prof))});localStorage.setItem('tingkat:prefs',{json.dumps(json.dumps(pf))});")
     pg.goto(URL+"#today");pg.wait_for_timeout(3500)
@@ -152,6 +153,8 @@ with sync_playwright() as p:
         else: log(f"  layout: all {len(PAGES) if theme=='light' else 16} pages clean")
         if errs: fail(f"page errors: {errs[:3]}")
         b.close()
+    log(f"\noutside websites contacted (YouTube videos the person taps are fine): {sorted(OUTSIDE) or 'none'}")
+    if OUTSIDE: fail("the app contacted outside websites (it should work fully offline)")
     log("\n"+("IPHONE ENGINE OK" if not bad else f"IPHONE ENGINE: {bad} problem(s)"))
 open(OUT+"/iphone_report.txt","w").write("\n".join(lines)+"\n")
 sys.exit(0)

@@ -36,7 +36,8 @@ jobs:
           rm /tmp/site/index.html
           python - <<'EOF'
           s=open('index.html').read();i=s.rindex('\n}\n</script>')
-          open('/tmp/site/index.html','w').write(s[:i]+'\nwindow.__ev=s=>eval(s);'+s[i:])
+          t=s[:i]+'\nwindow.__ev=s=>eval(s);'+s[i:]
+          open('/tmp/site/index.html','w').write(t)
           EOF
           (python -m http.server 8765 --directory /tmp/site >/dev/null 2>&1 &)
           sleep 2
