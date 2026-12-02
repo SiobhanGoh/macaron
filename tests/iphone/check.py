@@ -121,7 +121,7 @@ with sync_playwright() as p:
             for k,ids in (("hotpot","['btom','fbeef','tofu','enoki']"),("drink","['teh','evap','ice','prl']")):
                 try:
                     ev(f"closeSheets(true);setTimeout(()=>{{openBuild('{k}');for(const i of {ids})bSet(i,1)}},300)");pg.wait_for_timeout(4500)
-                    px=ev("(()=>{const c=[...document.querySelectorAll('canvas')].filter(c=>c.offsetWidth>100).pop();if(!c)return -1;const x=c.getContext('2d').getImageData(0,0,c.width,c.height).data;let n=0;for(let i=3;i<x.length;i+=16)if(x[i]>20)n++;return n/(x.length/16)})()")
+                    px=ev("(()=>{const c=document.querySelector('canvas.bpic')||[...document.querySelectorAll('canvas')].filter(c=>c.offsetWidth>100&&!c.classList.contains('spk')).pop();if(!c)return -1;const x=c.getContext('2d').getImageData(0,0,c.width,c.height).data;let n=0;for(let i=3;i<x.length;i+=16)if(x[i]>20)n++;return n/(x.length/16)})()")
                     log(f"  {k} drawing: {px*100:.0f}% of the canvas painted")
                     if px<0.08: fail(f"{k} drawing looks empty ({px})")
                     if shots: pg.screenshot(path=f"{OUT}/shots/build_{k}_drawn.jpg",type="jpeg",quality=55)
