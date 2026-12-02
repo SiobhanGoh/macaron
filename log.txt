@@ -1,0 +1,32 @@
+WebKit check | 2026-12-02 02:47 UTC
+
+== iPhone 16 Home Screen app, light (393x852)
+  add food by tapping: entries 0 -> 1
+  search: index ready True, 50 searches, 0 different from checking every food, slowest keystroke 5 ms
+  hotpot drawing: 60% of the canvas painted
+  drink drawing: 40% of the canvas painted
+  glass blur style: blur(12px) (accepted; the blur itself is only painted on a real phone, so glass looks see-through in these screenshots)
+  layout: all 43 pages clean
+
+== iPhone 16 in Safari, light (393x659)
+  add food by tapping: entries 0 -> 1
+  search: index ready True, 50 searches, 0 different from checking every food, slowest keystroke 5 ms
+  hotpot drawing: 60% of the canvas painted
+  drink drawing: 40% of the canvas painted
+  glass blur style: blur(12px) (accepted; the blur itself is only painted on a real phone, so glass looks see-through in these screenshots)
+  layout: all 43 pages clean
+
+== iPhone SE (3rd gen) in Safari, light (375x667)
+  add food by tapping: entries 0 -> 1
+  search: index ready True, 50 searches, 0 different from checking every food, slowest keystroke 5 ms
+  hotpot drawing: 60% of the canvas painted
+  drink drawing: 40% of the canvas painted
+  glass blur style: blur(12px) (accepted; the blur itself is only painted on a real phone, so glass looks see-through in these screenshots)
+  layout: all 43 pages clean
+
+== iPhone 16 Home Screen app, dark (393x852)
+  layout: all 16 pages clean
+
+outside websites contacted (YouTube videos the person taps are fine): none
+
+IPHONE ENGINE OK
